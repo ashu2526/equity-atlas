@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T09:12:01.746623Z",
+  "generatedAt": "2026-11-28T21:11:25.686882Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
@@ -12,10 +12,10 @@
     "items": 627,
     "publishers": 5,
     "positive": 65,
-    "negative": 167,
-    "neutral": 395,
-    "languageIndex": -16.2,
-    "label": "Mixed headline language",
+    "negative": 166,
+    "neutral": 396,
+    "languageIndex": -17.3,
+    "label": "Mostly negative headline language",
     "sourceConcentration": 67.0,
     "coverageSufficient": true
   },
@@ -23,18 +23,24 @@
     {
       "id": "ai_rotation",
       "title": "AI rotation",
-      "items": 161,
+      "items": 158,
       "publishers": 3,
-      "positive": 21,
+      "positive": 20,
       "negative": 11,
-      "neutral": 129,
-      "languageIndex": 5.1,
+      "neutral": 127,
+      "languageIndex": 4.8,
       "label": "Mixed headline language",
-      "sourceConcentration": 68.3,
+      "sourceConcentration": 67.7,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-28T11:35:34Z",
+          "publisher": "www.bbc.co.uk"
+        },
         {
           "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
           "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
@@ -45,12 +51,6 @@
           "title": "Nvidia Chips Turn Up at China Site Linked to Alice Huang",
           "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-chips-turn-up-at-china-site-linked-to-alice-huang-video",
           "date": "2026-11-27T12:42:39Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump Says Huang Is Excited About His ‘Second Term’ at Nvidia",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/trump-jensen-huang-ceo-second-term-at-nvidia",
-          "date": "2026-11-27T00:39:25Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -66,35 +66,35 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 146,
+      "items": 147,
       "publishers": 4,
       "positive": 6,
-      "negative": 61,
-      "neutral": 79,
-      "languageIndex": -35.4,
+      "negative": 60,
+      "neutral": 81,
+      "languageIndex": -35.1,
       "label": "Insufficient observations",
-      "sourceConcentration": 85.6,
+      "sourceConcentration": 85.7,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-          "date": "2026-11-28T06:39:08Z",
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+          "date": "2026-11-28T21:00:00Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/vujcic-and-kocher-hint-at-more-ecb-rate-hiking-kurier-reports",
-          "date": "2026-11-27T22:49:15Z",
+          "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
+          "date": "2026-11-28T14:39:36Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "RBI Governor pegs AI’s potential economic value to MSMEs at $685 billion, urges faster adoption",
-          "url": "https://www.thehindu.com/business/Industry/rbi-governor-pegs-ais-potential-economic-value-to-msmes-at-685-billion-urges-faster-adoption/article71751516.ece",
-          "date": "2026-11-27T16:46:37Z",
-          "publisher": "www.thehindu.com"
+          "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
+          "date": "2026-11-28T10:00:00Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Rate-sensitive credit; Real estate; Capital-intensive sectors",
@@ -109,34 +109,34 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 130,
+      "items": 128,
       "publishers": 3,
       "positive": 7,
       "negative": 49,
-      "neutral": 74,
-      "languageIndex": -41.4,
+      "neutral": 72,
+      "languageIndex": -42.1,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 55.4,
+      "sourceConcentration": 53.9,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-          "date": "2026-11-28T09:00:00Z",
+          "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
+          "date": "2026-11-28T16:18:32Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/jailed-brazil-beach-soccer-star-drawn-into-russia-us-spy-dispute",
-          "date": "2026-11-27T22:29:56Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+          "date": "2026-11-28T12:00:00Z",
+          "publisher": "news.un.org"
         },
         {
-          "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-27T18:42:50Z",
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-28T10:34:58Z",
           "publisher": "www.bbc.co.uk"
         }
       ],
@@ -152,34 +152,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 77,
+      "items": 80,
       "publishers": 3,
       "positive": 3,
       "negative": 6,
-      "neutral": 68,
-      "languageIndex": -3.7,
+      "neutral": 71,
+      "languageIndex": -3.6,
       "label": "Insufficient observations",
-      "sourceConcentration": 79.2,
+      "sourceConcentration": 80.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Taiwan Counts Votes in Close Local Elections as China Watches",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
-          "date": "2026-11-28T00:20:10Z",
+          "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
+          "date": "2026-11-28T14:53:09Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-27T21:55:53Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
+          "date": "2026-11-28T10:17:39Z",
+          "publisher": "www.bloomberg.com"
         },
         {
-          "title": "France Outlook Cut to Negative by S&P in Pre-Election Warning",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/france-outlook-cut-to-negative-by-s-p-in-pre-election-warning",
-          "date": "2026-11-27T21:17:53Z",
+          "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
+          "date": "2026-11-28T10:15:53Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -195,18 +195,24 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 49,
+      "items": 50,
       "publishers": 3,
-      "positive": 6,
+      "positive": 7,
       "negative": 35,
       "neutral": 8,
-      "languageIndex": -37.7,
+      "languageIndex": -36.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 77.6,
+      "sourceConcentration": 78.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
+          "date": "2026-11-28T11:17:38Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "India-U.S. trade deal is close to culmination: Goyal",
           "url": "https://www.thehindu.com/news/national/india-us-trade-deal-is-close-to-culmination-goyal/article71749493.ece",
@@ -217,12 +223,6 @@
           "title": "US Partners Respond to New Tariffs With Anger, Diplomacy",
           "url": "https://www.bloomberg.com/news/videos/2026-11-27/us-partners-respond-to-new-tariffs-with-anger-diplomacy-video",
           "date": "2026-11-27T11:50:49Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Vietnam Expects to Sign US Trade Deal to Limit Tariff Hit",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/vietnam-expects-to-sign-us-trade-deal-to-limit-tariff-hit",
-          "date": "2026-11-27T06:44:25Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -281,34 +281,34 @@
     {
       "id": "energy_shipping",
       "title": "Oil and shipping",
-      "items": 27,
+      "items": 28,
       "publishers": 4,
       "positive": 5,
-      "negative": 5,
+      "negative": 6,
       "neutral": 17,
-      "languageIndex": -11.5,
+      "languageIndex": -16.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 40.7,
+      "sourceConcentration": 42.9,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "India poised to gain from global ship recycling surge amid maritime disruptions",
+          "url": "https://www.thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece",
+          "date": "2026-11-28T19:05:53Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
+          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+          "date": "2026-11-28T12:00:00Z",
+          "publisher": "news.un.org"
+        },
+        {
           "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
           "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-27T20:34:45Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Qatar’s LNG Export Push Provides Lifeline to South Asian Buyers",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/qatar-s-lng-export-push-provides-lifeline-to-south-asian-buyers",
-          "date": "2026-11-27T08:16:09Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-26T22:01:22Z",
           "publisher": "www.bbc.co.uk"
         }
       ],
@@ -372,13 +372,19 @@
       "positive": 0,
       "negative": 2,
       "neutral": 6,
-      "languageIndex": -12.5,
+      "languageIndex": -10.0,
       "label": "Mixed headline language",
-      "sourceConcentration": 50.0,
+      "sourceConcentration": 62.5,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
+          "date": "2026-11-28T11:23:11Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Power Outages, Flood Risks Linger as Storm Leaves East Coast",
           "url": "https://www.bloomberg.com/news/articles/2026-11-27/dangerous-nor-easter-storm-triggers-widespread-power-outages",
@@ -390,12 +396,6 @@
           "url": "https://www.bloomberg.com/news/articles/2026-11-27/copper-price-volatility-clouds-peru-s-el-nino-relief-spending",
           "date": "2026-11-27T14:00:00Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Broad-based pressure on food prices continues: RBI Bulletin",
-          "url": "https://www.thehindu.com/business/Economy/broad-based-pressure-on-food-prices-continues-rbi-bulletin/article71743566.ece",
-          "date": "2026-11-25T17:09:05Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Agri inputs; FMCG; Rural consumption",
@@ -531,37 +531,6 @@
       "hypothesisAsOf": null
     },
     {
-      "id": "tech_credit",
-      "title": "Technology credit",
-      "items": 1,
-      "publishers": 1,
-      "positive": 1,
-      "negative": 0,
-      "neutral": 0,
-      "languageIndex": 100.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 100.0,
-      "coverageSufficient": false,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Juicy 6% Yields Gain Appeal After Nvidia Drama: Credit Weekly",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-14/juicy-6-yields-gain-appeal-after-nvidia-drama-credit-weekly",
-          "date": "2026-11-14T20:00:00Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "",
-      "proxySectors": "",
-      "hypothesis": "",
-      "potentialUpside": "",
-      "potentialDownside": "",
-      "confirmation": "",
-      "invalidation": "",
-      "hypothesisAsOf": null
-    },
-    {
       "id": "credit_cds",
       "title": "Credit/CDS news",
       "items": 0,
@@ -629,41 +598,64 @@
       "confirmation": "",
       "invalidation": "",
       "hypothesisAsOf": null
+    },
+    {
+      "id": "tech_credit",
+      "title": "Technology credit",
+      "items": 0,
+      "publishers": 0,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 0,
+      "languageIndex": null,
+      "label": "Insufficient observations",
+      "sourceConcentration": null,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [],
+      "directSectors": "",
+      "proxySectors": "",
+      "hypothesis": "",
+      "potentialUpside": "",
+      "potentialDownside": "",
+      "confirmation": "",
+      "invalidation": "",
+      "hypothesisAsOf": null
     }
   ],
   "risks": [
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 146,
+      "items": 147,
       "publishers": 4,
       "positive": 6,
-      "negative": 61,
-      "neutral": 79,
-      "languageIndex": -35.4,
+      "negative": 60,
+      "neutral": 81,
+      "languageIndex": -35.1,
       "label": "Insufficient observations",
-      "sourceConcentration": 85.6,
+      "sourceConcentration": 85.7,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-          "date": "2026-11-28T06:39:08Z",
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+          "date": "2026-11-28T21:00:00Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/vujcic-and-kocher-hint-at-more-ecb-rate-hiking-kurier-reports",
-          "date": "2026-11-27T22:49:15Z",
+          "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
+          "date": "2026-11-28T14:39:36Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "RBI Governor pegs AI’s potential economic value to MSMEs at $685 billion, urges faster adoption",
-          "url": "https://www.thehindu.com/business/Industry/rbi-governor-pegs-ais-potential-economic-value-to-msmes-at-685-billion-urges-faster-adoption/article71751516.ece",
-          "date": "2026-11-27T16:46:37Z",
-          "publisher": "www.thehindu.com"
+          "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
+          "date": "2026-11-28T10:00:00Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Rate-sensitive credit; Real estate; Capital-intensive sectors",
@@ -678,34 +670,34 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 130,
+      "items": 128,
       "publishers": 3,
       "positive": 7,
       "negative": 49,
-      "neutral": 74,
-      "languageIndex": -41.4,
+      "neutral": 72,
+      "languageIndex": -42.1,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 55.4,
+      "sourceConcentration": 53.9,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-          "date": "2026-11-28T09:00:00Z",
+          "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
+          "date": "2026-11-28T16:18:32Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/jailed-brazil-beach-soccer-star-drawn-into-russia-us-spy-dispute",
-          "date": "2026-11-27T22:29:56Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+          "date": "2026-11-28T12:00:00Z",
+          "publisher": "news.un.org"
         },
         {
-          "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-27T18:42:50Z",
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-28T10:34:58Z",
           "publisher": "www.bbc.co.uk"
         }
       ],
@@ -721,34 +713,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 77,
+      "items": 80,
       "publishers": 3,
       "positive": 3,
       "negative": 6,
-      "neutral": 68,
-      "languageIndex": -3.7,
+      "neutral": 71,
+      "languageIndex": -3.6,
       "label": "Insufficient observations",
-      "sourceConcentration": 79.2,
+      "sourceConcentration": 80.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Taiwan Counts Votes in Close Local Elections as China Watches",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
-          "date": "2026-11-28T00:20:10Z",
+          "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
+          "date": "2026-11-28T14:53:09Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-27T21:55:53Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
+          "date": "2026-11-28T10:17:39Z",
+          "publisher": "www.bloomberg.com"
         },
         {
-          "title": "France Outlook Cut to Negative by S&P in Pre-Election Warning",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/france-outlook-cut-to-negative-by-s-p-in-pre-election-warning",
-          "date": "2026-11-27T21:17:53Z",
+          "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
+          "date": "2026-11-28T10:15:53Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -764,18 +756,24 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 49,
+      "items": 50,
       "publishers": 3,
-      "positive": 6,
+      "positive": 7,
       "negative": 35,
       "neutral": 8,
-      "languageIndex": -37.7,
+      "languageIndex": -36.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 77.6,
+      "sourceConcentration": 78.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
+          "date": "2026-11-28T11:17:38Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "India-U.S. trade deal is close to culmination: Goyal",
           "url": "https://www.thehindu.com/news/national/india-us-trade-deal-is-close-to-culmination-goyal/article71749493.ece",
@@ -786,12 +784,6 @@
           "title": "US Partners Respond to New Tariffs With Anger, Diplomacy",
           "url": "https://www.bloomberg.com/news/videos/2026-11-27/us-partners-respond-to-new-tariffs-with-anger-diplomacy-video",
           "date": "2026-11-27T11:50:49Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Vietnam Expects to Sign US Trade Deal to Limit Tariff Hit",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/vietnam-expects-to-sign-us-trade-deal-to-limit-tariff-hit",
-          "date": "2026-11-27T06:44:25Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -829,37 +821,6 @@
           "title": "Copper Slump Tests Kast’s Push to Rein In Chile’s Fiscal Deficit",
           "url": "https://www.bloomberg.com/news/articles/2026-11-23/copper-slump-tests-kast-s-push-to-rein-in-chile-s-fiscal-deficit",
           "date": "2026-11-23T11:00:00Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "",
-      "proxySectors": "",
-      "hypothesis": "",
-      "potentialUpside": "",
-      "potentialDownside": "",
-      "confirmation": "",
-      "invalidation": "",
-      "hypothesisAsOf": null
-    },
-    {
-      "id": "tech_credit",
-      "title": "Technology credit",
-      "items": 1,
-      "publishers": 1,
-      "positive": 1,
-      "negative": 0,
-      "neutral": 0,
-      "languageIndex": 100.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 100.0,
-      "coverageSufficient": false,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Juicy 6% Yields Gain Appeal After Nvidia Drama: Credit Weekly",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-14/juicy-6-yields-gain-appeal-after-nvidia-drama-credit-weekly",
-          "date": "2026-11-14T20:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -917,6 +878,29 @@
       "confirmation": "",
       "invalidation": "",
       "hypothesisAsOf": null
+    },
+    {
+      "id": "tech_credit",
+      "title": "Technology credit",
+      "items": 0,
+      "publishers": 0,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 0,
+      "languageIndex": null,
+      "label": "Insufficient observations",
+      "sourceConcentration": null,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [],
+      "directSectors": "",
+      "proxySectors": "",
+      "hypothesis": "",
+      "potentialUpside": "",
+      "potentialDownside": "",
+      "confirmation": "",
+      "invalidation": "",
+      "hypothesisAsOf": null
     }
   ],
   "topPublishers": [
@@ -942,7 +926,7 @@
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 39,
+    "reportedScanCount": 40,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
