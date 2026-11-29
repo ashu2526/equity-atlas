@@ -1,40 +1,46 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T21:11:25.686882Z",
+  "generatedAt": "2026-11-29T09:06:48.524977Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
-    "start": "2026-11-14",
-    "end": "2026-11-28",
+    "start": "2026-11-15",
+    "end": "2026-11-29",
     "days": 14
   },
   "overall": {
-    "items": 627,
+    "items": 625,
     "publishers": 5,
-    "positive": 65,
+    "positive": 63,
     "negative": 166,
     "neutral": 396,
-    "languageIndex": -17.3,
+    "languageIndex": -17.5,
     "label": "Mostly negative headline language",
-    "sourceConcentration": 67.0,
+    "sourceConcentration": 66.4,
     "coverageSufficient": true
   },
   "topics": [
     {
       "id": "ai_rotation",
       "title": "AI rotation",
-      "items": 158,
+      "items": 159,
       "publishers": 3,
       "positive": 20,
       "negative": 11,
-      "neutral": 127,
+      "neutral": 128,
       "languageIndex": 4.8,
       "label": "Mixed headline language",
-      "sourceConcentration": 67.7,
+      "sourceConcentration": 67.3,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T02:28:05Z",
+          "publisher": "www.bbc.co.uk"
+        },
         {
           "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
           "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
@@ -45,12 +51,6 @@
           "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
           "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
           "date": "2026-11-27T16:49:08Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Nvidia Chips Turn Up at China Site Linked to Alice Huang",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-chips-turn-up-at-china-site-linked-to-alice-huang-video",
-          "date": "2026-11-27T12:42:39Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -66,14 +66,14 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 147,
+      "items": 145,
       "publishers": 4,
       "positive": 6,
-      "negative": 60,
-      "neutral": 81,
-      "languageIndex": -35.1,
+      "negative": 59,
+      "neutral": 80,
+      "languageIndex": -35.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 85.7,
+      "sourceConcentration": 85.5,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -109,18 +109,24 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 128,
+      "items": 126,
       "publishers": 3,
-      "positive": 7,
-      "negative": 49,
-      "neutral": 72,
-      "languageIndex": -42.1,
+      "positive": 6,
+      "negative": 50,
+      "neutral": 70,
+      "languageIndex": -43.6,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.9,
+      "sourceConcentration": 53.2,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-28T23:14:55Z",
+          "publisher": "www.bbc.co.uk"
+        },
         {
           "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
@@ -132,12 +138,6 @@
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
           "date": "2026-11-28T12:00:00Z",
           "publisher": "news.un.org"
-        },
-        {
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28T10:34:58Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -152,34 +152,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 80,
+      "items": 82,
       "publishers": 3,
       "positive": 3,
       "negative": 6,
-      "neutral": 71,
-      "languageIndex": -3.6,
+      "neutral": 73,
+      "languageIndex": -3.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 80.0,
+      "sourceConcentration": 78.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
-          "date": "2026-11-28T14:53:09Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T08:04:28Z",
+          "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-          "date": "2026-11-28T10:17:39Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T07:19:21Z",
+          "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-          "date": "2026-11-28T10:15:53Z",
+          "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing",
+          "date": "2026-11-29T07:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -195,18 +195,24 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 50,
+      "items": 51,
       "publishers": 3,
       "positive": 7,
       "negative": 35,
-      "neutral": 8,
-      "languageIndex": -36.3,
+      "neutral": 9,
+      "languageIndex": -39.7,
       "label": "Insufficient observations",
-      "sourceConcentration": 78.0,
+      "sourceConcentration": 76.5,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+          "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+          "date": "2026-11-29T05:43:03Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
@@ -218,12 +224,6 @@
           "url": "https://www.thehindu.com/news/national/india-us-trade-deal-is-close-to-culmination-goyal/article71749493.ece",
           "date": "2026-11-27T15:18:46Z",
           "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "US Partners Respond to New Tariffs With Anger, Diplomacy",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-27/us-partners-respond-to-new-tariffs-with-anger-diplomacy-video",
-          "date": "2026-11-27T11:50:49Z",
-          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Exporters; Solar equipment; Chemicals; Auto ancillaries",
@@ -281,14 +281,14 @@
     {
       "id": "energy_shipping",
       "title": "Oil and shipping",
-      "items": 28,
+      "items": 27,
       "publishers": 4,
       "positive": 5,
       "negative": 6,
-      "neutral": 17,
-      "languageIndex": -16.7,
-      "label": "Mixed headline language",
-      "sourceConcentration": 42.9,
+      "neutral": 16,
+      "languageIndex": -17.5,
+      "label": "Mostly negative headline language",
+      "sourceConcentration": 44.4,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -324,15 +324,15 @@
     {
       "id": "defence_capex",
       "title": "Defense",
-      "items": 17,
+      "items": 16,
       "publishers": 3,
-      "positive": 2,
+      "positive": 1,
       "negative": 0,
       "neutral": 15,
-      "languageIndex": 5.1,
-      "label": "Insufficient observations",
-      "sourceConcentration": 76.5,
-      "coverageSufficient": false,
+      "languageIndex": 2.8,
+      "label": "Mixed headline language",
+      "sourceConcentration": 75.0,
+      "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
@@ -627,14 +627,14 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 147,
+      "items": 145,
       "publishers": 4,
       "positive": 6,
-      "negative": 60,
-      "neutral": 81,
-      "languageIndex": -35.1,
+      "negative": 59,
+      "neutral": 80,
+      "languageIndex": -35.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 85.7,
+      "sourceConcentration": 85.5,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -670,18 +670,24 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 128,
+      "items": 126,
       "publishers": 3,
-      "positive": 7,
-      "negative": 49,
-      "neutral": 72,
-      "languageIndex": -42.1,
+      "positive": 6,
+      "negative": 50,
+      "neutral": 70,
+      "languageIndex": -43.6,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.9,
+      "sourceConcentration": 53.2,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-28T23:14:55Z",
+          "publisher": "www.bbc.co.uk"
+        },
         {
           "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
@@ -693,12 +699,6 @@
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
           "date": "2026-11-28T12:00:00Z",
           "publisher": "news.un.org"
-        },
-        {
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28T10:34:58Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -713,34 +713,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 80,
+      "items": 82,
       "publishers": 3,
       "positive": 3,
       "negative": 6,
-      "neutral": 71,
-      "languageIndex": -3.6,
+      "neutral": 73,
+      "languageIndex": -3.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 80.0,
+      "sourceConcentration": 78.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
-          "date": "2026-11-28T14:53:09Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T08:04:28Z",
+          "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-          "date": "2026-11-28T10:17:39Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T07:19:21Z",
+          "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-          "date": "2026-11-28T10:15:53Z",
+          "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing",
+          "date": "2026-11-29T07:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -756,18 +756,24 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 50,
+      "items": 51,
       "publishers": 3,
       "positive": 7,
       "negative": 35,
-      "neutral": 8,
-      "languageIndex": -36.3,
+      "neutral": 9,
+      "languageIndex": -39.7,
       "label": "Insufficient observations",
-      "sourceConcentration": 78.0,
+      "sourceConcentration": 76.5,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+          "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+          "date": "2026-11-29T05:43:03Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
@@ -779,12 +785,6 @@
           "url": "https://www.thehindu.com/news/national/india-us-trade-deal-is-close-to-culmination-goyal/article71749493.ece",
           "date": "2026-11-27T15:18:46Z",
           "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "US Partners Respond to New Tariffs With Anger, Diplomacy",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-27/us-partners-respond-to-new-tariffs-with-anger-diplomacy-video",
-          "date": "2026-11-27T11:50:49Z",
-          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Exporters; Solar equipment; Chemicals; Auto ancillaries",
@@ -906,15 +906,15 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 420
+      "stories": 415
     },
     {
       "publisher": "www.bbc.co.uk",
-      "stories": 106
+      "stories": 108
     },
     {
       "publisher": "www.thehindu.com",
-      "stories": 78
+      "stories": 79
     },
     {
       "publisher": "news.un.org",
@@ -926,7 +926,7 @@
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 40,
+    "reportedScanCount": 41,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
