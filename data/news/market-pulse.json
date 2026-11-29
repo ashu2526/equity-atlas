@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T09:06:48.524977Z",
+  "generatedAt": "2026-11-29T21:24:51.973791Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
@@ -9,28 +9,28 @@
     "days": 14
   },
   "overall": {
-    "items": 625,
+    "items": 622,
     "publishers": 5,
-    "positive": 63,
-    "negative": 166,
-    "neutral": 396,
-    "languageIndex": -17.5,
-    "label": "Mostly negative headline language",
-    "sourceConcentration": 66.4,
+    "positive": 62,
+    "negative": 160,
+    "neutral": 400,
+    "languageIndex": -16.0,
+    "label": "Mixed headline language",
+    "sourceConcentration": 66.2,
     "coverageSufficient": true
   },
   "topics": [
     {
       "id": "ai_rotation",
       "title": "AI rotation",
-      "items": 159,
+      "items": 150,
       "publishers": 3,
-      "positive": 20,
-      "negative": 11,
-      "neutral": 128,
-      "languageIndex": 4.8,
+      "positive": 19,
+      "negative": 9,
+      "neutral": 122,
+      "languageIndex": 5.4,
       "label": "Mixed headline language",
-      "sourceConcentration": 67.3,
+      "sourceConcentration": 66.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -69,15 +69,21 @@
       "items": 145,
       "publishers": 4,
       "positive": 6,
-      "negative": 59,
-      "neutral": 80,
-      "languageIndex": -35.0,
+      "negative": 58,
+      "neutral": 81,
+      "languageIndex": -34.8,
       "label": "Insufficient observations",
       "sourceConcentration": 85.5,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+          "date": "2026-11-29T20:00:00Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
@@ -88,12 +94,6 @@
           "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
           "date": "2026-11-28T14:39:36Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-          "date": "2026-11-28T10:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -112,32 +112,32 @@
       "items": 126,
       "publishers": 3,
       "positive": 6,
-      "negative": 50,
-      "neutral": 70,
-      "languageIndex": -43.6,
+      "negative": 48,
+      "neutral": 72,
+      "languageIndex": -40.7,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.2,
+      "sourceConcentration": 54.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28T23:14:55Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
-          "date": "2026-11-28T16:18:32Z",
+          "title": "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+          "date": "2026-11-29T20:04:13Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-          "date": "2026-11-28T12:00:00Z",
+          "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+          "date": "2026-11-29T12:00:00Z",
           "publisher": "news.un.org"
+        },
+        {
+          "title": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/russia-s-fuel-shortage-not-being-felt-yet-novak-tells-vesti",
+          "date": "2026-11-29T10:41:43Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -152,34 +152,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 82,
+      "items": 84,
       "publishers": 3,
       "positive": 3,
       "negative": 6,
-      "neutral": 73,
-      "languageIndex": -3.3,
+      "neutral": 75,
+      "languageIndex": -3.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 78.0,
+      "sourceConcentration": 76.2,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Spaniards vote in general election with PM Sanchez in tight race",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T08:04:28Z",
+          "title": "Spanish Right-Wing Bloc Set to Win Majority in General Election",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-right-wing-bloc-set-to-win-majority-in-general-election",
+          "date": "2026-11-29T19:02:47Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Switzerland votes to ease strict arms export rules",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T14:09:46Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T07:19:21Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing",
-          "date": "2026-11-29T07:00:00Z",
+          "title": "India Opposition Scrambles to Halt Modi’s Parliament Expansion",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/india-opposition-scrambles-to-halt-modi-s-parliament-expansion",
+          "date": "2026-11-29T11:38:59Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -281,18 +281,24 @@
     {
       "id": "energy_shipping",
       "title": "Oil and shipping",
-      "items": 27,
+      "items": 28,
       "publishers": 4,
       "positive": 5,
       "negative": 6,
-      "neutral": 16,
+      "neutral": 17,
       "languageIndex": -17.5,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 44.4,
+      "sourceConcentration": 42.9,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+          "date": "2026-11-29T09:43:48Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "India poised to gain from global ship recycling surge amid maritime disruptions",
           "url": "https://www.thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece",
@@ -304,12 +310,6 @@
           "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
           "date": "2026-11-28T12:00:00Z",
           "publisher": "news.un.org"
-        },
-        {
-          "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-          "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-27T20:34:45Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
@@ -324,35 +324,35 @@
     {
       "id": "defence_capex",
       "title": "Defense",
-      "items": 16,
+      "items": 18,
       "publishers": 3,
       "positive": 1,
       "negative": 0,
-      "neutral": 15,
-      "languageIndex": 2.8,
-      "label": "Mixed headline language",
-      "sourceConcentration": 75.0,
-      "coverageSufficient": true,
+      "neutral": 17,
+      "languageIndex": 2.4,
+      "label": "Insufficient observations",
+      "sourceConcentration": 77.8,
+      "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Supreme Court Mulls ‘Assault Weapon’ Bans Sought by Shooting Victims",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/supreme-court-mulls-assault-weapon-bans-sought-by-shooting-victims",
+          "date": "2026-11-29T19:00:00Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
+          "date": "2026-11-29T12:59:06Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Can Andy Burnham Finally Build UK Civil Defense With ‘Be Ready’?",
           "url": "https://www.bloomberg.com/news/articles/2026-11-27/can-andy-burnham-finally-build-uk-civil-defense-with-be-ready",
           "date": "2026-11-27T05:00:24Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Canada Government Spending Slowed in 2025 as Defense Jumped",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-26/canada-government-spending-slowed-in-2025-as-defense-jumped",
-          "date": "2026-11-26T16:37:41Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Defence Space Agency seeks Indian partners for AI, anti-jamming and space surveillance tech",
-          "url": "https://www.thehindu.com/business/defence-space-agency-seeks-indian-partners-for-ai-anti-jamming-and-space-surveillance-tech/article71745735.ece",
-          "date": "2026-11-26T09:23:56Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Defence electronics; Aerospace",
@@ -367,15 +367,15 @@
     {
       "id": "climate_agri",
       "title": "Monsoon and agriculture",
-      "items": 8,
+      "items": 7,
       "publishers": 4,
       "positive": 0,
-      "negative": 2,
+      "negative": 1,
       "neutral": 6,
-      "languageIndex": -10.0,
-      "label": "Mixed headline language",
-      "sourceConcentration": 62.5,
-      "coverageSufficient": true,
+      "languageIndex": -6.2,
+      "label": "Insufficient observations",
+      "sourceConcentration": 57.1,
+      "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
@@ -630,15 +630,21 @@
       "items": 145,
       "publishers": 4,
       "positive": 6,
-      "negative": 59,
-      "neutral": 80,
-      "languageIndex": -35.0,
+      "negative": 58,
+      "neutral": 81,
+      "languageIndex": -34.8,
       "label": "Insufficient observations",
       "sourceConcentration": 85.5,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+          "date": "2026-11-29T20:00:00Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
@@ -649,12 +655,6 @@
           "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
           "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
           "date": "2026-11-28T14:39:36Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-          "date": "2026-11-28T10:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -673,32 +673,32 @@
       "items": 126,
       "publishers": 3,
       "positive": 6,
-      "negative": 50,
-      "neutral": 70,
-      "languageIndex": -43.6,
+      "negative": 48,
+      "neutral": 72,
+      "languageIndex": -40.7,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.2,
+      "sourceConcentration": 54.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28T23:14:55Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
-          "date": "2026-11-28T16:18:32Z",
+          "title": "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+          "date": "2026-11-29T20:04:13Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-          "date": "2026-11-28T12:00:00Z",
+          "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+          "date": "2026-11-29T12:00:00Z",
           "publisher": "news.un.org"
+        },
+        {
+          "title": "Russia’s Fuel Shortage Not ‘Being Felt’ Yet, Novak Tells Vesti",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/russia-s-fuel-shortage-not-being-felt-yet-novak-tells-vesti",
+          "date": "2026-11-29T10:41:43Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -713,34 +713,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 82,
+      "items": 84,
       "publishers": 3,
       "positive": 3,
       "negative": 6,
-      "neutral": 73,
-      "languageIndex": -3.3,
+      "neutral": 75,
+      "languageIndex": -3.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 78.0,
+      "sourceConcentration": 76.2,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Spaniards vote in general election with PM Sanchez in tight race",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T08:04:28Z",
+          "title": "Spanish Right-Wing Bloc Set to Win Majority in General Election",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-right-wing-bloc-set-to-win-majority-in-general-election",
+          "date": "2026-11-29T19:02:47Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Switzerland votes to ease strict arms export rules",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T14:09:46Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T07:19:21Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing",
-          "date": "2026-11-29T07:00:00Z",
+          "title": "India Opposition Scrambles to Halt Modi’s Parliament Expansion",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/india-opposition-scrambles-to-halt-modi-s-parliament-expansion",
+          "date": "2026-11-29T11:38:59Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -906,7 +906,7 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 415
+      "stories": 412
     },
     {
       "publisher": "www.bbc.co.uk",
@@ -926,7 +926,7 @@
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 41,
+    "reportedScanCount": 42,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
