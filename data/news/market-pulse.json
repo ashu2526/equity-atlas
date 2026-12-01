@@ -1,99 +1,56 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T10:16:24.628756Z",
+  "generatedAt": "2026-12-01T04:03:12.859295Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
-    "start": "2026-11-16",
-    "end": "2026-11-30",
+    "start": "2026-11-17",
+    "end": "2026-12-01",
     "days": 14
   },
   "overall": {
-    "items": 621,
+    "items": 616,
     "publishers": 5,
-    "positive": 58,
-    "negative": 162,
-    "neutral": 401,
-    "languageIndex": -16.6,
+    "positive": 57,
+    "negative": 159,
+    "neutral": 400,
+    "languageIndex": -16.1,
     "label": "Mixed headline language",
-    "sourceConcentration": 67.6,
+    "sourceConcentration": 66.2,
     "coverageSufficient": true
   },
   "topics": [
     {
-      "id": "ai_rotation",
-      "title": "AI rotation",
-      "items": 148,
-      "publishers": 3,
-      "positive": 18,
-      "negative": 9,
-      "neutral": 121,
-      "languageIndex": 5.1,
-      "label": "Mixed headline language",
-      "sourceConcentration": 64.9,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-30T09:52:04Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Google halts 'illegal construction' of Belgian AI data centre",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T02:28:05Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28T11:35:34Z",
-          "publisher": "www.bbc.co.uk"
-        }
-      ],
-      "directSectors": "Data centre capex; Semiconductors; AI infrastructure",
-      "proxySectors": "India domestic financials; IT Services; Grid equipment",
-      "hypothesis": "Cooling in crowded trades",
-      "potentialUpside": "Relative rotation to India; lower-multiple cash earners",
-      "potentialDownside": "Data-centre value chain may still have structural orders; IT AI demand mixed",
-      "confirmation": "Capex guidance cuts; AI basket underperforms broad market",
-      "invalidation": "Capex/order data beats; risk appetite recovers",
-      "hypothesisAsOf": "2026-11-10"
-    },
-    {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 147,
+      "items": 142,
       "publishers": 4,
       "positive": 6,
-      "negative": 60,
-      "neutral": 81,
-      "languageIndex": -35.7,
+      "negative": 58,
+      "neutral": 78,
+      "languageIndex": -36.4,
       "label": "Insufficient observations",
-      "sourceConcentration": 86.4,
+      "sourceConcentration": 86.6,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Italian Inflation Stays at Highest Among Top European Economies",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/italian-inflation-stays-at-highest-among-top-european-economies",
-          "date": "2026-11-30T10:10:13Z",
+          "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/rupee-bulls-bet-on-more-gains-as-rbi-looks-set-to-hike-rates",
+          "date": "2026-12-01T02:31:47Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear",
-          "date": "2026-11-30T09:46:25Z",
+          "title": "Food Sends UK Shop Price Inflation to 33-Month High, BRC Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/food-sends-uk-shop-price-inflation-to-33-month-high-brc-says",
+          "date": "2026-12-01T00:01:00Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
-          "date": "2026-11-30T09:13:22Z",
+          "title": "Brazil’s Job Creation Plunges as Central Bank Keep Rates High",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/brazil-s-job-creation-plunges-as-central-bank-keep-rates-high",
+          "date": "2026-11-30T17:50:12Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -107,37 +64,80 @@
       "hypothesisAsOf": "2026-10-23"
     },
     {
-      "id": "geopolitics",
-      "title": "Geopolitics",
-      "items": 122,
+      "id": "ai_rotation",
+      "title": "AI rotation",
+      "items": 140,
       "publishers": 3,
-      "positive": 5,
-      "negative": 47,
-      "neutral": 70,
-      "languageIndex": -41.6,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 55.7,
+      "positive": 17,
+      "negative": 7,
+      "neutral": 116,
+      "languageIndex": 6.4,
+      "label": "Mixed headline language",
+      "sourceConcentration": 63.6,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/iran-s-currency-weakens-to-fresh-record-as-us-blockade-bites",
-          "date": "2026-11-30T09:10:30Z",
+          "title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing",
+          "date": "2026-12-01T00:33:48Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Canada, Ukraine, Turkey Move Ahead With $4.3 Billion Defense Bank in Luxembourg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-ukraine-turkey-move-ahead-with-4-3-billion-defense-bank-in-luxembourg",
-          "date": "2026-11-30T08:00:00Z",
-          "publisher": "www.bloomberg.com"
+          "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-01T00:04:39Z",
+          "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Israel Unity Government Talks Break Down",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/israel-unity-government-talks-break-down-video",
-          "date": "2026-11-30T07:22:24Z",
+          "title": "Nvidia's Huang to Face Congress This Week",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/balance-of-power-late-edition-11-30-2026-video",
+          "date": "2026-11-30T23:59:38Z",
           "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Data centre capex; Semiconductors; AI infrastructure",
+      "proxySectors": "India domestic financials; IT Services; Grid equipment",
+      "hypothesis": "Cooling in crowded trades",
+      "potentialUpside": "Relative rotation to India; lower-multiple cash earners",
+      "potentialDownside": "Data-centre value chain may still have structural orders; IT AI demand mixed",
+      "confirmation": "Capex guidance cuts; AI basket underperforms broad market",
+      "invalidation": "Capex/order data beats; risk appetite recovers",
+      "hypothesisAsOf": "2026-11-10"
+    },
+    {
+      "id": "geopolitics",
+      "title": "Geopolitics",
+      "items": 120,
+      "publishers": 3,
+      "positive": 4,
+      "negative": 45,
+      "neutral": 71,
+      "languageIndex": -39.7,
+      "label": "Mostly negative headline language",
+      "sourceConcentration": 55.0,
+      "coverageSufficient": true,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-30T22:03:24Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+          "date": "2026-11-30T12:00:00Z",
+          "publisher": "news.un.org"
+        },
+        {
+          "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+          "date": "2026-11-30T12:00:00Z",
+          "publisher": "news.un.org"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -152,34 +152,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 88,
-      "publishers": 3,
+      "items": 95,
+      "publishers": 4,
       "positive": 3,
       "negative": 6,
-      "neutral": 79,
-      "languageIndex": -3.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 78.4,
-      "coverageSufficient": false,
+      "neutral": 86,
+      "languageIndex": -2.0,
+      "label": "Mixed headline language",
+      "sourceConcentration": 74.7,
+      "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-30T09:52:04Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Modi Moves to Expand Parliament, Splitting Opposition Ranks",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/modi-moves-to-expand-parliament-splitting-opposition-video",
-          "date": "2026-11-30T07:58:21Z",
+          "title": "Modi Pushes Ahead With Historic Expansion of India’s Parliament",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/modi-pushes-ahead-with-historic-expansion-of-india-s-parliament",
+          "date": "2026-12-01T02:54:08Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Spanish Election: Sánchez Defeated By Conservatives & Far-Right",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/daybreak-europe-11-30-2026-video",
-          "date": "2026-11-30T07:49:25Z",
+          "title": "India could get a bigger parliament - but will that make democracy stronger?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-01T00:03:12Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Nvidia's Huang to Face Congress This Week",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/balance-of-power-late-edition-11-30-2026-video",
+          "date": "2026-11-30T23:59:38Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -195,35 +195,35 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 53,
+      "items": 54,
       "publishers": 3,
       "positive": 7,
-      "negative": 37,
+      "negative": 38,
       "neutral": 9,
-      "languageIndex": -40.3,
+      "languageIndex": -40.6,
       "label": "Insufficient observations",
-      "sourceConcentration": 77.4,
+      "sourceConcentration": 77.8,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Australia Set to Approve FTA with Europe as US Adds to Tariffs",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/australia-set-to-approve-fta-with-europe-as-us-adds-to-tariffs",
+          "date": "2026-11-30T22:50:31Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Trump’s new tariffs",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs",
+          "date": "2026-11-30T12:00:01Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "Singapore PM Wong Vows to Contest ‘Misguided’ US Tariff Claims",
           "url": "https://www.bloomberg.com/news/articles/2026-11-30/singapore-pm-wong-vows-to-contest-misguided-us-tariff-claims",
           "date": "2026-11-30T09:32:42Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "US Trade Team in India For Negotiations After New Trump Tariffs",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-trade-team-in-india-for-negotiations-after-new-trump-tariffs",
-          "date": "2026-11-30T08:27:01Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
-          "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
-          "date": "2026-11-29T05:43:03Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Exporters; Solar equipment; Chemicals; Auto ancillaries",
@@ -240,32 +240,32 @@
       "title": "India flows",
       "items": 30,
       "publishers": 2,
-      "positive": 15,
+      "positive": 16,
       "negative": 5,
-      "neutral": 10,
-      "languageIndex": 41.1,
+      "neutral": 9,
+      "languageIndex": 50.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 93.3,
+      "sourceConcentration": 90.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/rupee-bulls-bet-on-more-gains-as-rbi-looks-set-to-hike-rates",
+          "date": "2026-12-01T02:31:47Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally",
+          "url": "https://www.thehindu.com/business/nifty-reclaims-26000-erases-2026-losses-as-record-fpi-inflows-fuel-november-rally/article71761198.ece",
+          "date": "2026-11-30T16:25:03Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
           "title": "Rupee nosedives 60 paise to settle at 92.98 against U.S. dollar",
           "url": "https://www.thehindu.com/business/Industry/rupee-nosedives-60-paise-to-settle-at-9298-against-us-dollar/article71750458.ece",
           "date": "2026-11-27T11:58:57Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Stock markets snap two-day rally; Sensex tanks 989 points amid profit booking",
-          "url": "https://www.thehindu.com/business/markets/stock-markets-snap-two-day-rally-sensex-tanks-989-points-amid-profit-booking/article71750358.ece",
-          "date": "2026-11-27T11:35:47Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Rupee plunges 24 paise to 92.62 against U.S. dollar",
-          "url": "https://www.thehindu.com/business/markets/rupee-plunges-24-paise-to-9262-against-us-dollar/article71749383.ece",
-          "date": "2026-11-27T04:23:18Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -281,35 +281,35 @@
     {
       "id": "energy_shipping",
       "title": "Oil and shipping",
-      "items": 28,
+      "items": 29,
       "publishers": 4,
       "positive": 4,
       "negative": 6,
-      "neutral": 18,
-      "languageIndex": -19.6,
+      "neutral": 19,
+      "languageIndex": -19.7,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 42.9,
+      "sourceConcentration": 44.8,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "IGU sees LNG trucking as key to India’s cleaner, cheaper freight future",
+          "url": "https://www.thehindu.com/business/igu-sees-lng-trucking-as-key-to-indias-cleaner-cheaper-freight-future/article71762181.ece",
+          "date": "2026-11-30T17:34:42Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
+          "title": "Beyond the ship deck: Indian Maritime University steers students toward a shipbuilding boom",
+          "url": "https://www.thehindu.com/education/beyond-the-ship-deck-indian-maritime-university-steers-students-toward-a-shipbuilding-boom/article71761099.ece",
+          "date": "2026-11-30T13:38:00Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
           "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
           "url": "https://www.thehindu.com/news/national/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article71759665.ece",
           "date": "2026-11-30T04:59:17Z",
           "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "China LNG Imports Set to Slide in November as High Prices Bite",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-lng-imports-set-to-slide-in-november-as-high-prices-bite",
-          "date": "2026-11-30T04:54:42Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-          "date": "2026-11-29T09:43:48Z",
-          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
@@ -325,33 +325,33 @@
       "id": "defence_capex",
       "title": "Defense",
       "items": 18,
-      "publishers": 3,
+      "publishers": 4,
       "positive": 1,
-      "negative": 0,
-      "neutral": 17,
-      "languageIndex": 2.4,
-      "label": "Insufficient observations",
-      "sourceConcentration": 77.8,
-      "coverageSufficient": false,
+      "negative": 2,
+      "neutral": 15,
+      "languageIndex": -31.2,
+      "label": "Mostly negative headline language",
+      "sourceConcentration": 66.7,
+      "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-30T19:37:09Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+          "date": "2026-11-30T12:00:00Z",
+          "publisher": "news.un.org"
+        },
+        {
           "title": "Poland Gets US Pledge to Mutual Defense in Nawrocki-Trump Call",
           "url": "https://www.bloomberg.com/news/articles/2026-11-30/poland-gets-us-pledge-to-mutual-defense-in-nawrocki-trump-call",
           "date": "2026-11-30T09:40:48Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Canada, Ukraine, Turkey Move Ahead With $4.3 Billion Defense Bank in Luxembourg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-ukraine-turkey-move-ahead-with-4-3-billion-defense-bank-in-luxembourg",
-          "date": "2026-11-30T08:00:00Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Supreme Court Mulls ‘Assault Weapon’ Bans Sought by Shooting Victims",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/supreme-court-mulls-assault-weapon-bans-sought-by-shooting-victims",
-          "date": "2026-11-29T19:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -363,6 +363,49 @@
       "confirmation": "Enacted procurement budgets, contracts, deliveries",
       "invalidation": "Canceled tenders, delayed acceptance",
       "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "climate_agri",
+      "title": "Monsoon and agriculture",
+      "items": 7,
+      "publishers": 4,
+      "positive": 0,
+      "negative": 1,
+      "neutral": 6,
+      "languageIndex": -6.2,
+      "label": "Insufficient observations",
+      "sourceConcentration": 57.1,
+      "coverageSufficient": false,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-01T02:05:08Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
+          "date": "2026-11-28T11:23:11Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Power Outages, Flood Risks Linger as Storm Leaves East Coast",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-27/dangerous-nor-easter-storm-triggers-widespread-power-outages",
+          "date": "2026-11-27T14:20:06Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Agri inputs; FMCG; Rural consumption",
+      "proxySectors": "Tractors; Two-wheelers; Irrigation; Insurance",
+      "hypothesis": "Risk / proxy",
+      "potentialUpside": "Irrigation/replacement agriculture if demand holds",
+      "potentialDownside": "Food-cost and rural income hit",
+      "confirmation": "Rainfall and sowing data consistent with demand",
+      "invalidation": "Weather forecast not realized in yields",
+      "hypothesisAsOf": "2026-10-23"
     },
     {
       "id": "healthcare",
@@ -380,6 +423,12 @@
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Zydus to acquire Swiss injectable drugmaker Sintetica",
+          "url": "https://www.thehindu.com/business/Industry/zydus-to-acquire-swiss-injectable-drugmaker-sintetica/article71761948.ece",
+          "date": "2026-11-30T17:06:09Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
           "title": "Energy price increase 'could put me in hospital'",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1g42x2wzo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-25T17:26:13Z",
@@ -389,12 +438,6 @@
           "title": "Healthcare AI: hospitals lack capacity to measure real-world patient outcomes, warns French expert",
           "url": "https://www.thehindu.com/business/Industry/healthcare-ai-hospitals-lack-capacity-to-measure-real-world-patient-outcomes-warns-french-expert/article71723894.ece",
           "date": "2026-11-20T11:32:42Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Bajaj Group-backed BIHS to invest ₹2,500 cr. in healthcare venture Nivara, target 10-plus cities",
-          "url": "https://www.thehindu.com/business/Industry/bajaj-group-backed-bihs-to-invest-2500-cr-in-healthcare-venture-nivara-target-10-plus-cities/article71720465.ece",
-          "date": "2026-11-19T14:56:35Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -406,49 +449,6 @@
       "confirmation": "Hospital-level EBITDA and cash ROIC improve",
       "invalidation": "New beds fail to cover fixed overhead",
       "hypothesisAsOf": "2026-11-11"
-    },
-    {
-      "id": "climate_agri",
-      "title": "Monsoon and agriculture",
-      "items": 6,
-      "publishers": 3,
-      "positive": 0,
-      "negative": 1,
-      "neutral": 5,
-      "languageIndex": -8.3,
-      "label": "Insufficient observations",
-      "sourceConcentration": 66.7,
-      "coverageSufficient": false,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
-          "date": "2026-11-28T11:23:11Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Power Outages, Flood Risks Linger as Storm Leaves East Coast",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/dangerous-nor-easter-storm-triggers-widespread-power-outages",
-          "date": "2026-11-27T14:20:06Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Copper Price Volatility Clouds Peru’s El Niño Relief Spending",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-27/copper-price-volatility-clouds-peru-s-el-nino-relief-spending",
-          "date": "2026-11-27T14:00:00Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Agri inputs; FMCG; Rural consumption",
-      "proxySectors": "Tractors; Two-wheelers; Irrigation; Insurance",
-      "hypothesis": "Risk / proxy",
-      "potentialUpside": "Irrigation/replacement agriculture if demand holds",
-      "potentialDownside": "Food-cost and rural income hit",
-      "confirmation": "Rainfall and sowing data consistent with demand",
-      "invalidation": "Weather forecast not realized in yields",
-      "hypothesisAsOf": "2026-10-23"
     },
     {
       "id": "auto_consumer",
@@ -633,34 +633,34 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 147,
+      "items": 142,
       "publishers": 4,
       "positive": 6,
-      "negative": 60,
-      "neutral": 81,
-      "languageIndex": -35.7,
+      "negative": 58,
+      "neutral": 78,
+      "languageIndex": -36.4,
       "label": "Insufficient observations",
-      "sourceConcentration": 86.4,
+      "sourceConcentration": 86.6,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Italian Inflation Stays at Highest Among Top European Economies",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/italian-inflation-stays-at-highest-among-top-european-economies",
-          "date": "2026-11-30T10:10:13Z",
+          "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/rupee-bulls-bet-on-more-gains-as-rbi-looks-set-to-hike-rates",
+          "date": "2026-12-01T02:31:47Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear",
-          "date": "2026-11-30T09:46:25Z",
+          "title": "Food Sends UK Shop Price Inflation to 33-Month High, BRC Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/food-sends-uk-shop-price-inflation-to-33-month-high-brc-says",
+          "date": "2026-12-01T00:01:00Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
-          "date": "2026-11-30T09:13:22Z",
+          "title": "Brazil’s Job Creation Plunges as Central Bank Keep Rates High",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/brazil-s-job-creation-plunges-as-central-bank-keep-rates-high",
+          "date": "2026-11-30T17:50:12Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -676,35 +676,35 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 122,
+      "items": 120,
       "publishers": 3,
-      "positive": 5,
-      "negative": 47,
-      "neutral": 70,
-      "languageIndex": -41.6,
+      "positive": 4,
+      "negative": 45,
+      "neutral": 71,
+      "languageIndex": -39.7,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 55.7,
+      "sourceConcentration": 55.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/iran-s-currency-weakens-to-fresh-record-as-us-blockade-bites",
-          "date": "2026-11-30T09:10:30Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-30T22:03:24Z",
+          "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Canada, Ukraine, Turkey Move Ahead With $4.3 Billion Defense Bank in Luxembourg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-ukraine-turkey-move-ahead-with-4-3-billion-defense-bank-in-luxembourg",
-          "date": "2026-11-30T08:00:00Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+          "date": "2026-11-30T12:00:00Z",
+          "publisher": "news.un.org"
         },
         {
-          "title": "Israel Unity Government Talks Break Down",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/israel-unity-government-talks-break-down-video",
-          "date": "2026-11-30T07:22:24Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+          "date": "2026-11-30T12:00:00Z",
+          "publisher": "news.un.org"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -719,34 +719,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 88,
-      "publishers": 3,
+      "items": 95,
+      "publishers": 4,
       "positive": 3,
       "negative": 6,
-      "neutral": 79,
-      "languageIndex": -3.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 78.4,
-      "coverageSufficient": false,
+      "neutral": 86,
+      "languageIndex": -2.0,
+      "label": "Mixed headline language",
+      "sourceConcentration": 74.7,
+      "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-30T09:52:04Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Modi Moves to Expand Parliament, Splitting Opposition Ranks",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/modi-moves-to-expand-parliament-splitting-opposition-video",
-          "date": "2026-11-30T07:58:21Z",
+          "title": "Modi Pushes Ahead With Historic Expansion of India’s Parliament",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/modi-pushes-ahead-with-historic-expansion-of-india-s-parliament",
+          "date": "2026-12-01T02:54:08Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Spanish Election: Sánchez Defeated By Conservatives & Far-Right",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-30/daybreak-europe-11-30-2026-video",
-          "date": "2026-11-30T07:49:25Z",
+          "title": "India could get a bigger parliament - but will that make democracy stronger?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2vnz3vg5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-01T00:03:12Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Nvidia's Huang to Face Congress This Week",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-30/balance-of-power-late-edition-11-30-2026-video",
+          "date": "2026-11-30T23:59:38Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -762,35 +762,35 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 53,
+      "items": 54,
       "publishers": 3,
       "positive": 7,
-      "negative": 37,
+      "negative": 38,
       "neutral": 9,
-      "languageIndex": -40.3,
+      "languageIndex": -40.6,
       "label": "Insufficient observations",
-      "sourceConcentration": 77.4,
+      "sourceConcentration": 77.8,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Australia Set to Approve FTA with Europe as US Adds to Tariffs",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/australia-set-to-approve-fta-with-europe-as-us-adds-to-tariffs",
+          "date": "2026-11-30T22:50:31Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Trump’s new tariffs",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs",
+          "date": "2026-11-30T12:00:01Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "Singapore PM Wong Vows to Contest ‘Misguided’ US Tariff Claims",
           "url": "https://www.bloomberg.com/news/articles/2026-11-30/singapore-pm-wong-vows-to-contest-misguided-us-tariff-claims",
           "date": "2026-11-30T09:32:42Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "US Trade Team in India For Negotiations After New Trump Tariffs",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-trade-team-in-india-for-negotiations-after-new-trump-tariffs",
-          "date": "2026-11-30T08:27:01Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
-          "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
-          "date": "2026-11-29T05:43:03Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Exporters; Solar equipment; Chemicals; Auto ancillaries",
@@ -918,27 +918,27 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 420
+      "stories": 408
     },
     {
       "publisher": "www.bbc.co.uk",
-      "stories": 101
+      "stories": 104
     },
     {
       "publisher": "www.thehindu.com",
-      "stories": 77
+      "stories": 78
     },
     {
       "publisher": "news.un.org",
-      "stories": 17
+      "stories": 19
     },
     {
       "publisher": "www.ecb.europa.eu",
-      "stories": 6
+      "stories": 7
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 43,
+    "reportedScanCount": 44,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
