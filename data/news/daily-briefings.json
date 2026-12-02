@@ -3,6 +3,350 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-02-pm",
+      "asOf": "2026-12-02",
+      "createdAt": "2026-12-02T13:53:52.230Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — evidence-qualified; insufficient evidence for broad regime confirmation",
+      "marketSession": "PM — 2 December 2026; completed Indian session",
+      "coverageWindow": {
+        "start": "2026-11-18",
+        "end": "2026-12-02"
+      },
+      "sourceArchiveAsOf": "2026-12-02T11:56:25.029084Z",
+      "headline": "Rupee weakens and tightening risks rise as private banks retain relative lead; IT and realty cool",
+      "executiveSummary": "2 Dec repository NIFTY 25670 (-0.86%); Reuters reports rupee 92.98 after 93.19 intraday and widening RBI hike debate. Tata Steel revises APL Apollo deal; shadow-fleet enforcement discussions add landed oil risk. Sector leadership and priced event-risk: private banks +6.82pp vs +6.38; PSU +5.24 vs +5.51; IT -2.70 vs -1.93; realty 0 vs +1.03 and rank 9 vs 6. Fed +25bp YES 94.4c vs 94.7; +50bp or more 4.1c vs 3.9. No 2 Dec verified institutional cash. News 11:56:25 UTC (17:26 IST), 15/15 feeds, 1041 retained, 41 new; headline language -18.2 vs -16.1, not sentiment. Evening 19:00 refresh unconfirmed. No new qualifying company breakout.",
+      "regime": {
+        "label": "Defensive price weakness with selective relative resilience",
+        "change": "Private bank relative lead widens; PSU, realty and IT momentum cool versus AM",
+        "confidence": "Moderate on repository prices and Reuters reporting; low on institutional allocation",
+        "marketConfirmation": "NIFTY declines; private banks outperform relatively; rupee weakens",
+        "contradictions": "Private bank relative gains despite funding risk; pharma relative improvement; metals weekly bounce despite negative month",
+        "missingSignals": "2 Dec primary cash, NSDL, AMFI, CFTC, TIC, credit spreads, enacted tariff/election outcomes"
+      },
+      "keyNumbers": [
+        {
+          "name": "NIFTY 50",
+          "value": "25670; -0.86% vs repository prior close",
+          "period": "2 Dec",
+          "dataClass": "repository price; conflicting vendor excluded",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "FII buy/sell/net",
+          "value": "18270.23 / 17666.17 / +604.06 INR crore",
+          "period": "1 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "16116.61 / 16235.97 / -119.36 INR crore",
+          "period": "1 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "November FII/DII net",
+          "value": "+135884.24 / -57759.68 INR crore",
+          "period": "November",
+          "dataClass": "secondary cash aggregate",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "USDINR",
+          "value": "92.98; intraday 93.19",
+          "period": "2 Dec",
+          "dataClass": "Reuters reported FX",
+          "source": "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/"
+        },
+        {
+          "name": "Private banks",
+          "value": "3m 14.16%; relative +6.82pp; 1w +0.57%; 1m +16.66%; acceleration +15.47pp; rank 1",
+          "period": "2 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "PSU banks",
+          "value": "3m 12.58%; relative +5.24pp; 1w -0.13%; 1m +14.8%; acceleration +9.65pp; rank 2",
+          "period": "2 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "IT",
+          "value": "3m 4.64%; relative -2.70pp; 1w +1.05%; 1m +0.32%; acceleration -14.30pp; rank 11",
+          "period": "2 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Realty",
+          "value": "3m 7.34%; relative 0pp; 1w +1.77%; 1m +16.59%; acceleration +18.12pp; rank 9 vs 6",
+          "period": "2 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+          "value": "94.4c vs 94.7c; volume $1860043.37; liquidity $740527.07",
+          "period": "2 Dec 11:56:25 UTC vs 1 Dec 17:48:13 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+          "value": "4.1c vs 3.9c; volume $1614016.58; liquidity $371661.97",
+          "period": "same snapshots",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "NSE 2 Dec gross/net",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest relevant release",
+          "dataClass": "missing",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "NSDL fortnightly sector transactions",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest relevant release",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "AMFI monthly subscriptions",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest relevant release",
+          "dataClass": "missing",
+          "source": "https://www.amfiindia.com/research-information/other-data/mf-industry-data"
+        },
+        {
+          "name": "CFTC weekly positions",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest relevant release",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC country transactions",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest relevant release",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-02-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "India",
+          "title": "RBI tightening debate broadens",
+          "whatHappened": "2 Dec Reuters reports October CPI above 6% and WPI 12.2%; some economists advocate 50bp to 6%, while roughly 90% of surveyed economists favor 25bp.",
+          "whyItMatters": [
+            "Higher deposit and wholesale funding costs can offset loan repricing.",
+            "Higher mortgage rates and discount rates can reduce housing demand and valuation multiples."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Banks; NBFCs; realty",
+          "proxies": "Cement; durables",
+          "whatCouldChange": "4 Dec decision, liquidity and yield curve",
+          "caution": "Poll is not a decision; separate market pricing from economist forecasts.",
+          "sources": [
+            "https://www.reuters.com/world/india/inflation-pressures-see-some-call-50-bps-rate-hike-by-indian-central-bank-2026-12-02/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository observation; economic transmission conditional"
+        },
+        {
+          "id": "2026-12-02-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "FX",
+          "geography": "India",
+          "title": "Rupee weakens again as refiner demand returns",
+          "whatHappened": "2 Dec Reuters reports 92.98 per dollar after 93.19 intraday; index rebalancing and refiner demand cited. US two-year yield reported 4.84%.",
+          "whyItMatters": [
+            "Dollar-denominated inputs become more expensive.",
+            "Hedging costs and imported inflation can tighten financial conditions."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "OMCs; airlines; banks",
+          "proxies": "Paints; tyres; chemicals",
+          "whatCouldChange": "FX close, forward premiums and actual import costs",
+          "caution": "Rebalancing can be temporary; no quantified equity flow inferred.",
+          "sources": [
+            "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository observation; economic transmission conditional"
+        },
+        {
+          "id": "2026-12-02-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Market",
+          "geography": "India",
+          "title": "Second consecutive benchmark decline; IT lags",
+          "whatHappened": "2 Dec repository close 25670 versus 25893.25 on 1 Dec, about -0.86%; secondary market reporting confirms direction. Private banks relative +6.82pp, IT -2.70pp.",
+          "whyItMatters": [
+            "Relative bank resilience can coexist with absolute losses.",
+            "IT weakness increases sensitivity to client budgets and global discount rates."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Banks; IT",
+          "proxies": "Brokers; data centre suppliers",
+          "whatCouldChange": "Primary index file, breadth, earnings revisions",
+          "caution": "Alternative vendor reports incompatible close 24473.77; excluded, not averaged.",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+            "https://www.financialexpress.com/market/6-reasons-why-the-market-is-falling-today-sensex-plunges-1000-points-tech-bleeds-4399648/",
+            "https://www.pocketx.in/market-insights/2026-12-02"
+          ],
+          "evidenceType": "Dated secondary reporting or repository observation; economic transmission conditional"
+        },
+        {
+          "id": "2026-12-02-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Energy and sanctions",
+          "geography": "Europe/India",
+          "title": "Shadow fleet enforcement risks increase",
+          "whatHappened": "Reuters 1 Dec report retrieved 2 Dec: Western allies plan Friday discussion of expanded inspections; EU official confirmed Arabian Sea boarding of suspected Russian-linked tanker.",
+          "whyItMatters": [
+            "Compliance and insurance costs could raise landed crude prices.",
+            "Alternative sourcing can alter refinery margins and freight demand."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Refiners; shipping",
+          "proxies": "Airlines; fertilisers; chemicals",
+          "whatCouldChange": "Actual cargo delays, sanctions text and freight rates",
+          "caution": "Discussion is not enacted new sanctions; no aggregate supply loss established.",
+          "sources": [
+            "https://www.reuters.com/world/europe/western-allies-weigh-more-ship-boardings-disrupt-russias-shadow-fleet-2026-12-01/",
+            "https://in.investing.com/news/stock-market-news/indian-stocks-open-lower-as-rupee-weakens-and-crude-prices-rise-5734155"
+          ],
+          "evidenceType": "Dated secondary reporting or repository observation; economic transmission conditional"
+        },
+        {
+          "id": "2026-12-02-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Corporate transactions",
+          "geography": "India",
+          "title": "Tata Steel revises APL Apollo proposal",
+          "whatHappened": "2 Dec Reuters reports revised roughly $3bn transaction drops tubes and colour-coated asset transfer and reduces proposed founder-entity stake purchase from 26.4% to 16.5%.",
+          "whyItMatters": [
+            "Lower proposed funding burden reduces dilution and leverage concerns.",
+            "Downstream strategy remains but integration economics change."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Steel; tubes",
+          "proxies": "Construction suppliers",
+          "whatCouldChange": "Exchange filings, financing and completion",
+          "caution": "Proposed transaction not completed institutional purchase; no valuation conclusion.",
+          "sources": [
+            "https://www.reuters.com/world/india/apl-apollo-rises-tata-steel-revamps-deal-easing-investor-concerns-2026-12-02/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository observation; economic transmission conditional"
+        },
+        {
+          "id": "2026-12-02-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Global rates and AI",
+          "geography": "US/India",
+          "title": "Fed larger-hike tail quote edges higher",
+          "whatHappened": "2 Dec 11:56 UTC stored +50bp or more YES 4.1c vs 3.9c; +25bp 94.4c vs 94.7c. Reuters reports US two-year yield 4.84%.",
+          "whyItMatters": [
+            "Higher global yields can pressure growth equity multiples and EM funding.",
+            "AI infrastructure order growth must be distinguished from equity prices."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "IT; duration assets",
+          "proxies": "Grid equipment; cooling; cables",
+          "whatCouldChange": "Fed decision, payrolls, hyperscaler capex",
+          "caution": "Betting prices are not objective probabilities; no fresh AI capex or issuer CDS verified.",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository observation; economic transmission conditional"
+        }
+      ],
+      "watchNow": [
+        "Private banks: relative +6.82 vs +6.38; acceleration +15.47 vs +15.67; verify NIM and deposits.",
+        "PSU banks: +5.24 vs +5.51; acceleration +9.65 vs +13.14; treasury losses and credit costs.",
+        "Pharma: +3.23 vs +2.85; weekly +2.25%; verify US pricing and approvals.",
+        "Healthcare: +0.96 relative; weekly +1.15%; occupancy and margins, not institutional buying.",
+        "Auto: -6.56 vs -8.74; monthly +9.47%; financing and input costs remain risks.",
+        "Airlines/chemicals: oil and FX cost pressure; verify landed costs and hedges.",
+        "Metals: -16.92 vs -17.30; weekly +2.75% but monthly -2.19%; physical demand and revised steel transaction."
+      ],
+      "cooling": [
+        "IT: -2.70 vs -1.93; monthly +0.32%, acceleration -14.30; verify budgets and AI orders.",
+        "Realty: rank 9 vs 6, relative 0 vs +1.03; monthly acceleration +18.12 vs +21.54; mortgage and bookings.",
+        "FMCG: -1.57 vs -0.81; weekly -2.47%; volume and NSDL needed."
+      ],
+      "risks": [
+        "RBI 50bp surprise",
+        "Fed larger hike",
+        "Oil and dollar rise together",
+        "Foreign cash reverses",
+        "Shadow fleet freight disruption",
+        "Corporate transaction financing",
+        "Benchmark and flow data conflicts"
+      ],
+      "whatChanged": [
+        "Private bank relative lead widens 0.44pp; PSU narrows 0.27pp.",
+        "IT relative loss deepens 0.77pp; realty loses positive relative lead.",
+        "Rupee weaker than AM baseline 92.50.",
+        "Fed larger-hike quote increases 0.2pp, not a major repricing.",
+        "Tata Steel proposal revised; no completed purchase asserted.",
+        "News language index falls 2.1 points, source concentration 65%; not investor sentiment."
+      ],
+      "tomorrowChecklist": [
+        "Retrieve primary NSE 2 Dec gross/net and index close.",
+        "Check NSDL sector allocations, AMFI subscriptions, CFTC positions and TIC transactions with release dates.",
+        "Verify RBI policy and overnight liquidity; monitor 4 Dec decision.",
+        "Check physical crude flows, freight and enacted sanctions/tariffs.",
+        "Retrieve Tata Steel/APL Apollo filings and completed block deals.",
+        "Compare next completed sector/company bars and actual prediction snapshots."
+      ],
+      "sources": [
+        "https://www.reuters.com/world/india/inflation-pressures-see-some-call-50-bps-rate-hike-by-indian-central-bank-2026-12-02/",
+        "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.financialexpress.com/market/6-reasons-why-the-market-is-falling-today-sensex-plunges-1000-points-tech-bleeds-4399648/",
+        "https://www.pocketx.in/market-insights/2026-12-02",
+        "https://www.reuters.com/world/europe/western-allies-weigh-more-ship-boardings-disrupt-russias-shadow-fleet-2026-12-01/",
+        "https://in.investing.com/news/stock-market-news/indian-stocks-open-lower-as-rupee-weakens-and-crude-prices-rise-5734155",
+        "https://www.reuters.com/world/india/apl-apollo-rises-tata-steel-revamps-deal-easing-investor-concerns-2026-12-02/",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://www.indmoney.com/share-market-today/fii-dii-data",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/news/scans.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/news/market-pulse.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json"
+      ],
+      "limitations": [
+        "All 13 repository datasets retrieved; news/ranked/pulse 11:56:25 UTC; sector 11:56:25.056786 UTC; prediction 11:56:25.147753 UTC; scanner 11:56:26.775811 UTC. 19:00 IST pipeline not confirmed.",
+        "NSE page accessible without numerical rows; NSDL and AMFI endpoints inaccessible; CFTC/TIC index accessible but numeric records not retrieved. No flow file changes.",
+        "Secondary 1 Dec cash corroborated by TradePulse and INDmoney; other vendor scopes differ. 2 Dec PocketX close incompatible with repository and its cash figure resembles 30 Nov; excluded.",
+        "Scanner 22 ready, four flagged: Fortis 806 below 888.39 200DMA, volume 0.75x; JLHL 324.05 below 854.11, 0.15x, adjustment concern; MRF 130700 above 130469.9 but 0.60x and falling long average; HDFC Bank 858.15 above 776.63 but 0.48x. All repeated short/long conflicts; no fresh breakout or measured institutional accumulation.",
+        "No verified new issuer CDS, election outcome, enacted tariff change or AI capex; no claims of absence. Dashboard retrieval failed; repository data used.",
+        "Fortnightly review file contains baseline; 25 Nov audit remains outstanding; 2 Dec not scheduled audit date."
+      ]
+    },
+    {
       "id": "2026-12-02-am",
       "asOf": "2026-12-02",
       "createdAt": "2026-12-02T01:50:34Z",
