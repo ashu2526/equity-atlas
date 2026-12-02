@@ -3,6 +3,359 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-02-am",
+      "asOf": "2026-12-02",
+      "createdAt": "2026-12-02T01:50:34Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — evidence-qualified; insufficient evidence for broad regime confirmation",
+      "marketSession": "AM — 2 December 2026; prior full Indian session 1 December",
+      "coverageWindow": {
+        "start": "2026-11-18",
+        "end": "2026-12-02"
+      },
+      "sourceArchiveAsOf": "2026-12-01T04:03:12.859295Z",
+      "headline": "Bank relative leadership strengthens as cash support slows and refiner dollar demand returns; global growth diverges",
+      "executiveSummary": "1 Dec cash buying reportedly slowed to +604 crore FII and -119 DII; benchmark close conflicts across sources. RBI refiner FX change and oil rebound challenge import relief, while India manufacturing survey strengthens. Sector leadership and priced event-risk: private banks +6.38pp vs +5.60 on 27 Nov; PSU +5.51 vs +4.39; IT -1.93 vs -1.20; realty +1.03 vs -0.41. Fed +25bp YES 94.7c vs 95.25; +50bp or more 3.9c vs 2.05; actual stored snapshots, not objective probabilities. News archive 1 Dec 04:03:12 UTC, 15/15 feeds, 1000 retained, 29 new, headline index -16.1 vs -16.2 in last published note; not investor sentiment. Sector and prediction refresh 1 Dec 17:48 UTC; 2 Dec morning refresh unconfirmed. Company scanner 22 ready, five flagged; four flagged bars dated Nov 30, HDFC Bank Dec 1 repeated short/long conflict, no new confirmed signal.",
+      "regime": {
+        "label": "Selective relative leadership; insufficient evidence for broad risk-on",
+        "change": "Bank relative lead strengthens, IT cools; cash support weakens versus recent reported sessions",
+        "confidence": "Moderate repository relative prices and dated reporting; low primary flow and benchmark close confirmation",
+        "marketConfirmation": "Private/PSU banks lead; realty crosses into positive relative territory; benchmark close conflict",
+        "contradictions": "Domestic manufacturing strengthens while oil and yields rise; positive foreign cash despite reported equity weakness",
+        "missingSignals": "Primary NSE rows and close reconciliation, NSDL, AMFI, CFTC, TIC, fresh credit/CDS, enacted trade and election outcomes"
+      },
+      "keyNumbers": [
+        {
+          "name": "NIFTY 50",
+          "value": "25893.25; conflicting secondary close 26090.90",
+          "period": "1 Dec",
+          "dataClass": "repository price; conflict",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "FII buy/sell/net",
+          "value": "18270 / 17666 / +604 INR crore",
+          "period": "1 Dec",
+          "dataClass": "rounded secondary cash",
+          "source": "https://www.quantsapp.com/fii-dii"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "16117 / 16236 / -119 INR crore",
+          "period": "1 Dec",
+          "dataClass": "rounded secondary cash",
+          "source": "https://www.quantsapp.com/fii-dii"
+        },
+        {
+          "name": "USDINR",
+          "value": "92.50",
+          "period": "1 Dec",
+          "dataClass": "secondary FX",
+          "source": "https://www.reuters.com/world/india/indian-rupee-climbs-past-92usd-tide-turns-across-speculators-hedgers-2026-12-01/"
+        },
+        {
+          "name": "Private banks",
+          "value": "3m 14.02%; relative +6.38pp; 1w +3.24%; 1m +17%; acceleration +15.67pp; rank 1",
+          "period": "1 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "PSU banks",
+          "value": "3m 13.15%; relative +5.51pp; 1w +0.68%; 1m +16.88%; acceleration +13.14pp; rank 2",
+          "period": "1 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "IT",
+          "value": "3m 5.71%; relative -1.93pp; 1w +4.53%; 1m +2.11%; acceleration -13.09pp; rank 11",
+          "period": "1 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Realty",
+          "value": "3m 8.67%; relative +1.03pp; 1w +2.84%; 1m +19.01%; acceleration +21.54pp; rank 6",
+          "period": "1 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+          "value": "94.7 cents vs 95.25 (-0.55pp); volume $1363118.41; liquidity $728464.88",
+          "period": "1 Dec 17:48:13.441769 UTC vs 04:05:25.316037 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+          "value": "3.9 cents vs 2.05 (+1.85pp); volume $1419697.31; liquidity $331735.50",
+          "period": "same snapshots",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "NSDL",
+          "value": "502",
+          "period": "latest available release",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "AMFI",
+          "value": "404",
+          "period": "latest available release",
+          "dataClass": "missing",
+          "source": "https://www.amfiindia.com/research-information/other-data/mf-industry-data"
+        },
+        {
+          "name": "CFTC",
+          "value": "index accessible; numerical positions not retrieved",
+          "period": "latest available release",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC",
+          "value": "index accessible; country transactions not retrieved",
+          "period": "latest available release",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-02-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Flows",
+          "geography": "India",
+          "title": "Cash support slows; price sources conflict",
+          "whatHappened": "1 Dec repository NIFTY 25893.25; Quantsapp reports 26090.90, inconsistent with repository. Financial Express intraday 25882.50 is not closing confirmation. Quantsapp reports FII +604 and DII -119 crore.",
+          "whyItMatters": [
+            "Marginal institutional demand appears weaker than prior reported session.",
+            "Price disagreement prevents precise closing-return confirmation; relative strength is not allocation."
+          ],
+          "smartMoney": "Secondary cash FII buy 18270 sell 17666; DII buy 16117 sell 16236 crore; futures net short 85117 contracts, separate positioning.",
+          "direct": "Banks; large caps",
+          "proxies": "Brokers; exchanges",
+          "whatCouldChange": "Primary exchange close and gross turnover",
+          "caution": "Secondary cash numbers rounded; do not resolve conflicting closes by averaging.",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+            "https://www.quantsapp.com/fii-dii",
+            "https://www.nseindia.com/reports/fii-dii",
+            "https://www.financialexpress.com/market/3-reasons-why-markets-are-falling-today-nifty-below-26000-nifty-it-amp-auto-index-down-1-4398390/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        },
+        {
+          "id": "2026-12-02-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "FX",
+          "geography": "India",
+          "title": "Refiner dollar demand partly returns to market",
+          "whatHappened": "1 Dec Reuters reports RBI directed state refiners to source half their dollars on open market; rupee ended 92.50 after touching 91.56.",
+          "whyItMatters": [
+            "Restored dollar demand can offset portfolio inflows and raise import costs.",
+            "Less direct reserve provision could improve price discovery but increase hedging needs."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "OMCs; banks",
+          "proxies": "Airlines; chemicals; paints",
+          "whatCouldChange": "USDINR, forward premiums, RBI confirmation",
+          "caution": "Reported instruction, not independently obtained circular; no reserve change quantified.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-rupee-climbs-past-92usd-tide-turns-across-speculators-hedgers-2026-12-01/",
+            "https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        },
+        {
+          "id": "2026-12-02-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Growth",
+          "geography": "India",
+          "title": "Manufacturing survey strengthens",
+          "whatHappened": "1 Dec Reuters reports November factory growth fastest in nine months with easing inflation pressures.",
+          "whyItMatters": [
+            "Stronger orders may raise utilization and operating leverage.",
+            "Hiring and demand could support credit and industrial suppliers, but rate increases may offset."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Industrials; banks",
+          "proxies": "Logistics; packaging",
+          "whatCouldChange": "Official output, order books, margins",
+          "caution": "Survey diffusion is not realized production or earnings.",
+          "sources": [
+            "https://www.reuters.com/world/india/india-factory-growth-rose-nine-month-high-november-resilient-demand-pmi-shows-2026-12-01/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        },
+        {
+          "id": "2026-12-02-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Rates and AI",
+          "geography": "US",
+          "title": "AI equity rebound coexists with higher yields",
+          "whatHappened": "1 Dec Reuters reports AI stocks rebounded while yields rose ahead of jobs data; larger Fed hike risk remains.",
+          "whyItMatters": [
+            "Higher discount rates pressure long-duration valuations and EM funding.",
+            "AI price recovery alone does not demonstrate incremental capex or supplier orders."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT; duration assets",
+          "proxies": "Grid equipment; cooling; cables",
+          "whatCouldChange": "Payrolls, Treasury yields, hyperscaler guidance",
+          "caution": "No verified issuer CDS or new capex figure; betting and rates-market odds differ.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+            "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        },
+        {
+          "id": "2026-12-02-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Energy",
+          "geography": "Global/India",
+          "title": "Oil price rebound challenges import relief",
+          "whatHappened": "1 Dec Reuters Canadian FX report describes oil price jump alongside broad dollar strength.",
+          "whyItMatters": [
+            "Higher landed fuel costs can compress importer margins.",
+            "Oil and dollar strength together can raise inflation and borrowing costs."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "OMCs; airlines",
+          "proxies": "Tyres; fertilisers; paints",
+          "whatCouldChange": "Brent settlement, cargo and freight data",
+          "caution": "No verified physical disruption or exact oil settlement; geopolitical escalation unconfirmed.",
+          "sources": [
+            "https://www.reuters.com/markets/us/canadian-dollar-steadies-against-us-counterpart-oil-prices-jump-2026-12-01/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        },
+        {
+          "id": "2026-12-02-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Growth and trade",
+          "geography": "Europe/China",
+          "title": "Manufacturing demand diverges",
+          "whatHappened": "1 Dec Reuters reports eurozone PMI 53.0 vs 52.7, France 47.6 vs 49.5; China growth slowest in three months.",
+          "whyItMatters": [
+            "European aggregate demand could support exporters but French weakness limits broad inference.",
+            "Chinese slowing may restrain commodity demand while European input bottlenecks raise costs."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Exporters; metals",
+          "proxies": "Logistics; chemicals",
+          "whatCouldChange": "Export orders, realized margins, tariff legal text",
+          "caution": "No enacted tariff change independently established; PMI not capital flows.",
+          "sources": [
+            "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/",
+            "https://www.reuters.com/markets/europe/french-manufacturing-contracts-november-fastest-rate-since-february-2025-pmi-2026-12-01/",
+            "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        },
+        {
+          "id": "2026-12-02-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Corporate",
+          "geography": "Germany",
+          "title": "Ford plans end of German vehicle production",
+          "whatHappened": "1 Dec Reuters reports Ford plans to cease Cologne vehicle production by mid-2028.",
+          "whyItMatters": [
+            "Supplier volumes and capacity utilization could decline.",
+            "Alternative sourcing may benefit qualified suppliers only if contracts shift."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Auto components",
+          "proxies": "Tyres; industrial logistics",
+          "whatCouldChange": "Supplier exposure, restructuring filings and orders",
+          "caution": "No verified Indian contract award or completed stake transaction.",
+          "sources": [
+            "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/"
+          ],
+          "evidenceType": "Dated secondary reporting or repository price observation; transmission conditional"
+        }
+      ],
+      "watchNow": [
+        "Private banks: leading; +6.38pp relative vs +5.60; verify deposits/NIM and NSDL.",
+        "PSU banks: +5.51pp vs +4.39; check treasury losses and credit costs.",
+        "Realty: +1.03pp vs -0.41; monthly acceleration +21.54pp; check bookings and mortgage rates.",
+        "Pharma: +2.85pp relative; 1w +4.65%; check US pricing and approvals.",
+        "Industrials: PMI demand improves but infrastructure relative -3.80pp; verify orders and margins.",
+        "FMCG: relative -0.81pp despite +13.8% month; verify volume and sector FPI.",
+        "Airlines/chemicals: oil and FX cost exposure; verify landed costs.",
+        "Auto: relative -8.74pp; Ford restructuring and financing risks; verify sales and supplier orders."
+      ],
+      "cooling": [
+        "IT: relative -1.93pp vs -1.20; monthly acceleration -13.09pp; verify client budgets.",
+        "Metals: relative -17.30pp vs -18.10; recovery not proven; China demand and inventories needed."
+      ],
+      "risks": [
+        "RBI rate surprise",
+        "Fed larger hike",
+        "Oil and dollar rise together",
+        "Cash support reverses",
+        "Benchmark data conflict",
+        "Trade restrictions or shipping disruption",
+        "European demand divergence"
+      ],
+      "whatChanged": [
+        "Relative bank leadership expands since last published 28 Nov report; realty turns positive.",
+        "India manufacturing survey improves; China and France weaker.",
+        "Refiner dollar sourcing partially returns to open market.",
+        "Fed larger-hike betting quote rises 1.85pp; not institutional flow."
+      ],
+      "tomorrowChecklist": [
+        "Reconcile NSE closing and gross institutional data for Dec 1 and Dec 2.",
+        "Retrieve NSDL fortnight and AMFI monthly primary tables.",
+        "Check CFTC and TIC release dates and country/contract positions.",
+        "Verify RBI instruction, overnight liquidity and policy guidance.",
+        "Check crude settlement, freight and actual geopolitical events.",
+        "Compare fresh sector and company completed bars; exclude stale alerts.",
+        "Verify enacted tariff text, election outcomes and corporate filings."
+      ],
+      "sources": [
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.quantsapp.com/fii-dii",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.financialexpress.com/market/3-reasons-why-markets-are-falling-today-nifty-below-26000-nifty-it-amp-auto-index-down-1-4398390/",
+        "https://www.reuters.com/world/india/indian-rupee-climbs-past-92usd-tide-turns-across-speculators-hedgers-2026-12-01/",
+        "https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/",
+        "https://www.reuters.com/world/india/india-factory-growth-rose-nine-month-high-november-resilient-demand-pmi-shows-2026-12-01/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://www.reuters.com/markets/us/canadian-dollar-steadies-against-us-counterpart-oil-prices-jump-2026-12-01/",
+        "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/",
+        "https://www.reuters.com/markets/europe/french-manufacturing-contracts-november-fastest-rate-since-february-2025-pmi-2026-12-01/",
+        "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/",
+        "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "News refresh dated 1 Dec 04:03 UTC; 2 Dec morning pipeline not confirmed.",
+        "Primary NSE page accessible but numeric rows not retrieved; secondary benchmark conflict unresolved.",
+        "NSDL 502, AMFI 404, CFTC/TIC numerical records unavailable; no new verified flow entries.",
+        "No fresh verified issuer CDS, institutional stake transaction, election result or enacted tariff change; no claims of absence.",
+        "Company scanner 1 Dec 17:48:17 UTC: MRF and Fortis breakout bars dated Nov 30 and stale relative to Dec 1; no fresh signal asserted. HDFC Bank repeated conflict, volume 0.81x.",
+        "Dashboard retrieval unavailable; repository data used. Fortnightly audit not due on Dec 2; prior audit status not resolved."
+      ]
+    },
+    {
       "id": "2026-11-28-am",
       "asOf": "2026-11-28",
       "createdAt": "2026-11-28T01:56:01Z",
