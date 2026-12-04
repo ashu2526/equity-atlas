@@ -3,6 +3,368 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-04-am",
+      "asOf": "2026-12-04",
+      "createdAt": "2026-12-04T01:51:39.682Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — evidence-qualified; insufficient evidence for broad regime confirmation",
+      "marketSession": "AM — 4 December 2026; prior completed Indian session 3 December",
+      "coverageWindow": {
+        "start": "2026-11-20",
+        "end": "2026-12-04"
+      },
+      "sourceArchiveAsOf": "2026-12-03T15:59:46.867183Z",
+      "headline": "Foreign cash turns negative as pharma overtakes PSU banks in relative leadership; RBI decision and hospital breakouts in focus",
+      "executiveSummary": "3 Dec secondary cash FII -1096.08 crore, DII +18.03, reversing combined +3556.43 on 2 Dec. Repository NIFTY nearly flat. Sector leadership and priced event-risk: private banks +5.70pp relative vs +6.82 on 2 Dec; pharma +4.68 vs +3.23; PSU +2.63 vs +5.24, rank 6 vs 2. December Fed +50bp YES 3.25c vs 3.4c, not an objective probability. Anthropic plans small applied India lab. Fresh Fortis and Rainbow price-volume observations require fundamental confirmation. News archive 1080 articles, 39 new, 15/15 feeds; headline index -17.7 vs -18.2, not investor sentiment. Morning refresh unconfirmed.",
+      "regime": {
+        "label": "Selective defensive relative leadership; insufficient evidence for broad risk-on",
+        "change": "Foreign cash reverses and pharma relative leadership rises while bank lead narrows",
+        "confidence": "Moderate on repository price and corroborated secondary cash; low on broad regime",
+        "marketConfirmation": "NIFTY near flat; pharma relative gains and IT weekly weakness",
+        "contradictions": "Private banks remain rank 1 despite weakening relative lead; realty monthly acceleration positive despite relative decline",
+        "missingSignals": "Primary cash, sector FPI, AMFI, CFTC, TIC, credit spreads, fresh oil settlement and overnight comprehensive news"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII buy/sell/net",
+          "value": "12994.81 / 14090.89 / -1096.08 INR crore",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "16532.23 / 16514.20 / +18.03 INR crore",
+          "dataClass": "secondary provisional cash",
+          "source": "https://marketdly.com/india/",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "NIFTY 50",
+          "value": "25648.5; 3m +7.44%; 1m +7.72%; 1w -0.91%",
+          "dataClass": "repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "Private banks",
+          "value": "3m +13.14%; relative +5.70pp; 1w +0.35%; 1m +13.95%; acceleration +10.75pp; rank 1",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "Pharma",
+          "value": "3m +12.12%; relative +4.68pp; 1w +2.75%; 1m +9.82%; acceleration +6.37pp; rank 2",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "PSU banks",
+          "value": "3m +10.07%; relative +2.63pp; 1w -1.22%; 1m +14.23%; acceleration +10.41pp; rank 6",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "IT",
+          "value": "3m +4.73%; relative -2.71pp; 1w -3.26%; 1m -0.78%; acceleration -15.78pp; rank 10",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "Realty",
+          "value": "3m +4.12%; relative -3.32pp; 1w -1.95%; 1m +13.36%; acceleration +12.59pp; rank 11",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+          "period": "3 Dec 2026"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+          "value": "95.05c vs 95.55c; volume $508509.56; liquidity $613232.98",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+          "period": "3 Dec 16:00:12 UTC vs 2 Dec 23:02:54 UTC"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+          "value": "3.25c vs 3.4c; volume $535333.06; liquidity $366000.78",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+          "period": "3 Dec 16:00:12 UTC vs 2 Dec 23:02:54 UTC"
+        },
+        {
+          "name": "NSE primary cash",
+          "source": "https://www.nseindia.com/reports/fii-dii",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest release",
+          "dataClass": "missing"
+        },
+        {
+          "name": "NSDL sector allocation",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest release",
+          "dataClass": "missing"
+        },
+        {
+          "name": "AMFI subscriptions",
+          "source": "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest release",
+          "dataClass": "missing"
+        },
+        {
+          "name": "CFTC positions",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest release",
+          "dataClass": "missing"
+        },
+        {
+          "name": "TIC country transactions",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system",
+          "value": "Unavailable; numerical rows not retrieved",
+          "period": "latest release",
+          "dataClass": "missing"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-04-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Cash and equity",
+          "geography": "India",
+          "title": "Foreign cash buying reverses",
+          "whatHappened": "3 Dec Moneycontrol and MarketDly agree on FII net -1096.08 crore, DII +18.03; combined -1078.05 versus +3556.43 on 2 Dec. Repository NIFTY 25648.5 versus 25670 (-0.084%).",
+          "whyItMatters": [
+            "Reduced marginal cash support can pressure liquidity and multiples.",
+            "Flat benchmark despite net selling suggests other participants absorbed supply; not proof of accumulation."
+          ],
+          "smartMoney": "Aggregate provisional secondary cash only; sector allocation not measured",
+          "direct": "Broad equities; banks",
+          "proxies": "Brokers; exchanges",
+          "whatCouldChange": "Primary NSE rows, breadth and next session flows",
+          "caution": "Secondary sources may share upstream data; no sector inference",
+          "sources": [
+            "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+            "https://marketdly.com/india/",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ],
+          "evidenceType": "Secondary reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2026-12-04-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "India",
+          "title": "RBI decision is the immediate funding-cost test",
+          "whatHappened": "4 Dec policy decision pending at morning cutoff; 3 Dec reporting indicates tightening expectations, not a decision.",
+          "whyItMatters": [
+            "Higher deposit costs may offset asset repricing.",
+            "Higher mortgage and corporate funding rates may delay purchases and investment."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks; NBFCs; realty",
+          "proxies": "Cement; autos; durables",
+          "whatCouldChange": "RBI decision, overnight rates and liquidity",
+          "caution": "Liquidity support or smaller increase could offset tightening; source timestamp of ET article not established before cutoff, use prior published RBI expectation as context",
+          "sources": [
+            "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
+            "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike"
+          ],
+          "evidenceType": "Secondary reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2026-12-04-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "FX and energy",
+          "geography": "India",
+          "title": "Rupee relief does not persist into close",
+          "whatHappened": "3 Dec The Hindu archive headline reports close 92.97 per dollar, down 2 paise; earlier intraday strength reported in prior chat is not closing confirmation.",
+          "whyItMatters": [
+            "Weak currency increases rupee cost of dollar inputs.",
+            "Hedging and imported inflation can offset crude-price relief."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines; refiners",
+          "proxies": "Paints; tyres; chemicals",
+          "whatCouldChange": "FBIL close, Brent settlement, landed freight",
+          "caution": "RSS headline only; no fresh primary FX or crude settlement verified",
+          "sources": [
+            "https://www.thehindu.com/business/markets/rupee-falls-2-paise-to-close-at-9297-against-us-dollar/article71773102.ece"
+          ],
+          "evidenceType": "RSS headline candidate; conditional transmission"
+        },
+        {
+          "id": "2026-12-04-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "AI and trade",
+          "geography": "US/India",
+          "title": "Anthropic plans Indian applied AI lab",
+          "whatHappened": "3 Dec Reuters reports early 2027 lab with small engineering team working with government and nonprofit institutions; existing HCLTech and Hexaware partnerships.",
+          "whyItMatters": [
+            "Local implementation may expand services demand and skills.",
+            "Small initial scope does not imply large data-centre capex; automation may also pressure billing models."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT services; AI implementation",
+          "proxies": "Cybersecurity; cloud integration",
+          "whatCouldChange": "Paid contracts, disclosed spending, margins",
+          "caution": "Announcement not booked revenue or enacted chip policy",
+          "sources": [
+            "https://www.investing.com/news/stock-market-news/anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027-5064667",
+            "https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html"
+          ],
+          "evidenceType": "Secondary reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2026-12-04-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Global rates and technology",
+          "geography": "US",
+          "title": "Larger Fed hike quote cools while tech uncertainty persists",
+          "whatHappened": "3 Dec stored December +50bp YES 3.25c vs 3.4c; +25bp 95.05c vs 95.55c. Reuters commentary flags AI uncertainty.",
+          "whyItMatters": [
+            "Higher global yields can constrain growth multiples and EM funding.",
+            "Lower tail quote is not evidence of actual easing or capex cuts."
+          ],
+          "smartMoney": "Betting volume only; no institutional flow",
+          "direct": "IT; financials",
+          "proxies": "Grid equipment; cooling",
+          "whatCouldChange": "Fed decision, Treasury yields, earnings and capex",
+          "caution": "Contract price not objective probability; commentary not a primary release",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-03/"
+          ],
+          "evidenceType": "Secondary reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2026-12-04-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Geopolitics and sovereign credit",
+          "geography": "Ukraine/Europe",
+          "title": "Ukraine IMF funding discussion remains unresolved",
+          "whatHappened": "3 Dec Bloomberg RSS headline reports nearing agreement on $1.7bn loan tranche; BBC archive reports renewed attacks in Kyiv.",
+          "whyItMatters": [
+            "Funding could ease near-term sovereign financing pressure if disbursed.",
+            "Conflict persistence can sustain European energy and freight risk."
+          ],
+          "smartMoney": "Not measured; no issuer CDS quote",
+          "direct": "European credit; energy",
+          "proxies": "Indian importers; logistics",
+          "whatCouldChange": "IMF board release, disbursement and physical shipping data",
+          "caution": "Headline-only candidate, not independently verified; no completed disbursement or new sanctions asserted",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-03/ukraine-and-imf-closing-in-on-deal-to-release-1-7-billion-loan",
+            "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+          ],
+          "evidenceType": "RSS headline candidate; conditional transmission"
+        },
+        {
+          "id": "2026-12-04-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Corporate policy",
+          "geography": "India",
+          "title": "IDBI sale opposition creates execution risk",
+          "whatHappened": "2 Dec Upstox reports planned 3 Dec bank strike opposing IDBI sale; actual participation and sale outcome not verified.",
+          "whyItMatters": [
+            "Service interruptions could affect transaction activity temporarily.",
+            "Privatization execution delays could alter timing of capital and governance changes."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IDBI; banks",
+          "proxies": "Payments; financial infrastructure",
+          "whatCouldChange": "Exchange filing, strike outcome and sale milestones",
+          "caution": "Planned strike not evidence of completed stake sale",
+          "sources": [
+            "https://upstox.com/news/business-news/latest-updates/bank-strike-on-dec-3-services-across-india-may-be-hit-as-employees-protest-idbi-bank-sale/article-204326/"
+          ],
+          "evidenceType": "Secondary reporting or repository observation; conditional transmission"
+        }
+      ],
+      "watchNow": [
+        "Private banks: rank 1 but relative lead narrows 1.12pp; verify deposit costs and NIM.",
+        "Pharma: rank 2, relative +4.68 vs +3.23; verify US pricing and earnings.",
+        "Healthcare: relative +3.21pp, 1m +10.46%; Fortis 872.75 vs prior 20 high 839, volume 5.31x, CMF +0.313; still below 200DMA 888.30 and 55 high 908.8. Verify filings, occupancy, ARPOB, block trades; invalidation below 839.",
+        "Rainbow: 1341.90 vs 20 high 1308.40, 1.72x volume, above 200DMA 1328.66 but CMF -0.249 and falling 50DMA; verify occupancy and margins; loss of 1328.66 invalidates reclaim.",
+        "Yatharth: 1146 vs 1138.70, 1.45x volume, below 55 high 1184; CMF -0.031, RSI 70; weaker confirmation than Fortis; verify earnings and delivery; loss of 1138.70 invalidates.",
+        "PSU banks: rank 6 vs 2, relative +2.63 vs +5.24; verify treasury and credit costs.",
+        "Realty: relative -3.32 vs 0 despite positive monthly acceleration; mortgage and bookings test.",
+        "IT: monthly -0.78%, acceleration -15.78pp; lab announcement not revenue; verify orders.",
+        "Oil-sensitive industries: FX and freight may offset crude relief; verify landed costs.",
+        "Metals: relative -17.70 vs -16.92; physical demand and inventories needed."
+      ],
+      "cooling": [
+        "Private bank relative lead and PSU bank rank; not evidence of sector sales.",
+        "IT monthly momentum and realty relative strength.",
+        "Fed larger-hike betting quote marginally lower; not actual policy easing."
+      ],
+      "risks": [
+        "RBI surprise and liquidity drain",
+        "Foreign cash selling persists",
+        "Rupee and landed oil costs rise",
+        "Hospital breakouts fail on follow-through",
+        "US yields rise or AI orders disappoint",
+        "Conflict or trade restrictions disrupt freight",
+        "Redemption pressure confirmed by AMFI"
+      ],
+      "whatChanged": [
+        "Compared with latest published 2 Dec PM: private banks +6.82 to +5.70pp; pharma +3.23 to +4.68pp; PSU +5.24 to +2.63pp; realty 0 to -3.32pp.",
+        "3 Dec foreign cash turns negative after positive 2 Dec; DII support nearly disappears.",
+        "Fortis fresh high-volume 20-session break and Rainbow 200DMA reclaim on completed 3 Dec bars; not ownership flow.",
+        "Over 3–14 days, earlier bank-led divergence and IT rebound hypotheses weaken; pharma gains relative rank. No independently reconciled fortnightly flow confirmation."
+      ],
+      "tomorrowChecklist": [
+        "Read RBI official decision and liquidity operations.",
+        "Reconcile NSE 3/4 Dec cash and completed index bars.",
+        "Retrieve NSDL sector allocations and AMFI subscriptions, distinguishing AUC and transactions.",
+        "Retrieve CFTC weekly positions and TIC country transactions with observation lag.",
+        "Check hospital exchange filings and delivery data; exclude corporate-action artifacts.",
+        "Verify Fed quotes against stored snapshots, oil settlements and shipping developments.",
+        "Check enacted tariff and election outcomes, sovereign credit and issuer CDS event reporting."
+      ],
+      "sources": [
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://marketdly.com/india/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
+        "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+        "https://www.thehindu.com/business/markets/rupee-falls-2-paise-to-close-at-9297-against-us-dollar/article71773102.ece",
+        "https://www.investing.com/news/stock-market-news/anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027-5064667",
+        "https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-03/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/ukraine-and-imf-closing-in-on-deal-to-release-1-7-billion-loan",
+        "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+        "https://upstox.com/news/business-news/latest-updates/bank-strike-on-dec-3-services-across-india-may-be-hit-as-employees-protest-idbi-bank-sale/article-204326/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "All 13 repository datasets accessed. News/ranked/pulse/scans 3 Dec 15:59:46.867183 UTC; sector 16:00:12.444409 UTC; Polymarket 16:00:12.537635 UTC; scanner 16:00:15.622251 UTC; 4 Dec morning refresh unconfirmed. Editorial and flows dated 11 Nov; audit only baseline 11 Nov.",
+        "Primary NSE page did not expose numerical rows; NSDL and AMFI inaccessible; CFTC and TIC landing pages accessible but numeric records not extracted. No fresh country flows, institutional stake transactions, earnings releases, enacted tariffs, election results or issuer CDS verified. No flow dataset update.",
+        "Live signals dashboard inaccessible; repository used. News coverage not exhaustive; some stories explicitly RSS-only candidates. Outstanding 25 Nov audit not completed; next scheduled audit 9 Dec.",
+        "Technical scanner 22/22, five flagged; HDFC and JLHL repeated/adjustment concern excluded. Fortis and Rainbow are price-volume observations, not investment advice; exchange adjustment and delivery unverified."
+      ]
+    },
+    {
       "id": "2026-12-02-pm",
       "asOf": "2026-12-02",
       "createdAt": "2026-12-02T13:53:52.230Z",
