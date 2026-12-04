@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T15:59:46.867183Z",
+  "generatedAt": "2026-12-04T13:35:25.481865Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
-    "start": "2026-11-19",
-    "end": "2026-12-03",
+    "start": "2026-11-20",
+    "end": "2026-12-04",
     "days": 14
   },
   "overall": {
     "items": 548,
     "publishers": 5,
-    "positive": 41,
-    "negative": 158,
-    "neutral": 349,
-    "languageIndex": -17.7,
-    "label": "Mostly negative headline language",
-    "sourceConcentration": 63.9,
+    "positive": 40,
+    "negative": 150,
+    "neutral": 358,
+    "languageIndex": -16.8,
+    "label": "Mixed headline language",
+    "sourceConcentration": 63.7,
     "coverageSufficient": true
   },
   "topics": [
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 116,
+      "items": 126,
       "publishers": 4,
-      "positive": 6,
-      "negative": 53,
-      "neutral": 57,
-      "languageIndex": -31.6,
+      "positive": 10,
+      "negative": 49,
+      "neutral": 67,
+      "languageIndex": -17.8,
       "label": "Insufficient observations",
-      "sourceConcentration": 87.9,
+      "sourceConcentration": 79.4,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/imf-renews-warning-to-central-banks-over-fiscal-dominance",
-          "date": "2026-12-03T12:03:11Z",
+          "title": "Indian Households See Price Pressures Rising, RBI Survey Finds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-households-see-price-pressures-rising-rbi-survey-finds",
+          "date": "2026-12-04T13:03:55Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Incoming ECB Leaders Pledge to Tackle Gender Imbalance",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/incoming-ecb-leaders-pledge-to-tackle-gender-imbalance",
-          "date": "2026-12-03T08:55:02Z",
+          "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
+          "date": "2026-12-04T12:42:13Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-          "date": "2026-12-03T01:00:00Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Markets end 3-day losing run as bank stocks lead rally after RBI rate hike",
+          "url": "https://www.thehindu.com/business/markets/markets-end-3-day-losing-run-as-bank-stocks-lead-rally-after-rbi-rate-hike/article71776773.ece",
+          "date": "2026-12-04T12:32:28Z",
+          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Rate-sensitive credit; Real estate; Capital-intensive sectors",
@@ -64,36 +64,79 @@
       "hypothesisAsOf": "2026-10-23"
     },
     {
-      "id": "ai_rotation",
-      "title": "AI rotation",
-      "items": 112,
+      "id": "geopolitics",
+      "title": "Geopolitics",
+      "items": 107,
       "publishers": 3,
-      "positive": 10,
-      "negative": 7,
-      "neutral": 95,
-      "languageIndex": 2.6,
-      "label": "Mixed headline language",
-      "sourceConcentration": 61.6,
+      "positive": 3,
+      "negative": 42,
+      "neutral": 62,
+      "languageIndex": -38.9,
+      "label": "Mostly negative headline language",
+      "sourceConcentration": 53.3,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Nvidia CEO Huang; Diverting Chips to China Is Not Acceptable",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/huang-diverting-chips-to-china-is-not-acceptable-video",
-          "date": "2026-12-03T15:46:22Z",
+          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+          "date": "2026-12-04T12:00:00Z",
+          "publisher": "news.un.org"
+        },
+        {
+          "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time",
+          "date": "2026-12-04T10:06:31Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Anthropic plans to establish an applied frontier AI lab in India",
-          "url": "https://www.thehindu.com/business/anthropic-plans-to-establish-an-applied-frontier-ai-lab-in-india/article71774111.ece",
-          "date": "2026-12-03T15:34:28Z",
-          "publisher": "www.thehindu.com"
+          "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/five-killed-in-incident-at-russian-nuclear-research-center",
+          "date": "2026-12-04T09:30:51Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Energy; Shipping; Defence",
+      "proxySectors": "Fertilisers; Chemicals; Airlines; Pharma supply chain",
+      "hypothesis": "Risk / volatility",
+      "potentialUpside": "Energy security and selected defence services",
+      "potentialDownside": "Fuel, freight and input-cost dependent businesses",
+      "confirmation": "Persistent shipping attacks, physical disruptions and sanctions",
+      "invalidation": "Peace deal plus actual trade-route normalization",
+      "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "ai_rotation",
+      "title": "AI rotation",
+      "items": 106,
+      "publishers": 3,
+      "positive": 9,
+      "negative": 8,
+      "neutral": 89,
+      "languageIndex": 2.1,
+      "label": "Mixed headline language",
+      "sourceConcentration": 66.0,
+      "coverageSufficient": true,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+          "date": "2026-12-04T12:26:06Z",
+          "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Sen. Warren Calls Nvidia's Huang a Liar Multiple Times",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-warren-calls-huang-a-liar-multiple-times-video",
-          "date": "2026-12-03T15:27:38Z",
+          "title": "Bitcoin Extends Losses, OpenAI Report Revives Payoff Fears",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-opening-trade-12-04-2026-video",
+          "date": "2026-12-04T11:29:44Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "OpenAI Revenue Shortfall Report Sparks Fresh AI Stock Selloff",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video",
+          "date": "2026-12-04T11:23:03Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -107,79 +150,36 @@
       "hypothesisAsOf": "2026-11-10"
     },
     {
-      "id": "geopolitics",
-      "title": "Geopolitics",
-      "items": 109,
-      "publishers": 3,
-      "positive": 4,
-      "negative": 44,
-      "neutral": 61,
-      "languageIndex": -40.2,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 53.2,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Gulf Spends Big to Shield Its Economies From War",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/gulf-spends-big-to-shield-its-economies-from-war-video",
-          "date": "2026-12-03T15:51:13Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T15:10:27Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T14:52:17Z",
-          "publisher": "www.bbc.co.uk"
-        }
-      ],
-      "directSectors": "Energy; Shipping; Defence",
-      "proxySectors": "Fertilisers; Chemicals; Airlines; Pharma supply chain",
-      "hypothesis": "Risk / volatility",
-      "potentialUpside": "Energy security and selected defence services",
-      "potentialDownside": "Fuel, freight and input-cost dependent businesses",
-      "confirmation": "Persistent shipping attacks, physical disruptions and sanctions",
-      "invalidation": "Peace deal plus actual trade-route normalization",
-      "hypothesisAsOf": "2026-11-11"
-    },
-    {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 91,
+      "items": 98,
       "publishers": 4,
-      "positive": 2,
+      "positive": 3,
       "negative": 6,
-      "neutral": 83,
-      "languageIndex": -2.2,
+      "neutral": 89,
+      "languageIndex": -1.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 70.3,
+      "sourceConcentration": 69.4,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Nvidia’s Huang Faces Angry Senate Focused on Chip Diversion",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown",
-          "date": "2026-12-03T13:53:31Z",
+          "title": "Snarl-Ups Delay South African Parliament’s $263 Million Rebuild",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/snarl-ups-delay-south-african-parliament-s-263-million-rebuild",
+          "date": "2026-12-04T12:52:35Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T13:51:18Z",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-04T12:41:08Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Nvidia’s Jensen Huang Faces Skeptical Senate, Raised Stakes",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/nvidia-s-jensen-huang-faces-skeptical-senate-raised-stakes",
-          "date": "2026-12-03T13:07:10Z",
+          "title": "China Hawks in Congress Use Huang Hearing to Reassert Themselves",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/china-hawks-in-congress-use-huang-hearing-to-reassert-themselves",
+          "date": "2026-12-04T12:09:57Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -195,14 +195,14 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 51,
+      "items": 49,
       "publishers": 3,
       "positive": 5,
-      "negative": 36,
-      "neutral": 10,
-      "languageIndex": -54.5,
+      "negative": 35,
+      "neutral": 9,
+      "languageIndex": -54.7,
       "label": "Insufficient observations",
-      "sourceConcentration": 80.4,
+      "sourceConcentration": 79.6,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -238,34 +238,34 @@
     {
       "id": "india_flows",
       "title": "India flows",
-      "items": 33,
+      "items": 31,
       "publishers": 2,
-      "positive": 10,
-      "negative": 12,
-      "neutral": 11,
-      "languageIndex": 18.1,
+      "positive": 9,
+      "negative": 13,
+      "neutral": 9,
+      "languageIndex": 13.9,
       "label": "Insufficient observations",
-      "sourceConcentration": 87.9,
+      "sourceConcentration": 87.1,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Stock markets fall for 3rd day; Sensex declines 263 points",
-          "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-3rd-day-sensex-declines-263-points/article71773104.ece",
-          "date": "2026-12-03T13:24:25Z",
+          "title": "Rupee falls 3 paise to close at 93 against U.S. dollar after RBI policy decision",
+          "url": "https://www.thehindu.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776697.ece",
+          "date": "2026-12-04T11:59:33Z",
           "publisher": "www.thehindu.com"
         },
         {
-          "title": "Rupee falls 2 paise to close at 92.97 against U.S. dollar",
-          "url": "https://www.thehindu.com/business/markets/rupee-falls-2-paise-to-close-at-9297-against-us-dollar/article71773102.ece",
-          "date": "2026-12-03T13:02:24Z",
+          "title": "Nifty Bank Index surges over 1% following RBI’s 50 bps repo rate hike",
+          "url": "https://www.thehindu.com/business/markets/nifty-bank-index-surges-over-1-following-rbis-50-bps-repo-rate-hike/article71776205.ece",
+          "date": "2026-12-04T07:20:14Z",
           "publisher": "www.thehindu.com"
         },
         {
-          "title": "Rupee falls 14 paise to 93.09 against U.S. dollar",
-          "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9309-against-us-dollar/article71771861.ece",
-          "date": "2026-12-03T04:44:39Z",
+          "title": "Rupee rises 13 paise to 92.84 against U.S. dollar ahead of RBI policy",
+          "url": "https://www.thehindu.com/business/markets/rbi-monetary-policy-indian-rupee-us-dollar-forex-markets-december-4-2026/article71775826.ece",
+          "date": "2026-12-04T04:50:40Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -284,15 +284,21 @@
       "items": 27,
       "publishers": 4,
       "positive": 3,
-      "negative": 4,
-      "neutral": 20,
-      "languageIndex": -17.1,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 40.7,
+      "negative": 3,
+      "neutral": 21,
+      "languageIndex": -14.2,
+      "label": "Mixed headline language",
+      "sourceConcentration": 37.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "OPEC Chief Warns Group’s Critics Against Seeking Its Demise",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/opec-chief-warns-group-s-critics-against-seeking-its-demise",
+          "date": "2026-12-04T11:33:23Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Markets tumble ahead of RBI policy; crude surge and rupee weakness add to pressure",
           "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
@@ -304,12 +310,6 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-02/eu-forces-boarded-russian-shadow-fleet-oil-tanker-in-arabian-sea",
           "date": "2026-12-02T09:59:17Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "IGU sees LNG trucking as key to India’s cleaner, cheaper freight future",
-          "url": "https://www.thehindu.com/business/igu-sees-lng-trucking-as-key-to-indias-cleaner-cheaper-freight-future/article71762181.ece",
-          "date": "2026-11-30T17:34:42Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
@@ -324,18 +324,24 @@
     {
       "id": "defence_capex",
       "title": "Defense",
-      "items": 18,
+      "items": 19,
       "publishers": 4,
       "positive": 1,
       "negative": 2,
-      "neutral": 15,
+      "neutral": 16,
       "languageIndex": -27.5,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 55.6,
+      "sourceConcentration": 52.6,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
+          "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
+          "date": "2026-12-04T12:59:07Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "'It used to be against my morals': The young defence entrepreneurs",
           "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
@@ -346,12 +352,6 @@
           "title": "China tested a new space-based weapon, Pentagon says",
           "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-02T11:10:28Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-02T10:18:44Z",
           "publisher": "www.bbc.co.uk"
         }
       ],
@@ -367,35 +367,35 @@
     {
       "id": "climate_agri",
       "title": "Monsoon and agriculture",
-      "items": 10,
+      "items": 13,
       "publishers": 4,
       "positive": 2,
       "negative": 1,
-      "neutral": 7,
-      "languageIndex": 8.3,
+      "neutral": 10,
+      "languageIndex": 2.9,
       "label": "Mixed headline language",
-      "sourceConcentration": 30.0,
+      "sourceConcentration": 38.5,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+          "date": "2026-12-04T12:00:00Z",
+          "publisher": "news.un.org"
+        },
+        {
+          "title": "How El Niño is impacting global weather",
+          "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-03T18:02:08Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
           "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
           "date": "2026-12-03T12:00:00Z",
           "publisher": "news.un.org"
-        },
-        {
-          "title": "Record-breaking El Niño pushes global temperatures to new heights",
-          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T09:49:12Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Nepal confirms thousands more deaths from August floods",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T09:28:18Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Agri inputs; FMCG; Rural consumption",
@@ -410,14 +410,14 @@
     {
       "id": "healthcare",
       "title": "Hospital sector",
-      "items": 4,
+      "items": 3,
       "publishers": 2,
       "positive": 0,
       "negative": 0,
-      "neutral": 4,
+      "neutral": 3,
       "languageIndex": 0.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 50.0,
+      "sourceConcentration": 66.7,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -448,49 +448,6 @@
       "potentialDownside": "High capex and slower occupancy ramp",
       "confirmation": "Hospital-level EBITDA and cash ROIC improve",
       "invalidation": "New beds fail to cover fixed overhead",
-      "hypothesisAsOf": "2026-11-11"
-    },
-    {
-      "id": "auto_consumer",
-      "title": "Auto and demand",
-      "items": 3,
-      "publishers": 2,
-      "positive": 2,
-      "negative": 1,
-      "neutral": 0,
-      "languageIndex": 50.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 66.7,
-      "coverageSufficient": false,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Canada Retail Sales Tracking Largest Decline Since Feb. 2025",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-20/canada-retail-sales-tracking-largest-decline-since-february-2025",
-          "date": "2026-11-20T13:30:01Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Tinned food and long-life milk boost retail sales after 'Be Ready' campaign launch",
-          "url": "https://www.bbc.co.uk/news/articles/ck053mzy2qqeo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-20T08:49:33Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "UK Retail Sales Jump as Brits Stock Up on Emergency Supplies",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-20/uk-retail-sales-rebound-as-brits-stock-up-on-emergency-supplies",
-          "date": "2026-11-20T07:06:00Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Autos; Two-wheelers; Components",
-      "proxySectors": "Tyres; Vehicle financiers; Dealers; Steel",
-      "hypothesis": "Possible tailwind",
-      "potentialUpside": "OEM volume + replacement + supplier operating leverage",
-      "potentialDownside": "Input cost and credit-financing weakness",
-      "confirmation": "Retail registrations and wholesale volumes both improve",
-      "invalidation": "Dealer inventory rises faster than retail sales",
       "hypothesisAsOf": "2026-11-11"
     },
     {
@@ -568,6 +525,29 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
+      "id": "auto_consumer",
+      "title": "Auto and demand",
+      "items": 0,
+      "publishers": 0,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 0,
+      "languageIndex": null,
+      "label": "Insufficient observations",
+      "sourceConcentration": null,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [],
+      "directSectors": "Autos; Two-wheelers; Components",
+      "proxySectors": "Tyres; Vehicle financiers; Dealers; Steel",
+      "hypothesis": "Possible tailwind",
+      "potentialUpside": "OEM volume + replacement + supplier operating leverage",
+      "potentialDownside": "Input cost and credit-financing weakness",
+      "confirmation": "Retail registrations and wholesale volumes both improve",
+      "invalidation": "Dealer inventory rises faster than retail sales",
+      "hypothesisAsOf": "2026-11-11"
+    },
+    {
       "id": "tyre_inputs",
       "title": "Tyres and inputs",
       "items": 0,
@@ -641,35 +621,35 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 116,
+      "items": 126,
       "publishers": 4,
-      "positive": 6,
-      "negative": 53,
-      "neutral": 57,
-      "languageIndex": -31.6,
+      "positive": 10,
+      "negative": 49,
+      "neutral": 67,
+      "languageIndex": -17.8,
       "label": "Insufficient observations",
-      "sourceConcentration": 87.9,
+      "sourceConcentration": 79.4,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/imf-renews-warning-to-central-banks-over-fiscal-dominance",
-          "date": "2026-12-03T12:03:11Z",
+          "title": "Indian Households See Price Pressures Rising, RBI Survey Finds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-households-see-price-pressures-rising-rbi-survey-finds",
+          "date": "2026-12-04T13:03:55Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Incoming ECB Leaders Pledge to Tackle Gender Imbalance",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/incoming-ecb-leaders-pledge-to-tackle-gender-imbalance",
-          "date": "2026-12-03T08:55:02Z",
+          "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
+          "date": "2026-12-04T12:42:13Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-          "date": "2026-12-03T01:00:00Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Markets end 3-day losing run as bank stocks lead rally after RBI rate hike",
+          "url": "https://www.thehindu.com/business/markets/markets-end-3-day-losing-run-as-bank-stocks-lead-rally-after-rbi-rate-hike/article71776773.ece",
+          "date": "2026-12-04T12:32:28Z",
+          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Rate-sensitive credit; Real estate; Capital-intensive sectors",
@@ -684,35 +664,35 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 109,
+      "items": 107,
       "publishers": 3,
-      "positive": 4,
-      "negative": 44,
-      "neutral": 61,
-      "languageIndex": -40.2,
+      "positive": 3,
+      "negative": 42,
+      "neutral": 62,
+      "languageIndex": -38.9,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.2,
+      "sourceConcentration": 53.3,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Gulf Spends Big to Shield Its Economies From War",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-03/gulf-spends-big-to-shield-its-economies-from-war-video",
-          "date": "2026-12-03T15:51:13Z",
+          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+          "date": "2026-12-04T12:00:00Z",
+          "publisher": "news.un.org"
+        },
+        {
+          "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time",
+          "date": "2026-12-04T10:06:31Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T15:10:27Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T14:52:17Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Russia Says Five Killed in Fire at Nuclear Research Center",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/five-killed-in-incident-at-russian-nuclear-research-center",
+          "date": "2026-12-04T09:30:51Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -727,34 +707,34 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 91,
+      "items": 98,
       "publishers": 4,
-      "positive": 2,
+      "positive": 3,
       "negative": 6,
-      "neutral": 83,
-      "languageIndex": -2.2,
+      "neutral": 89,
+      "languageIndex": -1.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 70.3,
+      "sourceConcentration": 69.4,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Nvidia’s Huang Faces Angry Senate Focused on Chip Diversion",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown",
-          "date": "2026-12-03T13:53:31Z",
+          "title": "Snarl-Ups Delay South African Parliament’s $263 Million Rebuild",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/snarl-ups-delay-south-african-parliament-s-263-million-rebuild",
+          "date": "2026-12-04T12:52:35Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T13:51:18Z",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-04T12:41:08Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Nvidia’s Jensen Huang Faces Skeptical Senate, Raised Stakes",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/nvidia-s-jensen-huang-faces-skeptical-senate-raised-stakes",
-          "date": "2026-12-03T13:07:10Z",
+          "title": "China Hawks in Congress Use Huang Hearing to Reassert Themselves",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/china-hawks-in-congress-use-huang-hearing-to-reassert-themselves",
+          "date": "2026-12-04T12:09:57Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -770,14 +750,14 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 51,
+      "items": 49,
       "publishers": 3,
       "positive": 5,
-      "negative": 36,
-      "neutral": 10,
-      "languageIndex": -54.5,
+      "negative": 35,
+      "neutral": 9,
+      "languageIndex": -54.7,
       "label": "Insufficient observations",
-      "sourceConcentration": 80.4,
+      "sourceConcentration": 79.6,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -934,7 +914,7 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 350
+      "stories": 349
     },
     {
       "publisher": "www.bbc.co.uk",
@@ -950,11 +930,11 @@
     },
     {
       "publisher": "www.ecb.europa.eu",
-      "stories": 7
+      "stories": 8
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 46,
+    "reportedScanCount": 47,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
