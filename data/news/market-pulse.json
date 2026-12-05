@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T09:33:39.249791Z",
+  "generatedAt": "2026-12-05T21:24:27.345916Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
@@ -9,48 +9,48 @@
     "days": 14
   },
   "overall": {
-    "items": 547,
+    "items": 541,
     "publishers": 5,
     "positive": 38,
-    "negative": 149,
-    "neutral": 360,
-    "languageIndex": -17.7,
+    "negative": 146,
+    "neutral": 357,
+    "languageIndex": -17.3,
     "label": "Mostly negative headline language",
-    "sourceConcentration": 62.5,
+    "sourceConcentration": 62.8,
     "coverageSufficient": true
   },
   "topics": [
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 126,
+      "items": 127,
       "publishers": 4,
       "positive": 11,
-      "negative": 48,
-      "neutral": 67,
-      "languageIndex": -22.7,
+      "negative": 47,
+      "neutral": 69,
+      "languageIndex": -22.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.2,
+      "sourceConcentration": 76.4,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+          "date": "2026-12-05T21:00:00Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+          "date": "2026-12-05T09:45:02Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
           "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
           "date": "2026-12-05T07:27:19Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Loans to turn costlier as RBI raises repo rate to 6%",
-          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
-          "date": "2026-12-04T19:40:52Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
-          "url": "https://www.thehindu.com/business/rbi-sees-no-systemic-risk-in-gold-loans-flags-stress-at-aggressive-nbfcs/article71777523.ece",
-          "date": "2026-12-04T15:32:53Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -66,35 +66,35 @@
     {
       "id": "ai_rotation",
       "title": "AI rotation",
-      "items": 107,
+      "items": 105,
       "publishers": 3,
       "positive": 7,
-      "negative": 7,
-      "neutral": 93,
-      "languageIndex": -1.0,
+      "negative": 8,
+      "neutral": 90,
+      "languageIndex": -1.4,
       "label": "Mixed headline language",
-      "sourceConcentration": 64.5,
+      "sourceConcentration": 63.8,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Anthropic investor warns of 'human extinction' threat from AI",
-          "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T09:14:54Z",
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-05T20:56:26Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T06:57:02Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Nvidia’s AI Lead Faces Growing Political Risks",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-ai-lead-faces-growing-political-risks-video",
+          "date": "2026-12-05T14:15:31Z",
+          "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T02:34:15Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+          "date": "2026-12-05T13:03:02Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Data centre capex; Semiconductors; AI infrastructure",
@@ -109,18 +109,24 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 106,
+      "items": 100,
       "publishers": 3,
       "positive": 3,
-      "negative": 41,
-      "neutral": 62,
-      "languageIndex": -38.0,
+      "negative": 38,
+      "neutral": 59,
+      "languageIndex": -36.6,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 52.8,
+      "sourceConcentration": 53.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Qatar Still Hopeful on Iran-US Mediation Efforts, PM Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/qatar-still-hopeful-on-iran-us-mediation-efforts-pm-says",
+          "date": "2026-12-05T09:41:41Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
@@ -131,12 +137,6 @@
           "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
           "date": "2026-12-04T23:44:29Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-          "date": "2026-12-04T21:42:09Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -152,35 +152,35 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 96,
+      "items": 95,
       "publishers": 4,
       "positive": 3,
       "negative": 6,
-      "neutral": 87,
+      "neutral": 86,
       "languageIndex": -1.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 68.8,
+      "sourceConcentration": 69.5,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Machado Leads Venezuela Caravan to Press for New Elections",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/machado-leads-venezuela-caravan-to-press-for-new-elections",
+          "date": "2026-12-05T14:24:59Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Trump’s Defense Vision Meets a Divided Congress",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+          "date": "2026-12-05T13:15:27Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-05T02:34:15Z",
           "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Read Jensen Huang’s 11 Hours of Testimony to Congress Here",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/read-jensen-huang-s-11-hours-of-testimony-to-congress-here",
-          "date": "2026-12-05T00:01:40Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Snarl-Ups Delay South African Parliament’s $263 Million Rebuild",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/snarl-ups-delay-south-african-parliament-s-263-million-rebuild",
-          "date": "2026-12-04T12:52:35Z",
-          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Public spending; Defence; Tariff-exposed exporters",
@@ -236,49 +236,6 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
-      "id": "energy_shipping",
-      "title": "Oil and shipping",
-      "items": 31,
-      "publishers": 4,
-      "positive": 3,
-      "negative": 5,
-      "neutral": 23,
-      "languageIndex": -17.5,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 38.7,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T08:40:39Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-          "date": "2026-12-05T08:22:43Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
-          "date": "2026-12-04T23:44:29Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
-      "proxySectors": "Paints; Tyres; Logistics; Indian rupee sensitive sectors",
-      "hypothesis": "Mixed / fragile",
-      "potentialUpside": "Lower crude can ease inflation and input costs",
-      "potentialDownside": "Shipping disruption can raise freight/insurance independent of crude",
-      "confirmation": "Sustained Brent easing AND freight/insurance normalization",
-      "invalidation": "Fresh vessel attacks; Brent rises; route closures",
-      "hypothesisAsOf": "2026-11-11"
-    },
-    {
       "id": "india_flows",
       "title": "India flows",
       "items": 31,
@@ -322,20 +279,69 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
-      "id": "defence_capex",
-      "title": "Defense",
-      "items": 19,
+      "id": "energy_shipping",
+      "title": "Oil and shipping",
+      "items": 30,
       "publishers": 4,
-      "positive": 1,
-      "negative": 2,
-      "neutral": 16,
-      "languageIndex": -27.5,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 52.6,
+      "positive": 3,
+      "negative": 4,
+      "neutral": 23,
+      "languageIndex": -12.2,
+      "label": "Mixed headline language",
+      "sourceConcentration": 43.3,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+          "date": "2026-12-05T10:35:45Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-05T08:40:39Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+          "date": "2026-12-05T08:22:43Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
+      "proxySectors": "Paints; Tyres; Logistics; Indian rupee sensitive sectors",
+      "hypothesis": "Mixed / fragile",
+      "potentialUpside": "Lower crude can ease inflation and input costs",
+      "potentialDownside": "Shipping disruption can raise freight/insurance independent of crude",
+      "confirmation": "Sustained Brent easing AND freight/insurance normalization",
+      "invalidation": "Fresh vessel attacks; Brent rises; route closures",
+      "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "defence_capex",
+      "title": "Defense",
+      "items": 20,
+      "publishers": 4,
+      "positive": 1,
+      "negative": 2,
+      "neutral": 17,
+      "languageIndex": -27.7,
+      "label": "Mostly negative headline language",
+      "sourceConcentration": 55.0,
+      "coverageSufficient": true,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Trump’s Defense Vision Meets a Divided Congress",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+          "date": "2026-12-05T13:15:27Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "US Will Let Some Defense Contractors Use Chinese Critical Minerals",
           "url": "https://www.bloomberg.com/news/videos/2026-12-04/us-will-waive-ban-on-using-chinese-critical-minerals-video",
@@ -347,12 +353,6 @@
           "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
           "date": "2026-12-04T12:59:07Z",
           "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "'It used to be against my morals': The young defence entrepreneurs",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T00:08:05Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Defence electronics; Aerospace",
@@ -374,11 +374,17 @@
       "neutral": 10,
       "languageIndex": -2.1,
       "label": "Mixed headline language",
-      "sourceConcentration": 42.9,
+      "sourceConcentration": 35.7,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Lodha Group contributes ₹2 Crore to Maharashtra drought relief fund",
+          "url": "https://www.thehindu.com/business/lodha-group-contributes-2-crore-to-maharashtra-drought-relief-fund/article71781087.ece",
+          "date": "2026-12-05T14:53:03Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
@@ -390,12 +396,6 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
           "date": "2026-12-04T12:00:00Z",
           "publisher": "news.un.org"
-        },
-        {
-          "title": "How El Niño is impacting global weather",
-          "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T18:02:08Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Agri inputs; FMCG; Rural consumption",
@@ -410,18 +410,24 @@
     {
       "id": "healthcare",
       "title": "Hospital sector",
-      "items": 3,
-      "publishers": 2,
+      "items": 4,
+      "publishers": 3,
       "positive": 0,
       "negative": 0,
-      "neutral": 3,
+      "neutral": 4,
       "languageIndex": 0.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 66.7,
+      "sourceConcentration": 50.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Mangione Seeks 25 Years in Prison for Healthcare CEO Killing",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/mangione-seeks-25-years-in-prison-for-healthcare-ceo-killing",
+          "date": "2026-12-05T13:56:18Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
           "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
@@ -433,12 +439,6 @@
           "url": "https://www.thehindu.com/business/Industry/zydus-to-acquire-swiss-injectable-drugmaker-sintetica/article71761948.ece",
           "date": "2026-11-30T17:06:09Z",
           "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Energy price increase 'could put me in hospital'",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1g42x2wzo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-25T17:26:13Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Hospitals; Specialty care",
@@ -621,34 +621,34 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 126,
+      "items": 127,
       "publishers": 4,
       "positive": 11,
-      "negative": 48,
-      "neutral": 67,
-      "languageIndex": -22.7,
+      "negative": 47,
+      "neutral": 69,
+      "languageIndex": -22.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.2,
+      "sourceConcentration": 76.4,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+          "date": "2026-12-05T21:00:00Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+          "date": "2026-12-05T09:45:02Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
           "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
           "date": "2026-12-05T07:27:19Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Loans to turn costlier as RBI raises repo rate to 6%",
-          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
-          "date": "2026-12-04T19:40:52Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
-          "url": "https://www.thehindu.com/business/rbi-sees-no-systemic-risk-in-gold-loans-flags-stress-at-aggressive-nbfcs/article71777523.ece",
-          "date": "2026-12-04T15:32:53Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -664,18 +664,24 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 106,
+      "items": 100,
       "publishers": 3,
       "positive": 3,
-      "negative": 41,
-      "neutral": 62,
-      "languageIndex": -38.0,
+      "negative": 38,
+      "neutral": 59,
+      "languageIndex": -36.6,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 52.8,
+      "sourceConcentration": 53.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Qatar Still Hopeful on Iran-US Mediation Efforts, PM Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/qatar-still-hopeful-on-iran-us-mediation-efforts-pm-says",
+          "date": "2026-12-05T09:41:41Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
@@ -686,12 +692,6 @@
           "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
           "date": "2026-12-04T23:44:29Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-          "date": "2026-12-04T21:42:09Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -707,35 +707,35 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 96,
+      "items": 95,
       "publishers": 4,
       "positive": 3,
       "negative": 6,
-      "neutral": 87,
+      "neutral": 86,
       "languageIndex": -1.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 68.8,
+      "sourceConcentration": 69.5,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Machado Leads Venezuela Caravan to Press for New Elections",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/machado-leads-venezuela-caravan-to-press-for-new-elections",
+          "date": "2026-12-05T14:24:59Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Trump’s Defense Vision Meets a Divided Congress",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+          "date": "2026-12-05T13:15:27Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-05T02:34:15Z",
           "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Read Jensen Huang’s 11 Hours of Testimony to Congress Here",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/read-jensen-huang-s-11-hours-of-testimony-to-congress-here",
-          "date": "2026-12-05T00:01:40Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Snarl-Ups Delay South African Parliament’s $263 Million Rebuild",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/snarl-ups-delay-south-african-parliament-s-263-million-rebuild",
-          "date": "2026-12-04T12:52:35Z",
-          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Public spending; Defence; Tariff-exposed exporters",
@@ -914,19 +914,19 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 342
+      "stories": 340
     },
     {
       "publisher": "www.bbc.co.uk",
-      "stories": 102
+      "stories": 101
     },
     {
       "publisher": "www.thehindu.com",
-      "stories": 72
+      "stories": 71
     },
     {
       "publisher": "news.un.org",
-      "stories": 23
+      "stories": 21
     },
     {
       "publisher": "www.ecb.europa.eu",
@@ -934,7 +934,7 @@
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 48,
+    "reportedScanCount": 49,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
