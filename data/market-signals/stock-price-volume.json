@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T21:25:02.380126+00:00",
+  "generatedAt": "2026-12-06T09:11:15.322286+00:00",
   "asOf": "2026-12-04",
   "status": "ready",
   "method": "Deterministic daily OHLCV: 20/50/200 session averages, 20/55-session breakout/breakdown with relative volume, Chaikin Money Flow 20, OBV proxy, 200-session trend reclaims, RSI 14 and observed return windows.",
@@ -6066,31 +6066,31 @@
       "primaryResearch": false,
       "asOf": "2026-12-04",
       "dataStatus": "ready",
-      "source": "Yahoo Finance chart (unofficial market-data mirror)",
-      "sourceUrl": "https://finance.yahoo.com/quote/FORTIS.NS/history/",
-      "observations": 373,
+      "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
+      "sourceUrl": "https://tejhq.dev/docs",
+      "observations": 381,
       "lastClose": 860.5,
       "lastVolume": 1747007,
       "indicators": {
-        "sma20": 809.6,
-        "sma50": 790.12,
-        "sma200": 888.73,
+        "sma20": 807.29,
+        "sma50": 787.66,
+        "sma200": 888.0,
         "rsi14": 69.64,
-        "volumeRatio20": 1.01,
-        "cmf20": 0.267,
-        "obv20Scaled": 0.312,
+        "volumeRatio20": 1.03,
+        "cmf20": 0.239,
+        "obv20Scaled": 0.27,
         "closeLocation": 0.2,
-        "averageTurnover20Inr": 1458859996.62,
-        "return20dPct": 8.83,
-        "return60dPct": -4.92,
-        "return120dPct": -12.99,
+        "averageTurnover20Inr": 1393616252.44,
+        "return20dPct": 4.96,
+        "return60dPct": -5.44,
+        "return120dPct": -13.11,
         "distance52wHighPct": -14.81,
-        "ma50SlopeSessionPct": -0.0835,
+        "ma50SlopeSessionPct": -0.0915,
         "prior20High": 880.5,
         "prior55High": 908.8,
         "prior55Low": 704.95,
         "breakoutCountLast15": 3,
-        "longAverageSlope20dPct": -0.642
+        "longAverageSlope20dPct": -0.631
       },
       "trend": "Mixed",
       "signals": [
@@ -6098,7 +6098,7 @@
           "id": "countertrend_repeated_breakouts",
           "priority": "watch",
           "headline": "Repeated short-term breakouts, but longer-term downtrend unresolved",
-          "evidence": "3 volume-backed 20-session price breaks within the last 15 sessions; close remains below 200-DMA ₹888.73.",
+          "evidence": "3 volume-backed 20-session price breaks within the last 15 sessions; close remains below 200-DMA ₹888.00.",
           "confirmation": "Price and 50-DMA establish a sustained uptrend and the company earnings thesis improves.",
           "invalidation": "Failed breakout, falling sector-relative strength or a renewed 200-DMA rejection.",
           "horizon": "short_long_conflict",
@@ -6114,14 +6114,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-06-12",
-          "open": 996.1,
-          "high": 1002.0,
-          "low": 986.1,
-          "close": 990.35,
-          "volume": 934183
-        },
         {
           "date": "2026-06-15",
           "open": 1000.0,
@@ -6929,6 +6921,14 @@
           "low": 762.6,
           "close": 766.9,
           "volume": 2053323
+        },
+        {
+          "date": "2026-11-08",
+          "open": 772.95,
+          "high": 775.5,
+          "low": 767.95,
+          "close": 773.65,
+          "volume": 169823
         },
         {
           "date": "2026-11-09",
