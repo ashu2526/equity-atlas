@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T21:24:27.345916Z",
+  "generatedAt": "2026-12-06T09:13:24.089708Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-05",
+    "start": "2026-11-22",
+    "end": "2026-12-06",
     "days": 14
   },
   "overall": {
-    "items": 541,
+    "items": 543,
     "publishers": 5,
     "positive": 38,
-    "negative": 146,
-    "neutral": 357,
-    "languageIndex": -17.3,
+    "negative": 144,
+    "neutral": 361,
+    "languageIndex": -17.2,
     "label": "Mostly negative headline language",
     "sourceConcentration": 62.8,
     "coverageSufficient": true
@@ -23,14 +23,14 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 127,
+      "items": 126,
       "publishers": 4,
       "positive": 11,
-      "negative": 47,
+      "negative": 46,
       "neutral": 69,
-      "languageIndex": -22.3,
+      "languageIndex": -22.1,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.4,
+      "sourceConcentration": 76.2,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -109,34 +109,34 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 100,
+      "items": 103,
       "publishers": 3,
       "positive": 3,
-      "negative": 38,
-      "neutral": 59,
-      "languageIndex": -36.6,
+      "negative": 37,
+      "neutral": 63,
+      "languageIndex": -35.3,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.0,
+      "sourceConcentration": 53.4,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Qatar Still Hopeful on Iran-US Mediation Efforts, PM Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/qatar-still-hopeful-on-iran-us-mediation-efforts-pm-says",
-          "date": "2026-12-05T09:41:41Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T08:40:39Z",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-06T09:08:08Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
-          "date": "2026-12-04T23:44:29Z",
+          "title": "Ukraine Is Trying to Counter Russia’s Influence in Africa",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-is-trying-to-counter-russia-s-influence-in-africa",
+          "date": "2026-12-06T09:00:40Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "date": "2026-12-06T00:13:07Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -152,18 +152,24 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 95,
+      "items": 94,
       "publishers": 4,
       "positive": 3,
       "negative": 6,
-      "neutral": 86,
+      "neutral": 85,
       "languageIndex": -1.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 69.5,
+      "sourceConcentration": 70.2,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Centre must provide affordable working capital to small businesses: Congress",
+          "url": "https://www.thehindu.com/news/national/centre-must-provide-affordable-working-capital-to-small-businesses-congress/article71783322.ece",
+          "date": "2026-12-06T07:47:03Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "Machado Leads Venezuela Caravan to Press for New Elections",
           "url": "https://www.bloomberg.com/news/articles/2026-12-05/machado-leads-venezuela-caravan-to-press-for-new-elections",
@@ -175,12 +181,6 @@
           "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
           "date": "2026-12-05T13:15:27Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T02:34:15Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Public spending; Defence; Tariff-exposed exporters",
@@ -236,16 +236,59 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
+      "id": "energy_shipping",
+      "title": "Oil and shipping",
+      "items": 31,
+      "publishers": 4,
+      "positive": 3,
+      "negative": 4,
+      "neutral": 24,
+      "languageIndex": -13.0,
+      "label": "Mixed headline language",
+      "sourceConcentration": 41.9,
+      "coverageSufficient": true,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
+          "url": "https://www.thehindu.com/business/Economy/pm-ujjwala-empowered-women-by-facilitating-transition-to-cleaner-fuels-petroleum-minister/article71783353.ece",
+          "date": "2026-12-06T08:58:42Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
+          "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+          "date": "2026-12-05T10:35:45Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-05T08:40:39Z",
+          "publisher": "www.bbc.co.uk"
+        }
+      ],
+      "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
+      "proxySectors": "Paints; Tyres; Logistics; Indian rupee sensitive sectors",
+      "hypothesis": "Mixed / fragile",
+      "potentialUpside": "Lower crude can ease inflation and input costs",
+      "potentialDownside": "Shipping disruption can raise freight/insurance independent of crude",
+      "confirmation": "Sustained Brent easing AND freight/insurance normalization",
+      "invalidation": "Fresh vessel attacks; Brent rises; route closures",
+      "hypothesisAsOf": "2026-11-11"
+    },
+    {
       "id": "india_flows",
       "title": "India flows",
-      "items": 31,
+      "items": 30,
       "publishers": 2,
       "positive": 9,
       "negative": 13,
-      "neutral": 9,
-      "languageIndex": 13.9,
+      "neutral": 8,
+      "languageIndex": 13.5,
       "label": "Insufficient observations",
-      "sourceConcentration": 87.1,
+      "sourceConcentration": 86.7,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -276,49 +319,6 @@
       "potentialDownside": "Flows can reverse on US yields; valuation expansion may be done",
       "confirmation": "Consistent fortnightly FPI net buying and sector breadth",
       "invalidation": "Two consecutive net-selling fortnights",
-      "hypothesisAsOf": "2026-11-11"
-    },
-    {
-      "id": "energy_shipping",
-      "title": "Oil and shipping",
-      "items": 30,
-      "publishers": 4,
-      "positive": 3,
-      "negative": 4,
-      "neutral": 23,
-      "languageIndex": -12.2,
-      "label": "Mixed headline language",
-      "sourceConcentration": 43.3,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-          "date": "2026-12-05T10:35:45Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T08:40:39Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-          "date": "2026-12-05T08:22:43Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
-      "proxySectors": "Paints; Tyres; Logistics; Indian rupee sensitive sectors",
-      "hypothesis": "Mixed / fragile",
-      "potentialUpside": "Lower crude can ease inflation and input costs",
-      "potentialDownside": "Shipping disruption can raise freight/insurance independent of crude",
-      "confirmation": "Sustained Brent easing AND freight/insurance normalization",
-      "invalidation": "Fresh vessel attacks; Brent rises; route closures",
       "hypothesisAsOf": "2026-11-11"
     },
     {
@@ -621,14 +621,14 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 127,
+      "items": 126,
       "publishers": 4,
       "positive": 11,
-      "negative": 47,
+      "negative": 46,
       "neutral": 69,
-      "languageIndex": -22.3,
+      "languageIndex": -22.1,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.4,
+      "sourceConcentration": 76.2,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -664,34 +664,34 @@
     {
       "id": "geopolitics",
       "title": "Geopolitics",
-      "items": 100,
+      "items": 103,
       "publishers": 3,
       "positive": 3,
-      "negative": 38,
-      "neutral": 59,
-      "languageIndex": -36.6,
+      "negative": 37,
+      "neutral": 63,
+      "languageIndex": -35.3,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.0,
+      "sourceConcentration": 53.4,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Qatar Still Hopeful on Iran-US Mediation Efforts, PM Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/qatar-still-hopeful-on-iran-us-mediation-efforts-pm-says",
-          "date": "2026-12-05T09:41:41Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T08:40:39Z",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-06T09:08:08Z",
           "publisher": "www.bbc.co.uk"
         },
         {
-          "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
-          "date": "2026-12-04T23:44:29Z",
+          "title": "Ukraine Is Trying to Counter Russia’s Influence in Africa",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-is-trying-to-counter-russia-s-influence-in-africa",
+          "date": "2026-12-06T09:00:40Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "date": "2026-12-06T00:13:07Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -707,18 +707,24 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 95,
+      "items": 94,
       "publishers": 4,
       "positive": 3,
       "negative": 6,
-      "neutral": 86,
+      "neutral": 85,
       "languageIndex": -1.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 69.5,
+      "sourceConcentration": 70.2,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Centre must provide affordable working capital to small businesses: Congress",
+          "url": "https://www.thehindu.com/news/national/centre-must-provide-affordable-working-capital-to-small-businesses-congress/article71783322.ece",
+          "date": "2026-12-06T07:47:03Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "Machado Leads Venezuela Caravan to Press for New Elections",
           "url": "https://www.bloomberg.com/news/articles/2026-12-05/machado-leads-venezuela-caravan-to-press-for-new-elections",
@@ -730,12 +736,6 @@
           "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
           "date": "2026-12-05T13:15:27Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T02:34:15Z",
-          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Public spending; Defence; Tariff-exposed exporters",
@@ -914,7 +914,7 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 340
+      "stories": 341
     },
     {
       "publisher": "www.bbc.co.uk",
@@ -922,7 +922,7 @@
     },
     {
       "publisher": "www.thehindu.com",
-      "stories": 71
+      "stories": 72
     },
     {
       "publisher": "news.un.org",
@@ -934,7 +934,7 @@
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 49,
+    "reportedScanCount": 50,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
