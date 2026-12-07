@@ -3,6 +3,336 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-07-am",
+      "asOf": "2026-12-07",
+      "createdAt": "2026-12-07T01:54:09Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — insufficient evidence for broad regime confirmation; partial independent verification",
+      "marketSession": "AM — 7 December 2026; prior completed Indian session 4 December",
+      "coverageWindow": {
+        "start": "2026-11-23",
+        "end": "2026-12-07"
+      },
+      "sourceArchiveAsOf": "2026-12-06T21:25:45.235062Z",
+      "headline": "Bank relative leadership returns after RBI tightening; weekend geopolitical and global rate risks remain unconfirmed",
+      "executiveSummary": "Compared with last published 4 Dec AM, RBI decision is now official (+50bp to 6%), PSU banks rank 2 versus 6, private banks relative +6.91pp versus +5.70pp. Foreign selling persists but DII offsets it on 4 Dec. Weekend Ukraine IMF and Middle East headlines require independent confirmation. Sector leadership and priced event-risk: Fed +25bp YES unchanged at 96.95c; no-change rises 0.30pp. No new completed Indian bars since Friday. News 1197 articles, 15/15 feeds, headline index -17.5 (not sentiment).",
+      "regime": {
+        "label": "Insufficient evidence for broad regime; selective bank price leadership",
+        "change": "Policy decision resolved; bank relative lead expands versus last published AM",
+        "confidence": "High on RBI; moderate on price and secondary cash; low on weekend event verification",
+        "marketConfirmation": "Friday NIFTY +0.20%; bank relative leadership",
+        "contradictions": "Foreign net selling; metals relative -18.93pp; higher funding costs",
+        "missingSignals": "Primary cash gross rows, NSDL, AMFI, CFTC, TIC, credit spreads, earnings revisions, weekend physical oil and trade evidence"
+      },
+      "keyNumbers": [
+        {
+          "name": "Repo",
+          "value": "6%; +50bp",
+          "period": "4 Dec",
+          "dataClass": "primary policy",
+          "source": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "name": "FII net",
+          "value": "-456.31 INR crore",
+          "period": "4 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.financialexpress.com/market/fiis-net-sell-rs-456-crore-diis-pump-in-rs-743-crore-on-december-4-4401832/"
+        },
+        {
+          "name": "DII net",
+          "value": "+743.19 INR crore",
+          "period": "4 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.financialexpress.com/market/fiis-net-sell-rs-456-crore-diis-pump-in-rs-743-crore-on-december-4-4401832/"
+        },
+        {
+          "name": "USD/INR",
+          "value": "93.0431",
+          "period": "4 Dec 13:00 IST",
+          "dataClass": "FBIL reference",
+          "source": "https://www.rbi.org.in/home.aspx"
+        },
+        {
+          "name": "NIFTY",
+          "value": "25698.90; 3m +7.54%; 1m +7.25%; 1w +0.36%",
+          "period": "4 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Private banks",
+          "value": "3m +14.45%; relative +6.91pp; 1w +2.95%; 1m +15.25%; acceleration +11.83pp; rank 1",
+          "period": "4 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "PSU banks",
+          "value": "3m +12.71%; relative +5.17pp; 1w +1.11%; 1m +15.59%; acceleration +12pp; rank 2",
+          "period": "4 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Pharma",
+          "value": "3m +12.70%; relative +5.16pp; 1w +2.99%; 1m +9.17%; acceleration +4.51pp; rank 3",
+          "period": "4 Dec",
+          "dataClass": "price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+          "value": "96.95c unchanged; 24h volume $397448.13; liquidity $1236865.66",
+          "period": "6 Dec 21:26:08 UTC vs 09:11:13 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+          "value": "1.75c vs 1.45c; 24h volume $1071102.42; liquidity $1074812.82",
+          "period": "6 Dec 21:26:08 UTC vs 09:11:13 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "NSE primary cash",
+          "value": "Unavailable; primary numerical rows not verified",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "NSDL fortnightly allocation",
+          "value": "Unavailable; primary numerical rows not verified",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "AMFI subscriptions",
+          "value": "Unavailable; primary numerical rows not verified",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.amfiindia.com/research-information/other-data/mf-industry-data"
+        },
+        {
+          "name": "CFTC positioning",
+          "value": "Unavailable; primary numerical rows not verified",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "Treasury TIC",
+          "value": "Unavailable; primary numerical rows not verified",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-07-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "India",
+          "title": "Policy transmission replaces decision uncertainty",
+          "whatHappened": "4 Dec RBI raised repo 50bp to 6%, retained calibrated tightening; new relative bank leadership compared with last published 4 Dec AM.",
+          "whyItMatters": [
+            "Asset repricing may lift interest income before deposit repricing.",
+            "Higher mortgage and wholesale funding costs can suppress demand and margins."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks; NBFCs",
+          "proxies": "Realty; cement; autos",
+          "whatCouldChange": "Overnight rates, deposit repricing and NIM",
+          "caution": "Bank rally does not prove higher future earnings",
+          "sources": [
+            "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ],
+          "evidenceType": "Primary policy and repository prices"
+        },
+        {
+          "id": "2026-12-07-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Cash",
+          "geography": "India",
+          "title": "Foreign selling persists despite benchmark recovery",
+          "whatHappened": "4 Dec Financial Express reports FII -456.31 and DII +743.19 crore; NIFTY 25698.90, up 50.40.",
+          "whyItMatters": [
+            "Combined net +286.88 crore versus -1078.05 on 3 Dec in prior published report.",
+            "Positive benchmark despite foreign sales suggests other participants absorbed supply."
+          ],
+          "smartMoney": "Aggregate provisional reported cash only",
+          "direct": "Equities",
+          "proxies": "Brokers; exchanges",
+          "whatCouldChange": "NSE primary rows and breadth",
+          "caution": "Secondary data, no sector attribution",
+          "sources": [
+            "https://www.financialexpress.com/market/fiis-net-sell-rs-456-crore-diis-pump-in-rs-743-crore-on-december-4-4401832/",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Secondary cash"
+        },
+        {
+          "id": "2026-12-07-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "FX",
+          "geography": "India",
+          "title": "Rupee reference weakens",
+          "whatHappened": "4 Dec FBIL 93.0431 INR/USD at 13:00 versus 92.8649 on 3 Dec per RBI.",
+          "whyItMatters": [
+            "Dollar inputs cost more in rupees.",
+            "Export translation may improve but hedging can offset."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines; refiners; exporters",
+          "proxies": "Paints; tyres; chemicals",
+          "whatCouldChange": "FX reference and landed oil costs",
+          "caution": "Reference not closing spot; no causal attribution",
+          "sources": [
+            "https://www.rbi.org.in/home.aspx",
+            "https://www.rbi.org.in/?Id=3934"
+          ],
+          "evidenceType": "Primary reference"
+        },
+        {
+          "id": "2026-12-07-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Geopolitics",
+          "geography": "Middle East",
+          "title": "Weekend escalation and counterevidence",
+          "whatHappened": "6 Dec archive reports Saudi-Iran public dispute and US attribution of aircraft incident to friendly fire.",
+          "whyItMatters": [
+            "Shipping insurance could rise if conflict disrupts routes.",
+            "Friendly-fire attribution, if confirmed, weakens inference of direct escalation from that incident."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Energy; freight",
+          "proxies": "Airlines; fertilisers",
+          "whatCouldChange": "Physical tanker traffic and insurance",
+          "caution": "RSS only; no supply loss verified",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-06/top-saudi-and-iran-officials-spar-in-rare-public-debate-on-war",
+            "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire"
+          ],
+          "evidenceType": "Unverified publisher headlines"
+        },
+        {
+          "id": "2026-12-07-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Sovereign credit",
+          "geography": "Ukraine",
+          "title": "IMF funding headline changes",
+          "whatHappened": "6 Dec archive reports $1.6bn IMF deal, versus prior published 3 Dec discussion of $1.7bn.",
+          "whyItMatters": [
+            "Funding if disbursed could ease sovereign liquidity.",
+            "Continued conflict can sustain energy and freight risk."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Sovereign credit; energy",
+          "proxies": "Logistics; Indian importers",
+          "whatCouldChange": "IMF board and disbursement",
+          "caution": "Headline only; amounts may refer to different terms; no CDS quote",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-06/ukraine-gains-1-6-billion-deal-with-imf-as-war-spending-mounts"
+          ],
+          "evidenceType": "Unverified publisher headline"
+        },
+        {
+          "id": "2026-12-07-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Global rates",
+          "geography": "US/Europe",
+          "title": "Fed pricing and ECB commentary",
+          "whatHappened": "6 Dec stored Fed +25bp YES 96.95c unchanged from 09:11 UTC; no-change YES 1.75c vs 1.45c. ECB hike commentary appears in archive.",
+          "whyItMatters": [
+            "Higher global yields can pressure EM funding and growth multiples.",
+            "Small no-change repricing is not evidence of easing."
+          ],
+          "smartMoney": "Betting volume only",
+          "direct": "IT; banks",
+          "proxies": "Grid equipment; realty",
+          "whatCouldChange": "Fed decision, actual yields, ECB release",
+          "caution": "Betting quote not objective probability; ECB comment not decision",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary"
+          ],
+          "evidenceType": "Stored market quotes and RSS candidate"
+        }
+      ],
+      "watchNow": [
+        "Private banks: relative +6.91 vs +5.70; NIM and deposit costs.",
+        "PSU banks: rank 2 vs 6; treasury losses and credit costs.",
+        "Pharma: +5.16pp vs +4.68; earnings and US pricing.",
+        "Healthcare: +3.61pp; Fortis 860.50 below 200DMA 888; Rainbow 1338 barely above 1329.25; no fresh bars or alerts; occupancy and ARPOB needed.",
+        "IT: relative -0.28 vs -2.71 but acceleration -10.60pp; signed AI orders needed.",
+        "Realty: relative -2.37 vs -3.32 but weekly -0.43%; mortgage costs and bookings.",
+        "Oil and gas: relative -6.40, acceleration -5.13; landed crude and refining margins.",
+        "Metals: relative -18.93, monthly -5.48; inventories and physical demand.",
+        "NBFCs: refinancing spreads and delinquency; no sector flow evidence."
+      ],
+      "cooling": [
+        "Metals and infrastructure (relative -5.08pp, acceleration -6.03pp).",
+        "Hospital breakout follow-through not established; no new bars."
+      ],
+      "risks": [
+        "Oil shipping disruption",
+        "Rupee depreciation",
+        "Deposit repricing",
+        "Foreign selling",
+        "Global yield increase",
+        "AI capex disappointment",
+        "Credit spread widening"
+      ],
+      "whatChanged": [
+        "RBI policy now confirmed versus pending in last published report.",
+        "PSU banks rank 2 versus 6; private bank lead expands.",
+        "Friday combined cash positive despite foreign selling.",
+        "Weekend IMF and Middle East headlines are candidates only.",
+        "No new company bars since 4 Dec; do not repeat alerts."
+      ],
+      "tomorrowChecklist": [
+        "Reconcile NSE gross/net and NSDL sector rows",
+        "Check AMFI, CFTC and TIC dated records",
+        "Verify IMF and shipping reports with primary sources",
+        "Check RBI liquidity and FX",
+        "Compare completed 7 Dec sector and company bars",
+        "Verify trade policy, corporate filings and AI capex"
+      ],
+      "sources": [
+        "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+        "https://www.rbi.org.in/home.aspx",
+        "https://www.financialexpress.com/market/fiis-net-sell-rs-456-crore-diis-pump-in-rs-743-crore-on-december-4-4401832/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/news/articles.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "News/ranked/pulse generated 6 Dec 21:25:45 UTC; sector 21:26:07 UTC; Polymarket 21:26:08 UTC; company 21:26:14 UTC. 7 Dec 07:00 IST refresh not confirmed. 4 Dec completed bars; 7 Dec pre-open 404 is not a missing completed session.",
+        "22/22 company coverage; four repeated flags; no fresh breakout. Corporate action and delivery data unaudited.",
+        "Flow/editorial baseline 11 Nov; only one fortnightly review; overdue audit not completed.",
+        "Independent research partial: no primary gross cash, NSDL, AMFI, CFTC, TIC, issuer CDS, enacted tariff/election outcome, corporate earnings or stake transactions verified; weekend stories RSS-only. No flow file changes."
+      ]
+    },
+    {
       "id": "2026-12-04-am",
       "asOf": "2026-12-04",
       "createdAt": "2026-12-04T01:51:39.682Z",
