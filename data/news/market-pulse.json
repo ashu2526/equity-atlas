@@ -1,56 +1,56 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T10:16:59.659621Z",
+  "generatedAt": "2026-12-08T03:06:37.845602Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
-    "start": "2026-11-23",
-    "end": "2026-12-07",
+    "start": "2026-11-24",
+    "end": "2026-12-08",
     "days": 14
   },
   "overall": {
-    "items": 558,
+    "items": 545,
     "publishers": 5,
-    "positive": 40,
-    "negative": 142,
-    "neutral": 376,
-    "languageIndex": -16.5,
+    "positive": 36,
+    "negative": 139,
+    "neutral": 370,
+    "languageIndex": -15.4,
     "label": "Mixed headline language",
-    "sourceConcentration": 62.7,
+    "sourceConcentration": 63.7,
     "coverageSufficient": true
   },
   "topics": [
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 124,
+      "items": 128,
       "publishers": 4,
       "positive": 10,
-      "negative": 46,
-      "neutral": 68,
-      "languageIndex": -22.5,
+      "negative": 47,
+      "neutral": 71,
+      "languageIndex": -22.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.6,
+      "sourceConcentration": 78.1,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/morgan-stanley-s-wilson-sees-fed-adding-fuel-to-stocks-rebound",
-          "date": "2026-12-07T09:30:11Z",
+          "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+          "date": "2026-12-08T02:08:51Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-          "date": "2026-12-06T19:53:07Z",
+          "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
+          "date": "2026-12-07T23:30:12Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
-          "date": "2026-12-06T19:09:48Z",
+          "title": "Colombia Inflation Tops Forecasts, Adds Pressure for Rate Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/colombia-inflation-tops-forecasts-adds-pressure-for-rate-hikes",
+          "date": "2026-12-07T23:15:49Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -64,80 +64,37 @@
       "hypothesisAsOf": "2026-10-23"
     },
     {
-      "id": "ai_rotation",
-      "title": "AI rotation",
-      "items": 109,
-      "publishers": 3,
-      "positive": 7,
-      "negative": 9,
-      "neutral": 93,
-      "languageIndex": -1.8,
-      "label": "Mixed headline language",
-      "sourceConcentration": 67.0,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Stocks Fluctuate as Nvidia Keeps Traders Wary: Markets Wrap",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-          "date": "2026-12-06T22:12:43Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
-          "date": "2026-12-06T16:43:45Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-          "date": "2026-12-06T15:41:01Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Data centre capex; Semiconductors; AI infrastructure",
-      "proxySectors": "India domestic financials; IT Services; Grid equipment",
-      "hypothesis": "Cooling in crowded trades",
-      "potentialUpside": "Relative rotation to India; lower-multiple cash earners",
-      "potentialDownside": "Data-centre value chain may still have structural orders; IT AI demand mixed",
-      "confirmation": "Capex guidance cuts; AI basket underperforms broad market",
-      "invalidation": "Capex/order data beats; risk appetite recovers",
-      "hypothesisAsOf": "2026-11-10"
-    },
-    {
       "id": "geopolitics",
       "title": "Geopolitics",
       "items": 107,
       "publishers": 3,
       "positive": 4,
-      "negative": 35,
-      "neutral": 68,
-      "languageIndex": -33.8,
+      "negative": 32,
+      "neutral": 71,
+      "languageIndex": -29.6,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.3,
+      "sourceConcentration": 57.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-07T07:41:57Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Madagascar Issues Warrants of Arrest Over Iran-Linked Aircraft",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/madagascar-issues-warrants-of-arrest-over-iran-linked-aircraft",
-          "date": "2026-12-07T07:07:58Z",
+          "title": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+          "date": "2026-12-08T02:52:08Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-06T22:51:59Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+          "date": "2026-12-08T02:40:54Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Trump Threatens Ukraine Aid Cuts If US Government Shuts Down",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+          "date": "2026-12-07T18:52:58Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -152,35 +109,35 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 100,
+      "items": 102,
       "publishers": 5,
       "positive": 3,
       "negative": 4,
-      "neutral": 93,
+      "neutral": 95,
       "languageIndex": -0.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 68.0,
+      "sourceConcentration": 67.6,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "France’s Lisnard Sustains Surge in Election Poll, Boosting Bonds",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/french-presidential-hopeful-lisnard-sustains-surge-in-polling",
-          "date": "2026-12-07T09:19:56Z",
+          "title": "Nvidia's Teter Testimony Leaves Congress With Questions",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-testimony-leaves-congress-with-questions-video",
+          "date": "2026-12-07T21:52:17Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Eisenkot Readies for Vote on Fragile Coalition to Oust Netanyahu",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu",
-          "date": "2026-12-07T08:07:44Z",
+          "title": "Read Nvidia General Counsel Teter’s Testimony to Congress",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/read-nvidia-general-counsel-tim-teter-s-testimony-to-congress",
+          "date": "2026-12-07T21:03:17Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Mexico Protesters Demand Overhaul of Scandal-Hit Election Body",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/mexico-protesters-demand-overhaul-of-scandal-hit-election-body",
-          "date": "2026-12-06T21:03:52Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-07T15:21:07Z",
+          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Public spending; Defence; Tariff-exposed exporters",
@@ -193,16 +150,59 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
+      "id": "ai_rotation",
+      "title": "AI rotation",
+      "items": 95,
+      "publishers": 3,
+      "positive": 3,
+      "negative": 12,
+      "neutral": 80,
+      "languageIndex": -10.4,
+      "label": "Mixed headline language",
+      "sourceConcentration": 68.4,
+      "coverageSufficient": true,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-08T01:09:29Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Nvidia General Counsel Interview Transcript Released",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/balance-of-power-late-edition-12-07-2026-video",
+          "date": "2026-12-07T23:59:48Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Lutnick Must Be Held Accountable on Nvidia, Says Sen. Reed",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/lutnick-must-be-held-accountable-on-nvidia-sen-reed-video",
+          "date": "2026-12-07T23:18:58Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Data centre capex; Semiconductors; AI infrastructure",
+      "proxySectors": "India domestic financials; IT Services; Grid equipment",
+      "hypothesis": "Cooling in crowded trades",
+      "potentialUpside": "Relative rotation to India; lower-multiple cash earners",
+      "potentialDownside": "Data-centre value chain may still have structural orders; IT AI demand mixed",
+      "confirmation": "Capex guidance cuts; AI basket underperforms broad market",
+      "invalidation": "Capex/order data beats; risk appetite recovers",
+      "hypothesisAsOf": "2026-11-10"
+    },
+    {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 52,
+      "items": 48,
       "publishers": 3,
-      "positive": 5,
-      "negative": 37,
+      "positive": 4,
+      "negative": 34,
       "neutral": 10,
-      "languageIndex": -51.9,
+      "languageIndex": -52.9,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.9,
+      "sourceConcentration": 77.1,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -243,30 +243,30 @@
       "positive": 3,
       "negative": 4,
       "neutral": 24,
-      "languageIndex": -13.3,
+      "languageIndex": -10.8,
       "label": "Mixed headline language",
-      "sourceConcentration": 38.7,
+      "sourceConcentration": 41.9,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+          "date": "2026-12-08T02:40:54Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
+          "url": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
+          "date": "2026-12-07T17:35:29Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
           "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-07T00:45:21Z",
           "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
-          "url": "https://www.thehindu.com/business/Economy/pm-ujjwala-empowered-women-by-facilitating-transition-to-cleaner-fuels-petroleum-minister/article71783353.ece",
-          "date": "2026-12-06T08:58:42Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-          "date": "2026-12-05T10:35:45Z",
-          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
@@ -281,34 +281,34 @@
     {
       "id": "india_flows",
       "title": "India flows",
-      "items": 30,
-      "publishers": 2,
-      "positive": 10,
-      "negative": 12,
-      "neutral": 8,
-      "languageIndex": 17.3,
+      "items": 31,
+      "publishers": 3,
+      "positive": 11,
+      "negative": 11,
+      "neutral": 9,
+      "languageIndex": 14.1,
       "label": "Insufficient observations",
-      "sourceConcentration": 86.7,
+      "sourceConcentration": 83.9,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Rupee rises 14 paise to 92.89 against U.S. dollar in early trade",
-          "url": "https://www.thehindu.com/business/markets/rupee-rises-14-paise-to-9289-against-us-dollar-in-early-trade/article71785838.ece",
-          "date": "2026-12-07T05:17:03Z",
+          "title": "Foreign investors return to India but its economy faces fresh challenges",
+          "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-08T00:20:08Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points",
+          "url": "https://www.thehindu.com/business/markets/markets-rally-for-2nd-day-on-buying-in-it-stocks-sensex-jumps-681-points/article71786718.ece",
+          "date": "2026-12-07T11:56:32Z",
           "publisher": "www.thehindu.com"
         },
         {
-          "title": "Rupee falls 3 paise to close at 93 against U.S. dollar after RBI policy decision",
-          "url": "https://www.thehindu.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776697.ece",
-          "date": "2026-12-04T11:59:33Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Nifty Bank Index surges over 1% following RBI’s 50 bps repo rate hike",
-          "url": "https://www.thehindu.com/business/markets/nifty-bank-index-surges-over-1-following-rbis-50-bps-repo-rate-hike/article71776205.ece",
-          "date": "2026-12-04T07:20:14Z",
+          "title": "Rupee rises 31 paise to 92.72 against U.S. dollar amid stocks rally",
+          "url": "https://www.thehindu.com/business/Industry/rupee-rises-31-paise-to-9272-against-us-dollar-amid-stocks-rally/article71786692.ece",
+          "date": "2026-12-07T11:32:49Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -331,11 +331,17 @@
       "neutral": 17,
       "languageIndex": -30.0,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 57.1,
+      "sourceConcentration": 61.9,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Japan Is Set to Expand What It Counts as Defense Spending",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-is-set-to-expand-what-it-counts-as-defense-spending",
+          "date": "2026-12-08T02:35:00Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Food Sales Tax Cut Will Not Impact Defense Plan, Says Takaichi",
           "url": "https://www.bloomberg.com/news/articles/2026-12-07/food-sales-tax-cut-will-not-impact-defense-plan-says-takaichi",
@@ -346,12 +352,6 @@
           "title": "Trump’s Defense Vision Meets a Divided Congress",
           "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
           "date": "2026-12-05T13:15:27Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "US Will Let Some Defense Contractors Use Chinese Critical Minerals",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/us-will-waive-ban-on-using-chinese-critical-minerals-video",
-          "date": "2026-12-04T20:43:04Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -410,18 +410,24 @@
     {
       "id": "healthcare",
       "title": "Hospital sector",
-      "items": 4,
+      "items": 5,
       "publishers": 3,
       "positive": 0,
       "negative": 0,
-      "neutral": 4,
+      "neutral": 5,
       "languageIndex": 0.0,
       "label": "Insufficient observations",
-      "sourceConcentration": 50.0,
+      "sourceConcentration": 40.0,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Fortis Healthcare to buy 99.2% of Gleneagles Healthcare India for ₹2,182 crore",
+          "url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+          "date": "2026-12-07T17:32:59Z",
+          "publisher": "www.thehindu.com"
+        },
         {
           "title": "Mangione Seeks 25 Years in Prison for Healthcare CEO Killing",
           "url": "https://www.bloomberg.com/news/articles/2026-12-05/mangione-seeks-25-years-in-prison-for-healthcare-ceo-killing",
@@ -433,12 +439,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-03T00:52:38Z",
           "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Zydus to acquire Swiss injectable drugmaker Sintetica",
-          "url": "https://www.thehindu.com/business/Industry/zydus-to-acquire-swiss-injectable-drugmaker-sintetica/article71761948.ece",
-          "date": "2026-11-30T17:06:09Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Hospitals; Specialty care",
@@ -453,12 +453,12 @@
     {
       "id": "sovereign_credit",
       "title": "Sovereign credit",
-      "items": 3,
+      "items": 2,
       "publishers": 1,
       "positive": 1,
-      "negative": 1,
+      "negative": 0,
       "neutral": 1,
-      "languageIndex": 0.0,
+      "languageIndex": 50.0,
       "label": "Insufficient observations",
       "sourceConcentration": 100.0,
       "coverageSufficient": false,
@@ -475,12 +475,6 @@
           "title": "US Treasury Yields Hit Two-Month Low as Tech Stocks Extend Slide",
           "url": "https://www.bloomberg.com/news/articles/2026-11-25/treasuries-rise-across-curve-as-ai-concerns-dent-risk-sentiment",
           "date": "2026-11-25T06:49:34Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Copper Slump Tests Kast’s Push to Rein In Chile’s Fiscal Deficit",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-23/copper-slump-tests-kast-s-push-to-rein-in-chile-s-fiscal-deficit",
-          "date": "2026-11-23T11:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -621,34 +615,34 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 124,
+      "items": 128,
       "publishers": 4,
       "positive": 10,
-      "negative": 46,
-      "neutral": 68,
-      "languageIndex": -22.5,
+      "negative": 47,
+      "neutral": 71,
+      "languageIndex": -22.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.6,
+      "sourceConcentration": 78.1,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/morgan-stanley-s-wilson-sees-fed-adding-fuel-to-stocks-rebound",
-          "date": "2026-12-07T09:30:11Z",
+          "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+          "date": "2026-12-08T02:08:51Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-          "date": "2026-12-06T19:53:07Z",
+          "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
+          "date": "2026-12-07T23:30:12Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
-          "date": "2026-12-06T19:09:48Z",
+          "title": "Colombia Inflation Tops Forecasts, Adds Pressure for Rate Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/colombia-inflation-tops-forecasts-adds-pressure-for-rate-hikes",
+          "date": "2026-12-07T23:15:49Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -667,32 +661,32 @@
       "items": 107,
       "publishers": 3,
       "positive": 4,
-      "negative": 35,
-      "neutral": 68,
-      "languageIndex": -33.8,
+      "negative": 32,
+      "neutral": 71,
+      "languageIndex": -29.6,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 53.3,
+      "sourceConcentration": 57.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-07T07:41:57Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Madagascar Issues Warrants of Arrest Over Iran-Linked Aircraft",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/madagascar-issues-warrants-of-arrest-over-iran-linked-aircraft",
-          "date": "2026-12-07T07:07:58Z",
+          "title": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+          "date": "2026-12-08T02:52:08Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-06T22:51:59Z",
-          "publisher": "www.bbc.co.uk"
+          "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+          "date": "2026-12-08T02:40:54Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
+          "title": "Trump Threatens Ukraine Aid Cuts If US Government Shuts Down",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+          "date": "2026-12-07T18:52:58Z",
+          "publisher": "www.bloomberg.com"
         }
       ],
       "directSectors": "Energy; Shipping; Defence",
@@ -707,35 +701,35 @@
     {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 100,
+      "items": 102,
       "publishers": 5,
       "positive": 3,
       "negative": 4,
-      "neutral": 93,
+      "neutral": 95,
       "languageIndex": -0.7,
       "label": "Mixed headline language",
-      "sourceConcentration": 68.0,
+      "sourceConcentration": 67.6,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "France’s Lisnard Sustains Surge in Election Poll, Boosting Bonds",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/french-presidential-hopeful-lisnard-sustains-surge-in-polling",
-          "date": "2026-12-07T09:19:56Z",
+          "title": "Nvidia's Teter Testimony Leaves Congress With Questions",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-testimony-leaves-congress-with-questions-video",
+          "date": "2026-12-07T21:52:17Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Eisenkot Readies for Vote on Fragile Coalition to Oust Netanyahu",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu",
-          "date": "2026-12-07T08:07:44Z",
+          "title": "Read Nvidia General Counsel Teter’s Testimony to Congress",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/read-nvidia-general-counsel-tim-teter-s-testimony-to-congress",
+          "date": "2026-12-07T21:03:17Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Mexico Protesters Demand Overhaul of Scandal-Hit Election Body",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/mexico-protesters-demand-overhaul-of-scandal-hit-election-body",
-          "date": "2026-12-06T21:03:52Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-07T15:21:07Z",
+          "publisher": "www.bbc.co.uk"
         }
       ],
       "directSectors": "Public spending; Defence; Tariff-exposed exporters",
@@ -750,14 +744,14 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 52,
+      "items": 48,
       "publishers": 3,
-      "positive": 5,
-      "negative": 37,
+      "positive": 4,
+      "negative": 34,
       "neutral": 10,
-      "languageIndex": -51.9,
+      "languageIndex": -52.9,
       "label": "Insufficient observations",
-      "sourceConcentration": 76.9,
+      "sourceConcentration": 77.1,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
@@ -793,12 +787,12 @@
     {
       "id": "sovereign_credit",
       "title": "Sovereign credit",
-      "items": 3,
+      "items": 2,
       "publishers": 1,
       "positive": 1,
-      "negative": 1,
+      "negative": 0,
       "neutral": 1,
-      "languageIndex": 0.0,
+      "languageIndex": 50.0,
       "label": "Insufficient observations",
       "sourceConcentration": 100.0,
       "coverageSufficient": false,
@@ -815,12 +809,6 @@
           "title": "US Treasury Yields Hit Two-Month Low as Tech Stocks Extend Slide",
           "url": "https://www.bloomberg.com/news/articles/2026-11-25/treasuries-rise-across-curve-as-ai-concerns-dent-risk-sentiment",
           "date": "2026-11-25T06:49:34Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Copper Slump Tests Kast’s Push to Rein In Chile’s Fiscal Deficit",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-23/copper-slump-tests-kast-s-push-to-rein-in-chile-s-fiscal-deficit",
-          "date": "2026-11-23T11:00:00Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -914,28 +902,28 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 350
+      "stories": 347
     },
     {
       "publisher": "www.bbc.co.uk",
-      "stories": 107
+      "stories": 102
     },
     {
       "publisher": "www.thehindu.com",
-      "stories": 72
+      "stories": 70
     },
     {
       "publisher": "news.un.org",
-      "stories": 22
+      "stories": 20
     },
     {
       "publisher": "www.ecb.europa.eu",
-      "stories": 7
+      "stories": 6
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 52,
-    "latestAvailableFeeds": 15,
+    "reportedScanCount": 53,
+    "latestAvailableFeeds": 14,
     "latestConfiguredFeeds": 15
   },
   "historicalComparisonReady": false,
