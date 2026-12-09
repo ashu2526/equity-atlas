@@ -7,6 +7,216 @@
   },
   "reviews": [
     {
+      "id": "2026-12-09-fortnight",
+      "asOf": "2026-12-09",
+      "range": {
+        "start": "2026-11-25",
+        "end": "2026-12-09"
+      },
+      "kind": "fortnightly_ai_regime_audit",
+      "reviewer": "ChatGPT scheduled research",
+      "status": "Partial — insufficient evidence for broad regime",
+      "headline": "Foreign cash selling surges as IT overtakes banks in relative leadership; Fed and AI financing risks persist",
+      "regime": {
+        "assessment": "Selective IT and bank price leadership; foreign selling stress; broad regime insufficient evidence",
+        "confidence": "Moderate on repository prices and secondary cash; low on structural regime",
+        "confidenceReason": "Compare dated reports and current NSE-derived sector prices; no primary capital-flow reconciliation.",
+        "verifiedFactors": [
+          "25 Nov report described domestic large-cap relief; 27 Nov IT rebound; 28 Nov reversal; 2 Dec bank leadership; 7 Dec bank lead; 8 Dec IT rank 1. Leadership is unstable.",
+          "8 Dec IT +6.24pp relative, private banks +5.76pp, PSU banks +5.19pp; metals -18.52pp.",
+          "8 Dec secondary FII -10230.39 crore vs 7 Dec +683.64; DII +14879.40 vs +3344.60. Daily providers agree; monthly totals conflict.",
+          "Fed +25bp betting quote 97.95c vs 97.85c prior snapshot; not policy."
+        ],
+        "missingFactors": [
+          "No 25 Nov formal audit exists; prior formal review is 11 Nov baseline.",
+          "Primary NSE/NSDL/AMFI/CFTC/TIC numeric records missing; no systematic earnings revisions or issuer CDS."
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "IT",
+          "stance": "IT: rank 1, relative +6.24pp, week +4.09%, month +5.09%, 3m +15.97%, acceleration -10.32pp; price leadership but cooling; verify deals.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Private banks",
+          "stance": "Private banks: rank 2, relative +5.76pp vs +6.91; week +0.25%, month +7.55%, 3m +15.49%, acceleration -0.83; deposit repricing.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "PSU banks",
+          "stance": "PSU banks: rank 3, relative +5.19pp, week +0.45%, month +12.24%, 3m +14.92%, acceleration +6.25; treasury and NIM.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Pharma",
+          "stance": "Pharma: relative +3.01pp vs +5.16; week +2.37%, month +8.46%, acceleration +0.84; US pricing.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Healthcare",
+          "stance": "Healthcare: relative +1.36pp vs +3.61; occupancy and ARPOB; Fortis 8 Dec close 885.8 above prior 20-high 882.55, volume 4.34x, below 200DMA 887.56; weak close location 25.7%, not clean breakout; verify deal and earnings; failure below 882.55.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Realty",
+          "stance": "Realty: relative -2.79pp, week -1.51%, acceleration -5.16; mortgage and bookings.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Infrastructure",
+          "stance": "Infrastructure: relative -6.30pp, acceleration -10.06; order conversion.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Oil and gas",
+          "stance": "Oil and gas: relative -6.50pp, acceleration -8.11; landed costs.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Metals",
+          "stance": "Metals: relative -18.52pp, month -5.36%, acceleration -11; inventories and physical demand.",
+          "strength": "Conditional",
+          "why": "Price evidence and conditional earnings transmission; no sector flow inference",
+          "proxy": "See daily briefing",
+          "trigger": "Confirm earnings and fresh relative returns",
+          "risk": "Price reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        }
+      ],
+      "topRisks": [
+        {
+          "risk": "Fed surprise",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        },
+        {
+          "risk": "Foreign selling persistence",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        },
+        {
+          "risk": "Chip export enforcement",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        },
+        {
+          "risk": "Credit refinancing",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        },
+        {
+          "risk": "Oil shipping disruption",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        },
+        {
+          "risk": "Rupee reversal",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        },
+        {
+          "risk": "Bank deposit repricing",
+          "signal": "Monitor",
+          "transmission": "See daily briefing",
+          "watch": "Primary data confirmation"
+        }
+      ],
+      "sincePrevious": "11 Nov baseline selectively constructive on foreign inflows; current daily cash evidence shows reversal on 8 Dec, with domestic offset. Previous fortnight reports show repeated bank/IT leadership shifts, not sustained broad rotation. No formal 25 Nov audit to compare.",
+      "whatToVerifyNext": [
+        "Reconcile NSE and NSDL cash/sector data",
+        "Check AMFI CFTC TIC",
+        "Verify Fed decision and yields",
+        "Check official trade and sanctions documents",
+        "Verify earnings, capex, stake transactions and credit spreads",
+        "Refresh company bars and confirm Fortis resistance"
+      ],
+      "sources": [
+        "https://www.kotakneo.com/share-market-today/fii-dii-data/",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+        "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5",
+        "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-08/",
+        "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+        "https://www.thehindu.com/business/markets/rupee-rises-18-paise-to-9254-against-us-dollar/article71791103.ece",
+        "https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": "Incomplete fortnightly audit: historical daily briefs reviewed but primary flows, full cross-asset price history, earnings and credit confirmation missing. No invented data."
+    },
+    {
       "id": "2026-11-11-baseline",
       "asOf": "2026-11-11",
       "range": {
