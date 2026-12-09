@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T00:14:16.369120Z",
+  "generatedAt": "2026-12-09T13:18:10.979237Z",
   "model": "RULES_V1_SOURCE_BALANCED_NO_LLM",
   "mode": "observational_headline_proxy",
   "window": {
@@ -9,49 +9,49 @@
     "days": 14
   },
   "overall": {
-    "items": 539,
+    "items": 541,
     "publishers": 5,
-    "positive": 39,
-    "negative": 137,
-    "neutral": 363,
-    "languageIndex": -14.1,
+    "positive": 43,
+    "negative": 132,
+    "neutral": 366,
+    "languageIndex": -12.5,
     "label": "Mixed headline language",
-    "sourceConcentration": 62.2,
+    "sourceConcentration": 62.3,
     "coverageSufficient": true
   },
   "topics": [
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 131,
+      "items": 135,
       "publishers": 4,
-      "positive": 10,
-      "negative": 46,
-      "neutral": 75,
-      "languageIndex": -22.8,
+      "positive": 11,
+      "negative": 48,
+      "neutral": 76,
+      "languageIndex": -25.9,
       "label": "Insufficient observations",
-      "sourceConcentration": 77.1,
+      "sourceConcentration": 77.8,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-          "date": "2026-12-08T23:26:45Z",
+          "title": "Weak monsoon, high household debt and inflation will raise NPA risks over next 12-18 months, says Moody’s Ratings",
+          "url": "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece",
+          "date": "2026-12-09T13:07:48Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
+          "title": "Fed Must Keep Financial Conditions Tight, JPM’s Berro Says",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-must-keep-financial-conditions-tight-jpm-s-berro-video",
+          "date": "2026-12-09T12:50:40Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
-          "date": "2026-12-08T22:28:35Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
-          "url": "https://www.bloomberg.com/news/features/2026-12-08/takaichi-needs-inflation-to-beat-debt-even-if-voters-hate-it",
-          "date": "2026-12-08T22:15:22Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+          "url": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece",
+          "date": "2026-12-09T12:39:27Z",
+          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Rate-sensitive credit; Real estate; Capital-intensive sectors",
@@ -64,79 +64,36 @@
       "hypothesisAsOf": "2026-10-23"
     },
     {
-      "id": "geopolitics",
-      "title": "Geopolitics",
-      "items": 107,
-      "publishers": 3,
-      "positive": 3,
-      "negative": 31,
-      "neutral": 73,
-      "languageIndex": -27.4,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 56.1,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Russia Buys Chinese Deep-Sea Robots With Potential Military Use",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use",
-          "date": "2026-12-09T00:01:00Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-08T16:56:50Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Iran Fills US Void at Doha Forum With Show of Gulf Diplomacy",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/iran-fills-us-void-at-doha-forum-with-a-show-of-gulf-diplomacy",
-          "date": "2026-12-08T16:30:24Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Energy; Shipping; Defence",
-      "proxySectors": "Fertilisers; Chemicals; Airlines; Pharma supply chain",
-      "hypothesis": "Risk / volatility",
-      "potentialUpside": "Energy security and selected defence services",
-      "potentialDownside": "Fuel, freight and input-cost dependent businesses",
-      "confirmation": "Persistent shipping attacks, physical disruptions and sanctions",
-      "invalidation": "Peace deal plus actual trade-route normalization",
-      "hypothesisAsOf": "2026-11-11"
-    },
-    {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 102,
+      "items": 106,
       "publishers": 5,
       "positive": 4,
       "negative": 4,
-      "neutral": 94,
+      "neutral": 98,
       "languageIndex": -0.3,
       "label": "Mixed headline language",
-      "sourceConcentration": 64.7,
+      "sourceConcentration": 65.1,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Congress Works on Plans to Avoid Shutdown by the Weekend",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video",
-          "date": "2026-12-08T21:46:45Z",
+          "title": "Eisenkot Closes In on Power After Israeli Coalition Breakthrough",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/eisenkot-closes-in-on-power-after-coalition-breakthrough-video",
+          "date": "2026-12-09T13:08:04Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "House GOP, Senate Lack Stopgap Deal",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/balance-of-power-early-edition-12-8-2026-video",
-          "date": "2026-12-08T21:09:43Z",
+          "title": "EU Set to Keep Brazilian Poultry Import Ban After Vote Fails",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/eu-set-to-keep-brazilian-poultry-import-ban-after-vote-fails",
+          "date": "2026-12-09T13:00:24Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "UK Takes First Step Toward Multibillion-Pound Parliament Refresh",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/uk-takes-first-step-toward-multibillion-pound-parliament-refresh",
-          "date": "2026-12-08T19:48:46Z",
+          "title": "Eisenkot Closes In on Power After Israeli Coalition Breakthrough",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/israel-s-eisenkot-strengthens-coalition-with-ultra-orthodox-deal",
+          "date": "2026-12-09T12:50:53Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -150,36 +107,79 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
-      "id": "ai_rotation",
-      "title": "AI rotation",
-      "items": 84,
+      "id": "geopolitics",
+      "title": "Geopolitics",
+      "items": 103,
       "publishers": 3,
-      "positive": 1,
-      "negative": 10,
-      "neutral": 73,
-      "languageIndex": -10.6,
-      "label": "Mixed headline language",
-      "sourceConcentration": 69.0,
+      "positive": 3,
+      "negative": 29,
+      "neutral": 71,
+      "languageIndex": -26.5,
+      "label": "Mostly negative headline language",
+      "sourceConcentration": 55.3,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T12:49:43Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T09:31:05Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "British-Iranian National Charged in UK With Spying for Iran",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran",
+          "date": "2026-12-09T08:20:02Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Energy; Shipping; Defence",
+      "proxySectors": "Fertilisers; Chemicals; Airlines; Pharma supply chain",
+      "hypothesis": "Risk / volatility",
+      "potentialUpside": "Energy security and selected defence services",
+      "potentialDownside": "Fuel, freight and input-cost dependent businesses",
+      "confirmation": "Persistent shipping attacks, physical disruptions and sanctions",
+      "invalidation": "Peace deal plus actual trade-route normalization",
+      "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "ai_rotation",
+      "title": "AI rotation",
+      "items": 82,
+      "publishers": 3,
+      "positive": 1,
+      "negative": 9,
+      "neutral": 72,
+      "languageIndex": -9.0,
+      "label": "Mixed headline language",
+      "sourceConcentration": 69.5,
+      "coverageSufficient": true,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T13:08:04Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "US Accuses Chinese Executive in Nvidia Chip Smuggling Case",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/daybreak-europe-12-09-2026-video",
+          "date": "2026-12-09T08:07:38Z",
+          "publisher": "www.bloomberg.com"
+        },
+        {
           "title": "Toomey Says Nvidia Probe Has ‘A Long Way to Go’",
           "url": "https://www.bloomberg.com/news/videos/2026-12-09/toomey-says-nvidia-probe-has-a-long-way-to-go-video",
           "date": "2026-12-09T00:03:43Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
-          "date": "2026-12-08T21:26:06Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "US Says Chinese CEO Helped Megaspeed Divert Nvidia Chips",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/us-says-chinese-ceo-helped-megaspeed-divert-nvidia-chips-video",
-          "date": "2026-12-08T19:20:25Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -195,34 +195,34 @@
     {
       "id": "trade_policy",
       "title": "Trade policy",
-      "items": 48,
+      "items": 46,
       "publishers": 3,
-      "positive": 6,
-      "negative": 34,
-      "neutral": 8,
-      "languageIndex": -47.0,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 75.0,
-      "coverageSufficient": true,
+      "positive": 7,
+      "negative": 30,
+      "neutral": 9,
+      "languageIndex": -43.8,
+      "label": "Insufficient observations",
+      "sourceConcentration": 76.1,
+      "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
-          "date": "2026-12-08T16:10:35Z",
+          "title": "US export controls on advanced chips",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/us-export-controls-on-advanced-chips",
+          "date": "2026-12-09T12:00:02Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "India-Canada trade deal talks may miss Modi visit deadline",
-          "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
-          "date": "2026-12-08T14:04:36Z",
-          "publisher": "www.thehindu.com"
+          "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
+          "date": "2026-12-09T05:28:25Z",
+          "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Mauritius Urges Early Talks for Extended US-Africa Trade Deal",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/mauritius-urges-early-talks-for-extended-us-africa-trade-deal",
-          "date": "2026-12-08T13:58:22Z",
+          "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
+          "date": "2026-12-08T16:10:35Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -238,34 +238,34 @@
     {
       "id": "india_flows",
       "title": "India flows",
-      "items": 35,
+      "items": 36,
       "publishers": 3,
-      "positive": 14,
+      "positive": 16,
       "negative": 12,
-      "neutral": 9,
-      "languageIndex": 16.7,
+      "neutral": 8,
+      "languageIndex": 24.3,
       "label": "Insufficient observations",
-      "sourceConcentration": 85.7,
+      "sourceConcentration": 88.9,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Rupee rises 18 paise to 92.54 against U.S. dollar",
-          "url": "https://www.thehindu.com/business/markets/rupee-rises-18-paise-to-9254-against-us-dollar/article71791103.ece",
-          "date": "2026-12-08T11:40:25Z",
+          "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+          "url": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece",
+          "date": "2026-12-09T12:39:27Z",
           "publisher": "www.thehindu.com"
         },
         {
-          "title": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision",
-          "url": "https://www.thehindu.com/business/markets/sensex-drops-71-points-on-profit-taking-in-banking-pharma-shares-ahead-of-us-fed-decision/article71791097.ece",
-          "date": "2026-12-08T11:36:06Z",
+          "title": "Rupee rises 10 paise to close at 92.54 against U.S. dollar",
+          "url": "https://www.thehindu.com/business/Industry/rupee-rises-10-paise-to-close-at-9254-against-us-dollar/article71795153.ece",
+          "date": "2026-12-09T10:54:07Z",
           "publisher": "www.thehindu.com"
         },
         {
-          "title": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude oil prices",
-          "url": "https://www.thehindu.com/business/markets/sensex-nifty-rise-for-third-straight-day-on-firm-asian-market-cues-lower-crude-oil-prices/article71790135.ece",
-          "date": "2026-12-08T05:55:35Z",
+          "title": "Sensex jumps 422 points, Nifty reclaims 26,000 mark on buying in IT, banking shares",
+          "url": "https://www.thehindu.com/business/markets/sensex-jumps-422-points-nifty-reclaims-26000-mark-on-buying-in-it-banking-shares/article71794233.ece",
+          "date": "2026-12-09T05:22:04Z",
           "publisher": "www.thehindu.com"
         }
       ],
@@ -283,16 +283,22 @@
       "title": "Oil and shipping",
       "items": 32,
       "publishers": 4,
-      "positive": 4,
+      "positive": 3,
       "negative": 4,
-      "neutral": 24,
-      "languageIndex": -9.2,
+      "neutral": 25,
+      "languageIndex": -10.4,
       "label": "Mixed headline language",
-      "sourceConcentration": 40.6,
+      "sourceConcentration": 43.8,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/container-shipping-windfall-year-set-to-give-way-to-vessel-glut",
+          "date": "2026-12-09T02:00:00Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude oil prices",
           "url": "https://www.thehindu.com/business/markets/sensex-nifty-rise-for-third-straight-day-on-firm-asian-market-cues-lower-crude-oil-prices/article71790135.ece",
@@ -304,12 +310,6 @@
           "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
           "date": "2026-12-08T02:40:54Z",
           "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
-          "url": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
-          "date": "2026-12-07T17:35:29Z",
-          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Oil importers; OMCs; Airlines; Chemicals",
@@ -324,18 +324,24 @@
     {
       "id": "defence_capex",
       "title": "Defense",
-      "items": 19,
+      "items": 20,
       "publishers": 4,
       "positive": 1,
       "negative": 3,
-      "neutral": 15,
+      "neutral": 16,
       "languageIndex": -31.2,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 63.2,
+      "sourceConcentration": 65.0,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
+        {
+          "title": "Takaichi’s Dilemma on Defense Spending Is Getting More Urgent",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/takaichi-s-dilemma-on-defense-spending-is-getting-more-urgent",
+          "date": "2026-12-09T10:59:06Z",
+          "publisher": "www.bloomberg.com"
+        },
         {
           "title": "Japan Is Set to Expand What It Counts as Defense Spending",
           "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-is-set-to-expand-what-it-counts-as-defense-spending",
@@ -346,12 +352,6 @@
           "title": "Food Sales Tax Cut Will Not Impact Defense Plan, Says Takaichi",
           "url": "https://www.bloomberg.com/news/articles/2026-12-07/food-sales-tax-cut-will-not-impact-defense-plan-says-takaichi",
           "date": "2026-12-07T08:06:49Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Trump’s Defense Vision Meets a Divided Congress",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
-          "date": "2026-12-05T13:15:27Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -367,35 +367,35 @@
     {
       "id": "climate_agri",
       "title": "Monsoon and agriculture",
-      "items": 15,
+      "items": 17,
       "publishers": 4,
-      "positive": 2,
-      "negative": 3,
+      "positive": 3,
+      "negative": 4,
       "neutral": 10,
       "languageIndex": -8.3,
       "label": "Mixed headline language",
-      "sourceConcentration": 33.3,
+      "sourceConcentration": 29.4,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
+          "title": "Weak monsoon, high household debt and inflation will raise NPA risks over next 12-18 months, says Moody’s Ratings",
+          "url": "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece",
+          "date": "2026-12-09T13:07:48Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
+          "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+          "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece",
+          "date": "2026-12-09T12:50:08Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
           "title": "More than 10,000 homes built on flood-risk land this year",
           "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-08T01:30:12Z",
           "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Lodha Group contributes ₹2 Crore to Maharashtra drought relief fund",
-          "url": "https://www.thehindu.com/business/lodha-group-contributes-2-crore-to-maharashtra-drought-relief-fund/article71781087.ece",
-          "date": "2026-12-05T14:53:03Z",
-          "publisher": "www.thehindu.com"
-        },
-        {
-          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-          "date": "2026-12-04T12:00:00Z",
-          "publisher": "news.un.org"
         }
       ],
       "directSectors": "Agri inputs; FMCG; Rural consumption",
@@ -451,43 +451,6 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
-      "id": "sovereign_credit",
-      "title": "Sovereign credit",
-      "items": 2,
-      "publishers": 1,
-      "positive": 1,
-      "negative": 0,
-      "neutral": 1,
-      "languageIndex": 50.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 100.0,
-      "coverageSufficient": false,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
-          "date": "2026-11-30T09:13:22Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "US Treasury Yields Hit Two-Month Low as Tech Stocks Extend Slide",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-25/treasuries-rise-across-curve-as-ai-concerns-dent-risk-sentiment",
-          "date": "2026-11-25T06:49:34Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "",
-      "proxySectors": "",
-      "hypothesis": "",
-      "potentialUpside": "",
-      "potentialDownside": "",
-      "confirmation": "",
-      "invalidation": "",
-      "hypothesisAsOf": null
-    },
-    {
       "id": "credit_cds",
       "title": "Credit/CDS news",
       "items": 1,
@@ -517,6 +480,37 @@
       "confirmation": "Public reported credit events corroborated by rating/spread series",
       "invalidation": "Coverage noise without measurable spread move",
       "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "sovereign_credit",
+      "title": "Sovereign credit",
+      "items": 1,
+      "publishers": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "languageIndex": 100.0,
+      "label": "Insufficient observations",
+      "sourceConcentration": 100.0,
+      "coverageSufficient": false,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
+          "date": "2026-11-30T09:13:22Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "",
+      "proxySectors": "",
+      "hypothesis": "",
+      "potentialUpside": "",
+      "potentialDownside": "",
+      "confirmation": "",
+      "invalidation": "",
+      "hypothesisAsOf": null
     },
     {
       "id": "auto_consumer",
@@ -615,35 +609,35 @@
     {
       "id": "inflation_rates",
       "title": "Inflation and rates",
-      "items": 131,
+      "items": 135,
       "publishers": 4,
-      "positive": 10,
-      "negative": 46,
-      "neutral": 75,
-      "languageIndex": -22.8,
+      "positive": 11,
+      "negative": 48,
+      "neutral": 76,
+      "languageIndex": -25.9,
       "label": "Insufficient observations",
-      "sourceConcentration": 77.1,
+      "sourceConcentration": 77.8,
       "coverageSufficient": false,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-          "date": "2026-12-08T23:26:45Z",
+          "title": "Weak monsoon, high household debt and inflation will raise NPA risks over next 12-18 months, says Moody’s Ratings",
+          "url": "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece",
+          "date": "2026-12-09T13:07:48Z",
+          "publisher": "www.thehindu.com"
+        },
+        {
+          "title": "Fed Must Keep Financial Conditions Tight, JPM’s Berro Says",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-must-keep-financial-conditions-tight-jpm-s-berro-video",
+          "date": "2026-12-09T12:50:40Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
-          "date": "2026-12-08T22:28:35Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
-          "url": "https://www.bloomberg.com/news/features/2026-12-08/takaichi-needs-inflation-to-beat-debt-even-if-voters-hate-it",
-          "date": "2026-12-08T22:15:22Z",
-          "publisher": "www.bloomberg.com"
+          "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+          "url": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece",
+          "date": "2026-12-09T12:39:27Z",
+          "publisher": "www.thehindu.com"
         }
       ],
       "directSectors": "Rate-sensitive credit; Real estate; Capital-intensive sectors",
@@ -656,79 +650,36 @@
       "hypothesisAsOf": "2026-10-23"
     },
     {
-      "id": "geopolitics",
-      "title": "Geopolitics",
-      "items": 107,
-      "publishers": 3,
-      "positive": 3,
-      "negative": 31,
-      "neutral": 73,
-      "languageIndex": -27.4,
-      "label": "Mostly negative headline language",
-      "sourceConcentration": 56.1,
-      "coverageSufficient": true,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Russia Buys Chinese Deep-Sea Robots With Potential Military Use",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use",
-          "date": "2026-12-09T00:01:00Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-08T16:56:50Z",
-          "publisher": "www.bbc.co.uk"
-        },
-        {
-          "title": "Iran Fills US Void at Doha Forum With Show of Gulf Diplomacy",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/iran-fills-us-void-at-doha-forum-with-a-show-of-gulf-diplomacy",
-          "date": "2026-12-08T16:30:24Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "Energy; Shipping; Defence",
-      "proxySectors": "Fertilisers; Chemicals; Airlines; Pharma supply chain",
-      "hypothesis": "Risk / volatility",
-      "potentialUpside": "Energy security and selected defence services",
-      "potentialDownside": "Fuel, freight and input-cost dependent businesses",
-      "confirmation": "Persistent shipping attacks, physical disruptions and sanctions",
-      "invalidation": "Peace deal plus actual trade-route normalization",
-      "hypothesisAsOf": "2026-11-11"
-    },
-    {
       "id": "elections_policy",
       "title": "Elections and policy",
-      "items": 102,
+      "items": 106,
       "publishers": 5,
       "positive": 4,
       "negative": 4,
-      "neutral": 94,
+      "neutral": 98,
       "languageIndex": -0.3,
       "label": "Mixed headline language",
-      "sourceConcentration": 64.7,
+      "sourceConcentration": 65.1,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Congress Works on Plans to Avoid Shutdown by the Weekend",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/congress-works-on-plans-to-avoid-shutdown-by-the-weekend-video",
-          "date": "2026-12-08T21:46:45Z",
+          "title": "Eisenkot Closes In on Power After Israeli Coalition Breakthrough",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/eisenkot-closes-in-on-power-after-coalition-breakthrough-video",
+          "date": "2026-12-09T13:08:04Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "House GOP, Senate Lack Stopgap Deal",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/balance-of-power-early-edition-12-8-2026-video",
-          "date": "2026-12-08T21:09:43Z",
+          "title": "EU Set to Keep Brazilian Poultry Import Ban After Vote Fails",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/eu-set-to-keep-brazilian-poultry-import-ban-after-vote-fails",
+          "date": "2026-12-09T13:00:24Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "UK Takes First Step Toward Multibillion-Pound Parliament Refresh",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/uk-takes-first-step-toward-multibillion-pound-parliament-refresh",
-          "date": "2026-12-08T19:48:46Z",
+          "title": "Eisenkot Closes In on Power After Israeli Coalition Breakthrough",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/israel-s-eisenkot-strengthens-coalition-with-ultra-orthodox-deal",
+          "date": "2026-12-09T12:50:53Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -742,36 +693,79 @@
       "hypothesisAsOf": "2026-11-11"
     },
     {
-      "id": "trade_policy",
-      "title": "Trade policy",
-      "items": 48,
+      "id": "geopolitics",
+      "title": "Geopolitics",
+      "items": 103,
       "publishers": 3,
-      "positive": 6,
-      "negative": 34,
-      "neutral": 8,
-      "languageIndex": -47.0,
+      "positive": 3,
+      "negative": 29,
+      "neutral": 71,
+      "languageIndex": -26.5,
       "label": "Mostly negative headline language",
-      "sourceConcentration": 75.0,
+      "sourceConcentration": 55.3,
       "coverageSufficient": true,
       "attentionDeltaPct": null,
       "changeInterpretation": "Not yet measurable",
       "exampleSources": [
         {
-          "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
-          "date": "2026-12-08T16:10:35Z",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T12:49:43Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T09:31:05Z",
+          "publisher": "www.bbc.co.uk"
+        },
+        {
+          "title": "British-Iranian National Charged in UK With Spying for Iran",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/british-iranian-national-charged-in-uk-with-spying-for-tehran",
+          "date": "2026-12-09T08:20:02Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "Energy; Shipping; Defence",
+      "proxySectors": "Fertilisers; Chemicals; Airlines; Pharma supply chain",
+      "hypothesis": "Risk / volatility",
+      "potentialUpside": "Energy security and selected defence services",
+      "potentialDownside": "Fuel, freight and input-cost dependent businesses",
+      "confirmation": "Persistent shipping attacks, physical disruptions and sanctions",
+      "invalidation": "Peace deal plus actual trade-route normalization",
+      "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "trade_policy",
+      "title": "Trade policy",
+      "items": 46,
+      "publishers": 3,
+      "positive": 7,
+      "negative": 30,
+      "neutral": 9,
+      "languageIndex": -43.8,
+      "label": "Insufficient observations",
+      "sourceConcentration": 76.1,
+      "coverageSufficient": false,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "US export controls on advanced chips",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/us-export-controls-on-advanced-chips",
+          "date": "2026-12-09T12:00:02Z",
           "publisher": "www.bloomberg.com"
         },
         {
-          "title": "India-Canada trade deal talks may miss Modi visit deadline",
-          "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
-          "date": "2026-12-08T14:04:36Z",
-          "publisher": "www.thehindu.com"
+          "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
+          "date": "2026-12-09T05:28:25Z",
+          "publisher": "www.bloomberg.com"
         },
         {
-          "title": "Mauritius Urges Early Talks for Extended US-Africa Trade Deal",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/mauritius-urges-early-talks-for-extended-us-africa-trade-deal",
-          "date": "2026-12-08T13:58:22Z",
+          "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
+          "date": "2026-12-08T16:10:35Z",
           "publisher": "www.bloomberg.com"
         }
       ],
@@ -783,43 +777,6 @@
       "confirmation": "Implemented change in tariff with company-level exposure",
       "invalidation": "Negotiated carve-out, tariff reversal, offsetting demand",
       "hypothesisAsOf": "2026-11-11"
-    },
-    {
-      "id": "sovereign_credit",
-      "title": "Sovereign credit",
-      "items": 2,
-      "publishers": 1,
-      "positive": 1,
-      "negative": 0,
-      "neutral": 1,
-      "languageIndex": 50.0,
-      "label": "Insufficient observations",
-      "sourceConcentration": 100.0,
-      "coverageSufficient": false,
-      "attentionDeltaPct": null,
-      "changeInterpretation": "Not yet measurable",
-      "exampleSources": [
-        {
-          "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
-          "date": "2026-11-30T09:13:22Z",
-          "publisher": "www.bloomberg.com"
-        },
-        {
-          "title": "US Treasury Yields Hit Two-Month Low as Tech Stocks Extend Slide",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-25/treasuries-rise-across-curve-as-ai-concerns-dent-risk-sentiment",
-          "date": "2026-11-25T06:49:34Z",
-          "publisher": "www.bloomberg.com"
-        }
-      ],
-      "directSectors": "",
-      "proxySectors": "",
-      "hypothesis": "",
-      "potentialUpside": "",
-      "potentialDownside": "",
-      "confirmation": "",
-      "invalidation": "",
-      "hypothesisAsOf": null
     },
     {
       "id": "credit_cds",
@@ -851,6 +808,37 @@
       "confirmation": "Public reported credit events corroborated by rating/spread series",
       "invalidation": "Coverage noise without measurable spread move",
       "hypothesisAsOf": "2026-11-11"
+    },
+    {
+      "id": "sovereign_credit",
+      "title": "Sovereign credit",
+      "items": 1,
+      "publishers": 1,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0,
+      "languageIndex": 100.0,
+      "label": "Insufficient observations",
+      "sourceConcentration": 100.0,
+      "coverageSufficient": false,
+      "attentionDeltaPct": null,
+      "changeInterpretation": "Not yet measurable",
+      "exampleSources": [
+        {
+          "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
+          "date": "2026-11-30T09:13:22Z",
+          "publisher": "www.bloomberg.com"
+        }
+      ],
+      "directSectors": "",
+      "proxySectors": "",
+      "hypothesis": "",
+      "potentialUpside": "",
+      "potentialDownside": "",
+      "confirmation": "",
+      "invalidation": "",
+      "hypothesisAsOf": null
     },
     {
       "id": "mega_credit",
@@ -902,7 +890,7 @@
   "topPublishers": [
     {
       "publisher": "www.bloomberg.com",
-      "stories": 335
+      "stories": 337
     },
     {
       "publisher": "www.bbc.co.uk",
@@ -910,11 +898,11 @@
     },
     {
       "publisher": "www.thehindu.com",
-      "stories": 72
+      "stories": 74
     },
     {
       "publisher": "news.un.org",
-      "stories": 22
+      "stories": 20
     },
     {
       "publisher": "www.ecb.europa.eu",
@@ -922,7 +910,7 @@
     }
   ],
   "feedCoverage": {
-    "reportedScanCount": 54,
+    "reportedScanCount": 55,
     "latestAvailableFeeds": 15,
     "latestConfiguredFeeds": 15
   },
