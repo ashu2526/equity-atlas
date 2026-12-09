@@ -3,6 +3,334 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-09-am",
+      "asOf": "2026-12-09",
+      "createdAt": "2026-12-09T01:56:46Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "AM — 9 December; prior completed Indian session 8 December",
+      "coverageWindow": {
+        "start": "2026-11-25",
+        "end": "2026-12-09"
+      },
+      "sourceArchiveAsOf": "2026-12-09T00:14:16.369120Z",
+      "headline": "Foreign cash selling surges as IT overtakes banks in relative leadership; Fed and AI financing risks persist",
+      "executiveSummary": "8 Dec foreign net sales 10230.39 crore offset by domestic net buys 14879.40 crore, corroborated secondary data. IT takes rank 1 while monthly acceleration remains negative. Fed +25bp YES 97.95c. New US chip diversion indictment and IIF debt report sharpen compliance and financing risks. Broad risk-on not established. News 1288 articles, 15/15 feeds, headline index -14.1 is not investor sentiment.",
+      "regime": {
+        "label": "Selective IT and bank price leadership; foreign selling stress; broad regime insufficient evidence",
+        "change": "IT relative -0.28pp on 4 Dec to +6.24pp on 8 Dec; foreign selling accelerates",
+        "confidence": "Moderate on prices and corroborated cash; low on broad regime",
+        "marketConfirmation": "NIFTY 25935.35, 3m +9.73%; IT rank 1",
+        "contradictions": "DII offsets foreign selling; IT monthly acceleration negative; metals weak",
+        "missingSignals": "Primary NSE cash rows, NSDL, AMFI, CFTC, TIC, credit spreads, earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII cash",
+          "value": "buy 18907.62; sell 29138.01; net -10230.39 INR crore",
+          "period": "8 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 30565.22; sell 15685.82; net +14879.40 INR crore",
+          "period": "8 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        },
+        {
+          "name": "NIFTY",
+          "value": "25935.35; week +0.16%; month +3.62%; 3m +9.73%",
+          "period": "8 Dec",
+          "dataClass": "repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Fed +25bp YES",
+          "value": "97.95c vs 97.85c; volume $2812737.55; liquidity $1160281.39",
+          "period": "9 Dec 00:14:48 UTC vs 8 Dec 12:05:35 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "NSDL sector transactions",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "AMFI subscriptions",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.amfiindia.com/research-information/other-data/mf-industry-data"
+        },
+        {
+          "name": "CFTC positioning",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC country flows",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-09-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Cash",
+          "geography": "India",
+          "title": "Foreign selling reverses Monday buying",
+          "whatHappened": "8 Dec FII gross buy 18907.62, sell 29138.01, net -10230.39 crore; DII buy 30565.22, sell 15685.82, net +14879.40. 7 Dec net +683.64/+3344.60 respectively.",
+          "whyItMatters": [
+            "Foreign supply increased sharply, raising liquidity sensitivity.",
+            "Domestic demand absorbed foreign sales; combined +4649.01 crore does not establish broad accumulation."
+          ],
+          "smartMoney": "Aggregate provisional cash, corroborated secondary sources; no sector attribution",
+          "direct": "Large caps",
+          "proxies": "Brokers, exchanges",
+          "whatCouldChange": "Primary NSE rows and breadth",
+          "caution": "Monthly totals conflict across providers; exclude disputed totals",
+          "sources": [
+            "https://www.kotakneo.com/share-market-today/fii-dii-data/",
+            "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Corroborated secondary cash"
+        },
+        {
+          "id": "2026-12-09-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "US/India",
+          "title": "Fed hike contract remains heavily priced",
+          "whatHappened": "9 Dec 00:14:48.991602 UTC YES +25bp 97.95c versus 97.85c 8 Dec 12:05:35.082177 UTC; 24h volume $2812737.55; liquidity $1160281.39.",
+          "whyItMatters": [
+            "Higher policy rates could increase global discount rates.",
+            "Surprise guidance could affect dollar funding and Indian NBFC refinancing."
+          ],
+          "smartMoney": "Betting only",
+          "direct": "Banks, IT, NBFC",
+          "proxies": "Realty, autos",
+          "whatCouldChange": "Official FOMC decision, yields and FX",
+          "caution": "Not a decision or objective probability",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+            "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+          ],
+          "evidenceType": "Stored betting quotes"
+        },
+        {
+          "id": "2026-12-09-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Trade enforcement",
+          "geography": "US/China/Singapore",
+          "title": "New indictment expands chip diversion case",
+          "whatHappened": "8 Dec Reuters and AP report US charges against a Chinese executive in alleged diversion of Nvidia-equipped servers; alleged scheme exceeds $2.5bn; allegations not convictions.",
+          "whyItMatters": [
+            "Compliance checks could delay equipment delivery and increase costs.",
+            "Alternative lawful procurement routes may gain demand, but capex cuts are not established."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "AI hardware, cloud",
+          "proxies": "Indian IT, power equipment, cooling",
+          "whatCouldChange": "Court filings, export licences, actual capex",
+          "caution": "Nvidia and Megaspeed not charged in this filing; no guilt inferred",
+          "sources": [
+            "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+            "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5"
+          ],
+          "evidenceType": "Independent reporting"
+        },
+        {
+          "id": "2026-12-09-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Credit",
+          "geography": "Global",
+          "title": "Debt financing competition increases",
+          "whatHappened": "8 Dec Reuters reports IIF global debt $372tn through September, up over $16tn YTD, led by China and US.",
+          "whyItMatters": [
+            "Sovereign borrowing may compete with corporate financing.",
+            "AI infrastructure financing costs may affect project hurdle rates."
+          ],
+          "smartMoney": "Not measured; debt stock is not equity flow",
+          "direct": "Credit, AI infrastructure",
+          "proxies": "Indian grid equipment, NBFCs",
+          "whatCouldChange": "Bond spreads, issuance and capex commitments",
+          "caution": "IIF projection not realized funding; no issuer CDS quote",
+          "sources": [
+            "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/"
+          ],
+          "evidenceType": "Reported IIF data"
+        },
+        {
+          "id": "2026-12-09-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Rotation",
+          "geography": "India/US",
+          "title": "IT takes relative lead despite uneven US rebound",
+          "whatHappened": "8 Dec NSE-derived repository IT relative +6.24pp versus -0.28 on 4 Dec; Reuters reports US tech rebound excluding Nvidia.",
+          "whyItMatters": [
+            "Indian IT earnings exposure differs from chip manufacturers.",
+            "Relative strength can coexist with slowing monthly momentum and weak client spending."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT services",
+          "proxies": "Data centres, staffing",
+          "whatCouldChange": "Signed deals, margins, relative breadth",
+          "caution": "Price return not capital flow; IT acceleration -10.32pp",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+            "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-08/"
+          ],
+          "evidenceType": "Repository prices and independent commentary"
+        },
+        {
+          "id": "2026-12-09-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Trade",
+          "geography": "India/Canada",
+          "title": "Trade timetable uncertainty",
+          "whatHappened": "8 Dec archive reports talks may miss visit deadline.",
+          "whyItMatters": [
+            "Delayed tariff relief can defer export orders.",
+            "Import sourcing benefits depend on actual product schedules."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Exporters",
+          "proxies": "Logistics, agriculture",
+          "whatCouldChange": "Signed text and effective dates",
+          "caution": "RSS only; no enacted tariff change established",
+          "sources": [
+            "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece"
+          ],
+          "evidenceType": "Unverified headline"
+        },
+        {
+          "id": "2026-12-09-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "FX",
+          "geography": "India",
+          "title": "Rupee recovery candidate",
+          "whatHappened": "8 Dec archive reports rupee rises 18 paise to 92.54/USD.",
+          "whyItMatters": [
+            "Stronger rupee could reduce imported input costs.",
+            "Exporter translation benefit could diminish."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, exporters",
+          "proxies": "Paints, tyres",
+          "whatCouldChange": "FBIL reference, landed crude",
+          "caution": "RSS only; reference/close not independently reconciled",
+          "sources": [
+            "https://www.thehindu.com/business/markets/rupee-rises-18-paise-to-9254-against-us-dollar/article71791103.ece"
+          ],
+          "evidenceType": "Unverified headline"
+        },
+        {
+          "id": "2026-12-09-am-8",
+          "rank": 8,
+          "importance": "medium",
+          "theme": "Geopolitics",
+          "geography": "Middle East",
+          "title": "Iran sanctions and retaliation risk",
+          "whatHappened": "8 Dec archive reports US Treasury secretary warning of retaliation risk.",
+          "whyItMatters": [
+            "Sanctions could alter crude availability.",
+            "Freight and insurance could offset commodity relief."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Energy, shipping",
+          "proxies": "Fertilisers, airlines",
+          "whatCouldChange": "OFAC notices, tanker flows, Brent",
+          "caution": "RSS only; no physical disruption or enacted measure verified",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning"
+          ],
+          "evidenceType": "Unverified headline"
+        }
+      ],
+      "watchNow": [
+        "IT: rank 1, relative +6.24pp, week +4.09%, month +5.09%, 3m +15.97%, acceleration -10.32pp; price leadership but cooling; verify deals.",
+        "Private banks: rank 2, relative +5.76pp vs +6.91; week +0.25%, month +7.55%, 3m +15.49%, acceleration -0.83; deposit repricing.",
+        "PSU banks: rank 3, relative +5.19pp, week +0.45%, month +12.24%, 3m +14.92%, acceleration +6.25; treasury and NIM.",
+        "Pharma: relative +3.01pp vs +5.16; week +2.37%, month +8.46%, acceleration +0.84; US pricing.",
+        "Healthcare: relative +1.36pp vs +3.61; occupancy and ARPOB; Fortis 8 Dec close 885.8 above prior 20-high 882.55, volume 4.34x, below 200DMA 887.56; weak close location 25.7%, not clean breakout; verify deal and earnings; failure below 882.55.",
+        "Realty: relative -2.79pp, week -1.51%, acceleration -5.16; mortgage and bookings.",
+        "Infrastructure: relative -6.30pp, acceleration -10.06; order conversion.",
+        "Oil and gas: relative -6.50pp, acceleration -8.11; landed costs.",
+        "Metals: relative -18.52pp, month -5.36%, acceleration -11; inventories and physical demand."
+      ],
+      "cooling": [
+        "IT monthly momentum despite rank 1",
+        "Infrastructure, metals, oil and gas"
+      ],
+      "risks": [
+        "Fed surprise",
+        "Foreign selling persistence",
+        "Chip export enforcement",
+        "Credit refinancing",
+        "Oil shipping disruption",
+        "Rupee reversal",
+        "Bank deposit repricing"
+      ],
+      "whatChanged": [
+        "IT replaces private banks at rank 1 since last published 7 Dec AM",
+        "Foreign cash flips from Monday buying to large Tuesday selling",
+        "New indictment and debt report",
+        "Fortis near 200DMA on elevated volume; not clean breakout"
+      ],
+      "tomorrowChecklist": [
+        "Reconcile NSE and NSDL cash/sector data",
+        "Check AMFI CFTC TIC",
+        "Verify Fed decision and yields",
+        "Check official trade and sanctions documents",
+        "Verify earnings, capex, stake transactions and credit spreads",
+        "Refresh company bars and confirm Fortis resistance"
+      ],
+      "sources": [
+        "https://www.kotakneo.com/share-market-today/fii-dii-data/",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+        "https://apnews.com/article/67fe564c3127ff479cc61f6b170ee8e5",
+        "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-08/",
+        "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+        "https://www.thehindu.com/business/markets/rupee-rises-18-paise-to-9254-against-us-dollar/article71791103.ece",
+        "https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "News/ranked/pulse/scans 9 Dec 00:14:16.369120 UTC; sector 00:14:48.927245; Polymarket 00:14:48.991602; company 00:14:56.022891. Scheduled 07:00 IST refresh unconfirmed; latest successful around 05:44 IST.",
+        "Flow/editorial baseline 11 Nov; no primary numeric flow rows retrieved. Secondary monthly totals conflict; daily rows agree.",
+        "Company scanner mixed dates: TCS/INFY/HDFC/Yatharth 7 Dec stale relative to 8 Dec; no fresh alert asserted. JLHL corporate-action adjustment requires verification. Fortis existing countertrend flag, new bar evidence only.",
+        "No verified fresh earnings, institutional stakes, issuer CDS, election implementation, oil settlement or enacted tariff changes; trade/FX/Iran candidates RSS only. Live dashboard inaccessible."
+      ]
+    },
+    {
       "id": "2026-12-07-am",
       "asOf": "2026-12-07",
       "createdAt": "2026-12-07T01:54:09Z",
