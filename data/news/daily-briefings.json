@@ -3,6 +3,323 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-10-am",
+      "asOf": "2026-12-10",
+      "createdAt": "2026-12-10T01:52:16.678Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "AM — 10 December; prior completed Indian session 9 December",
+      "coverageWindow": {
+        "start": "2026-11-26",
+        "end": "2026-12-10"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Fed raises rates to 4–4.25%; foreign cash buying reverses, IT widens relative lead",
+      "executiveSummary": "Official Fed hike replaces prior betting expectation; Reuters reports yields and dollar eased, limiting a simple risk-off interpretation. Foreign cash reverses to +3412.23 crore on 9 Dec (secondary corroboration, conflicting provider); IT widens relative lead, PSU banks overtake private banks. Apollo Tyres 200DMA reclaim is conditional. News archive 1322 articles, 15/15 feeds, lexical index -12.5 vs -14.1, not investor sentiment. Morning refresh unconfirmed. Broad regime insufficient evidence. Sources: https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf; https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/; https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+      "regime": {
+        "label": "Selective IT leadership; foreign cash relief; broad regime insufficient evidence",
+        "change": "Fed decision now enacted; FII reversal and PSU rank 2",
+        "confidence": "High on Fed policy; moderate on repository prices and corroborated cash; low on broad regime",
+        "marketConfirmation": "NIFTY 25963.35; IT relative +10.74pp; Reuters reports US yields eased",
+        "contradictions": "Foreign buying one session only; IT acceleration negative; metals weak; cash source conflict",
+        "missingSignals": "Primary NSE rows, NSDL, AMFI, CFTC, TIC, credit spreads, earnings"
+      },
+      "keyNumbers": [
+        {
+          "name": "Fed target",
+          "value": "4–4.25%; +25bp",
+          "period": "9 Dec decision, effective 10 Dec",
+          "dataClass": "official policy",
+          "source": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 21051.96; sell 17639.73; net +3412.23 INR crore",
+          "period": "9 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 14969.54; sell 15623.98; net -654.44 INR crore",
+          "period": "9 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+        },
+        {
+          "name": "NIFTY",
+          "value": "25963.35; week +1.14%; month +3.67%; 3m +10.81%",
+          "period": "9 Dec",
+          "dataClass": "repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Fed +25bp YES pre-decision",
+          "value": "97.55c vs 97.95c (-0.40pp); 24h volume $4611882.45; liquidity $426645.82",
+          "period": "9 Dec 13:14:35.203676 UTC vs 00:14:48.991602 UTC",
+          "dataClass": "historical betting quote, not current post-decision",
+          "source": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
+        },
+        {
+          "name": "NSDL sector allocations",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "AMFI subscriptions",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.amfiindia.com/research-information/other-data/mf-industry-data"
+        },
+        {
+          "name": "CFTC positioning",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC country transactions",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-10-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "US/India",
+          "title": "Fed hike becomes enacted policy",
+          "whatHappened": "9 Dec FOMC unanimously raised target 25bp to 4–4.25%, effective 10 Dec; median end-2027 rate 4.6%, PCE 2026 3.7%, 2027 2.4%.",
+          "whyItMatters": [
+            "Higher short rates raise refinancing hurdle rates.",
+            "Projected further tightening can constrain duration valuations and dollar funding."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, banks, NBFC",
+          "proxies": "Realty, autos, capital goods",
+          "whatCouldChange": "US CPI, yields, FX, actual policy",
+          "caution": "Projections conditional; Reuters reports yields and dollar eased after decision.",
+          "sources": [
+            "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+            "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+            "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf"
+          ],
+          "evidenceType": "Primary official policy"
+        },
+        {
+          "id": "2026-12-10-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Cash",
+          "geography": "India",
+          "title": "Foreign cash reverses to buying",
+          "whatHappened": "9 Dec FII buy 21051.96 sell 17639.73 net +3412.23 crore; DII buy 14969.54 sell 15623.98 net -654.44 crore; prior FII -10230.39.",
+          "whyItMatters": [
+            "Foreign supply pressure eased for one session.",
+            "Domestic net selling replaces previous absorption; combined net +2757.79 crore."
+          ],
+          "smartMoney": "Aggregate secondary provisional cash; no sector attribution",
+          "direct": "Large caps",
+          "proxies": "Brokers, exchanges",
+          "whatCouldChange": "Primary NSE and multi-session breadth",
+          "caution": "Hypernext reports different amounts (+3058.31/-305.20); scope unresolved; monthly totals excluded.",
+          "sources": [
+            "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+            "https://www.kotakneo.com/share-market-today/fii-dii-data/",
+            "https://hypernextsolutions.com/dii-fii/history/2026/12",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Corroborated secondary; conflict flagged"
+        },
+        {
+          "id": "2026-12-10-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Rotation",
+          "geography": "India",
+          "title": "IT widens lead, PSU banks overtake private banks",
+          "whatHappened": "9 Dec IT relative +10.74pp vs +6.24 on 8 Dec; PSU +6.27 vs +5.19; private +5.68 vs +5.76. NIFTY 25963.35.",
+          "whyItMatters": [
+            "Relative IT strength can coexist with cooling monthly momentum.",
+            "Bank leadership shift makes deposit costs and credit quality more relevant than aggregate bank exposure."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, PSU banks",
+          "proxies": "Staffing, housing finance",
+          "whatCouldChange": "Earnings, NSDL sector purchases",
+          "caution": "Rolling-window base changes affect relative returns; no flow inference.",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ],
+          "evidenceType": "Repository NSE-derived prices"
+        },
+        {
+          "id": "2026-12-10-am-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Credit",
+          "geography": "India",
+          "title": "Moody’s household credit warning candidate",
+          "whatHappened": "9 Dec Hindu RSS reports weak monsoon, household debt and inflation may raise NPA risk over 12–18 months.",
+          "whyItMatters": [
+            "Household stress could increase credit costs.",
+            "Rural demand weakness could affect consumer volumes and vehicle finance."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFC",
+          "proxies": "Autos, FMCG",
+          "whatCouldChange": "Original rating report, delinquencies, provisioning",
+          "caution": "RSS only; no realised NPA rise or CDS quote established.",
+          "sources": [
+            "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece"
+          ],
+          "evidenceType": "Unverified publisher headline"
+        },
+        {
+          "id": "2026-12-10-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Trade",
+          "geography": "Vietnam/US/India",
+          "title": "Vietnam trade agreement claim",
+          "whatHappened": "9 Dec Bloomberg RSS reports Vietnam says US trade deal done.",
+          "whyItMatters": [
+            "Preferential access could alter relative export competitiveness.",
+            "Supply-chain investment may shift depending on origin rules."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Export manufacturing",
+          "proxies": "Logistics, textiles",
+          "whatCouldChange": "Signed text, tariff schedules, effective dates",
+          "caution": "No enacted tariff verified; announcement not implementation.",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower"
+          ],
+          "evidenceType": "Unverified publisher headline"
+        },
+        {
+          "id": "2026-12-10-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Geopolitics",
+          "geography": "Iran/Israel",
+          "title": "Energy and coalition risks remain unresolved",
+          "whatHappened": "9 Dec BBC RSS reports Iran public shutdown amid gas shortages; Bloomberg reports Israeli confidence vote planned Thursday.",
+          "whyItMatters": [
+            "Domestic gas shortages need not imply export disruption.",
+            "Political transition could change regional risk premiums and shipping insurance."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Energy, shipping",
+          "proxies": "Airlines, fertilisers",
+          "whatCouldChange": "Tanker flows, oil settlements, actual vote",
+          "caution": "No physical export loss or vote outcome verified.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+            "https://www.bloomberg.com/news/articles/2026-12-09/israel-will-hold-confidence-vote-on-eisenkot-government-thursday"
+          ],
+          "evidenceType": "Unverified publisher headlines"
+        },
+        {
+          "id": "2026-12-10-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Technical",
+          "geography": "India",
+          "title": "Apollo Tyres reclaims 200-DMA",
+          "whatHappened": "9 Dec close 429.85 vs 200DMA 420.26; volume 1.78x; close location 92.8%; prior 20/55 high 439.8.",
+          "whyItMatters": [
+            "Price recovery with volume merits monitoring.",
+            "Negative CMF -0.037 and falling 200DMA slope -1.889% contradict durable accumulation."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Tyres",
+          "proxies": "Auto components, rubber",
+          "whatCouldChange": "Sustained closes above 420.26, break 439.8, margins and rubber costs",
+          "caution": "Auto relative -8.62pp; loss of 420.26 invalidates reclaim; third-party bars not independently exchange audited.",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ],
+          "evidenceType": "Repository technical observation"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: IT rank 1, relative +10.74pp, week +7.98%, month +8.24%, 3m +21.55%, acceleration -5.39pp vs -10.32; verify deals and margins. Fed +25bp YES pre-decision 97.55c vs 97.95c; actual hike now confirmed; no fresh post-decision quote.",
+        "PSU banks rank 2 vs 3, relative +6.27pp, week +2.26%, month +10.03%, 3m +17.08%, acceleration +0.44 vs +6.25; verify treasury and credit costs.",
+        "Private banks rank 3 vs 2, relative +5.68pp, week +0.59%, month +7.07%, 3m +16.49%, acceleration -1.69; deposit costs.",
+        "Pharma relative +3.05pp, week +2.63%, month +5.18%, acceleration -6.12 vs +0.84; verify pricing.",
+        "Healthcare relative +0.82pp vs +1.36, week +2.78%, month +6.31%, acceleration -3.50; occupancy and ARPOB; Fortis stale 8 Dec.",
+        "FMCG relative -2.09pp, acceleration +1.57; rural volumes and input costs; recovery not proven.",
+        "Realty relative -2.80pp, week -1.74%, acceleration -6.72; mortgage rates and bookings.",
+        "Auto relative -8.62pp, acceleration -11.14; Apollo Tyres reclaim conditional; rubber costs and margins.",
+        "Metals relative -21.66pp vs -18.52, month -5.73%, acceleration -11.26; inventories and physical demand."
+      ],
+      "cooling": [
+        "Pharma and healthcare acceleration turns negative",
+        "Metals and infrastructure relative weakness deepens",
+        "IT acceleration remains negative despite improved rank"
+      ],
+      "risks": [
+        "US inflation surprise",
+        "Renewed foreign selling",
+        "Bank credit costs",
+        "Energy shipping disruption",
+        "Tariff implementation",
+        "AI capex financing",
+        "Apollo Tyres failed reclaim"
+      ],
+      "whatChanged": [
+        "Fed hike verified, no longer a prediction",
+        "FII reverses to buying; conflicting provider excluded",
+        "IT widens lead; PSU overtakes private banks",
+        "Apollo Tyres fresh 200DMA reclaim; no fresh Fortis signal"
+      ],
+      "tomorrowChecklist": [
+        "Primary NSE cash and NSDL sector rows",
+        "AMFI CFTC TIC numerical records",
+        "US CPI, yields, FX and credit spreads",
+        "Official trade and geopolitical developments",
+        "Earnings, AI capex and institutional stake filings",
+        "Apollo Tyres follow-through and completed company bars"
+      ],
+      "sources": [
+        "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+        "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+        "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261209.pdf",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://www.kotakneo.com/share-market-today/fii-dii-data/",
+        "https://hypernextsolutions.com/dii-fii/history/2026/12",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece",
+        "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
+        "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+        "https://www.bloomberg.com/news/articles/2026-12-09/israel-will-hold-confidence-vote-on-eisenkot-government-thursday",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "News/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; sector 13:14:35.123599; Polymarket 13:14:35.203676; company 13:14:36.335470. 10 Dec 07:00 IST refresh unconfirmed.",
+        "Flows/editorial dated 11 Nov; 9 Dec fortnight audit already exists, not duplicated. Prior reports show bank to IT leadership transition; full independent fortnight reconstruction incomplete.",
+        "NSE page accessible without numerical rows; NSDL and AMFI inaccessible; CFTC/TIC landing pages only. No fresh issuer CDS, earnings, stake transactions or enacted tariffs verified. Three stories RSS-only. No fresh oil/FX settlement independently verified.",
+        "Company coverage 21/22 ready, mixed dates; Fortis/JLHL/TCS stale 8 Dec, HDFC repeated flag not new; Apollo fresh third-party bar. Live dashboard not verified. No flows file update."
+      ]
+    },
+    {
       "id": "2026-12-09-am",
       "asOf": "2026-12-09",
       "createdAt": "2026-12-09T01:56:46Z",
