@@ -3,6 +3,321 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-12-pm",
+      "asOf": "2026-12-12",
+      "createdAt": "2026-12-12T13:55:07Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "PM — Saturday weekend review; prior completed Indian session 11 December",
+      "coverageWindow": {
+        "start": "2026-11-28",
+        "end": "2026-12-12"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Domestic equity subscriptions cool; January Fed hike betting quote rises to 74.5c; Friday sector momentum remains weak",
+      "executiveSummary": "New since morning: stored January hike quote +5pp; November AMFI subscriptions reported down 79%, a distinct monthly measure; Pakistan IMF financing reported. No new Indian session. Friday cash figures corroborated secondary, primary unavailable. News archive stale since 9 Dec; sector and Polymarket refresh 12 Dec 06:41 UTC, company 06:41:51 UTC; evening refresh unconfirmed. Broad regime insufficient evidence. Sources: https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/; https://polymarket.com/event/fed-decision-in-january-20260729233815502; https://www.indmoney.com/share-market-today/fii-dii-data",
+      "regime": {
+        "label": "Selective leadership, broad momentum cooling; insufficient evidence",
+        "change": "January betting repricing and monthly fund subscription slowdown; no new Indian trading bars",
+        "confidence": "Moderate on repository observations and corroborated secondary reports; low on broad regime",
+        "marketConfirmation": "IT +7.43pp, PSU banks +7.16pp relative 3m; all 19 acceleration negative",
+        "contradictions": "US chip rebound and lower oil versus tightening expectations; daily DII buying versus weak monthly subscriptions",
+        "missingSignals": "Primary NSE, NSDL, AMFI, CFTC, TIC, CDS, earnings, enacted trade and election outcomes"
+      },
+      "keyNumbers": [
+        {
+          "name": "NIFTY 50",
+          "value": "25921.80; week +0.87%; month +2.64%; 3m +10.79%",
+          "period": "11 Dec",
+          "dataClass": "repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 13120.61; sell 13565.06; net -444.45 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 15314.10; sell 14041.78; net +1272.32 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "Equity MF net subscriptions",
+          "value": "6929 INR crore; -79%",
+          "period": "November; reported 10 Dec",
+          "dataClass": "secondary AMFI subscriptions",
+          "source": "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/"
+        },
+        {
+          "name": "January +25bp YES",
+          "value": "74.5c vs 69.5c; 24h volume $239609.84; liquidity $580781.46",
+          "period": "12 Dec 06:41:46 UTC vs 11 Dec 16:51:56 UTC",
+          "dataClass": "betting price",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        },
+        {
+          "name": "January no change YES",
+          "value": "23.5c vs 28.5c; volume $182137.92; liquidity $700202.73",
+          "period": "same snapshots",
+          "dataClass": "betting price",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        },
+        {
+          "name": "NSDL sector allocations",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "CFTC positioning",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC country flows",
+          "value": "Unavailable",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-12-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Fund subscriptions",
+          "geography": "India",
+          "title": "Domestic equity subscriptions slow sharply",
+          "whatHappened": "10 Dec reports of November AMFI data: net equity subscriptions INR 6,929 crore, down 79%; 42-month low.",
+          "whyItMatters": [
+            "Reduced incremental fund subscriptions may limit marginal equity demand.",
+            "Redemptions and profit-taking can increase liquidity needs even when daily DII cash purchases remain positive."
+          ],
+          "smartMoney": "November net subscriptions INR 6929 crore; not sector purchases.",
+          "direct": "Asset managers, brokers",
+          "proxies": "Small caps, exchanges",
+          "whatCouldChange": "Primary AMFI table, December subscriptions and redemption breakdown",
+          "caution": "Monthly subscriptions are not daily exchange purchases; primary table unavailable.",
+          "sources": [
+            "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/",
+            "https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/"
+          ],
+          "evidenceType": "Corroborated secondary AMFI reporting"
+        },
+        {
+          "id": "2026-12-12-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "US/India",
+          "title": "January hike contract reprices further",
+          "whatHappened": "12 Dec 06:41:46.145425 UTC YES 74.5c vs 69.5c on 11 Dec 16:51:56.351524 UTC; no-change 23.5c vs 28.5c.",
+          "whyItMatters": [
+            "Higher expected policy rates could raise refinancing hurdles.",
+            "Duration-sensitive valuations may face pressure if actual yields rise."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "NBFC, banks, IT",
+          "proxies": "Realty, autos",
+          "whatCouldChange": "US inflation, yields and Fed guidance",
+          "caution": "Betting quotes not objective probability; volume fell; no new policy decision.",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Stored betting prices"
+        },
+        {
+          "id": "2026-12-12-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Cash",
+          "geography": "India",
+          "title": "Friday foreign selling corroborated",
+          "whatHappened": "11 Dec FII buy 13120.61 sell 13565.06 net -444.45; DII buy 15314.10 sell 14041.78 net +1272.32 INR crore. Saturday no new regular session.",
+          "whyItMatters": [
+            "Foreign buying on 9–10 Dec did not persist Friday.",
+            "Domestic net demand offset reported foreign supply."
+          ],
+          "smartMoney": "Aggregate only; no sector attribution.",
+          "direct": "Large caps",
+          "proxies": "Brokers, exchanges",
+          "whatCouldChange": "Primary NSE combined and NSE-only rows",
+          "caution": "Secondary providers agree here; prior report flagged opposite-direction Hypernext figures, unresolved scope.",
+          "sources": [
+            "https://www.indmoney.com/share-market-today/fii-dii-data",
+            "https://www.gopocket.in/fii-dii-activity?from=2026-11-12&period=custom&to=2026-12-12",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Secondary cash transactions"
+        },
+        {
+          "id": "2026-12-12-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Energy/FX",
+          "geography": "India/Middle East",
+          "title": "Oil and rupee relief",
+          "whatHappened": "11 Dec Reuters reports Brent $85.86 and USD/INR 92.42, rupee +0.6% weekly.",
+          "whyItMatters": [
+            "Lower crude can reduce import and feedstock costs.",
+            "Stronger rupee can reduce imported inflation but temper exporter translation gains."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, paints, tyres, upstream oil",
+          "proxies": "Chemicals, fertilisers, IT",
+          "whatCouldChange": "Delivered fuel costs, shipping flows, currency",
+          "caution": "Physical supply normalization not verified; price reversal invalidates.",
+          "sources": [
+            "https://www.reuters.com/world/india/rupees-anti-ai-trade-tailwind-offers-buffer-against-biggest-dollar-surge-this-2026-12-11/"
+          ],
+          "evidenceType": "Reuters market reporting"
+        },
+        {
+          "id": "2026-12-12-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "AI",
+          "geography": "US/Asia",
+          "title": "Chip shares rebound but weekly losses persist",
+          "whatHappened": "11 Dec Nasdaq +1.09%, S&P +0.28%, Dow -0.31%; weekly losses.",
+          "whyItMatters": [
+            "Rebound limits extrapolation of prior selloff.",
+            "AI funding and client capex remain key to Indian technology revenues."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT services",
+          "proxies": "Power equipment, cooling, cables",
+          "whatCouldChange": "Hyperscaler guidance and orders",
+          "caution": "Price rebound is not capex confirmation.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+          ],
+          "evidenceType": "Reuters price reporting"
+        },
+        {
+          "id": "2026-12-12-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "FX",
+          "geography": "US/Europe/Japan",
+          "title": "Dollar weekly strength persists",
+          "whatHappened": "11 Dec Reuters reports dollar on track for eighth weekly gain against euro; yen intervention risk.",
+          "whyItMatters": [
+            "Dollar strength may increase emerging-market funding costs.",
+            "Currency divergence can alter export competitiveness."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Exporters, banks",
+          "proxies": "Importers, NBFCs",
+          "whatCouldChange": "Actual FX intervention and funding spreads",
+          "caution": "Friday dollar weakness and rupee strength counter broad extrapolation.",
+          "sources": [
+            "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
+            "https://www.reuters.com/world/india/rupees-anti-ai-trade-tailwind-offers-buffer-against-biggest-dollar-surge-this-2026-12-11/"
+          ],
+          "evidenceType": "Reuters reporting"
+        },
+        {
+          "id": "2026-12-12-pm-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Sovereign financing",
+          "geography": "Pakistan",
+          "title": "IMF disbursement reported",
+          "whatHappened": "12 Dec Dawn/Reuters reports IMF approval of $1.2bn disbursement.",
+          "whyItMatters": [
+            "External financing may ease immediate balance-of-payments pressure.",
+            "Conditional reforms and debt sustainability remain relevant to regional risk premiums."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Pakistan sovereign and banks",
+          "proxies": "Regional trade and logistics",
+          "whatCouldChange": "IMF primary release, reserves and debt servicing",
+          "caution": "Not Indian equity inflow; primary IMF record not retrieved.",
+          "sources": [
+            "https://www.dawn.com/news/2050661"
+          ],
+          "evidenceType": "Secondary sovereign financing report"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: IT rank 1 +7.43pp relative vs +10.74 on 9 Dec; week +3.85%, month +5.87%, 3m +18.22%, acceleration -8.05pp; verify deals and margins. January Fed +25bp YES 74.5c vs 69.5c, not policy.",
+        "PSU banks rank 2 +7.16pp vs +6.27; week +2.63%, month +7.43%, 3m +17.95%, acceleration -6.72; credit costs and treasury income.",
+        "Private banks +5.60pp, week +0.27%, month +6.63%, acceleration -3.78; deposit costs.",
+        "Pharma +3.13pp, acceleration -5.31; pricing and export margins.",
+        "Healthcare +0.87pp, acceleration -3.40; occupancy and ARPOB.",
+        "Realty +0.77pp vs -2.80; acceleration -4.48; mortgage rates and bookings.",
+        "Auto -5.68pp vs -8.62; acceleration -13.09; rubber costs and demand.",
+        "Airlines/paints conditional oil relief; actual landed costs and FX.",
+        "Metals -21.23pp, month -8.95%, acceleration -15.94; inventories and physical demand."
+      ],
+      "cooling": [
+        "All 19 sector monthly accelerations negative; no new Saturday bars.",
+        "IT lead narrows versus 9 Dec; PSU relative improvement not absolute acceleration.",
+        "Monthly equity subscriptions sharply lower."
+      ],
+      "risks": [
+        "January rate repricing",
+        "Oil reversal",
+        "Foreign selling",
+        "Fund redemption pressure",
+        "AI capex slowdown",
+        "Dollar funding stress",
+        "Stale news and inconsistent company bars"
+      ],
+      "whatChanged": [
+        "January hike YES 69.5c to 74.5c in stored snapshots.",
+        "November subscription slowdown now corroborated in secondary reports.",
+        "Pakistan financing report added; not Indian flow.",
+        "No fresh qualifying company breakout; JLHL 11 Dec close 304.95 vs 200DMA 821.43, volume 0.09x, 120-session return -77.28% suggests adjustment integrity needs checking; no trade signal. Other five flagged names dated 10 Dec, excluded."
+      ],
+      "tomorrowChecklist": [
+        "Monday primary NSE and NSDL rows",
+        "AMFI primary monthly table and CFTC/TIC numeric records",
+        "Fed guidance and credit spreads",
+        "Physical oil/shipping and FX",
+        "Corporate earnings, trade implementation and election outcomes",
+        "Check split-adjusted JLHL bars and stale scanner flags",
+        "Investigate news pipeline"
+      ],
+      "sources": [
+        "https://upstox.com/news/personal-finance/mutual-funds/amfi-november-2026-data-equity-inflows-fall-79-to-rs-6-929-crore-as-aum-rises-to-rs-88-89-lakh-crore/article-204792/",
+        "https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://www.indmoney.com/share-market-today/fii-dii-data",
+        "https://www.gopocket.in/fii-dii-activity?from=2026-11-12&period=custom&to=2026-12-12",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.reuters.com/world/india/rupees-anti-ai-trade-tailwind-offers-buffer-against-biggest-dollar-surge-this-2026-12-11/",
+        "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+        "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
+        "https://www.dawn.com/news/2050661",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; 1322 articles, 15/15 feeds at that time; lexical -12.5 stale and not investor sentiment.",
+        "Sector 12 Dec 06:41:46.055281 UTC; Polymarket/history 06:41:46.145425 UTC; scanner 06:41:51.001928 UTC; evening refresh not confirmed.",
+        "Flows/editorial dated 11 Nov; watch universe 12 Nov; fortnightly audit 9 Dec already present.",
+        "Primary AMFI and NSDL inaccessible; NSE page no numeric rows; CFTC/TIC landing pages only. No verified issuer CDS, institutional stake transaction, new enacted tariffs or earnings. Dashboard inaccessible. No flow file changes.",
+        "Company scanner 22/22 ready but five of six flags stale; JLHL low volume and possible adjustment issue; no new qualifying signal."
+      ]
+    },
+    {
       "id": "2026-12-10-am",
       "asOf": "2026-12-10",
       "createdAt": "2026-12-10T01:52:16.678Z",
