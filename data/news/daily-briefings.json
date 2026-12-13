@@ -3,6 +3,328 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-13-pm",
+      "asOf": "2026-12-13",
+      "createdAt": "2026-12-13T13:53:15.009Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "PM — Sunday weekend review; prior completed Indian session 11 December",
+      "coverageWindow": {
+        "start": "2026-11-29",
+        "end": "2026-12-13"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Hormuz shipping risk challenges oil relief; G20 trade talks advance; Friday tyre breakouts newly visible",
+      "executiveSummary": "Weekend shipping reports challenge Friday crude relief; US officials signal India/Vietnam trade progress, not enacted tariffs. New stored Iran airspace quote falls 14pp while January Fed hike quote unchanged. Friday Apollo and CEAT signals now on completed bars. No new Indian trading session. News archive stale; evening pipeline not confirmed. Sources: https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/; https://theprint.in/world/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/3125072/; https://www.business-standard.com/amp/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html; https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json; https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+      "regime": {
+        "label": "Insufficient evidence for broad regime; selective leadership and cooling momentum",
+        "change": "Physical shipping risk and trade negotiation updates; new availability of Friday tyre signals",
+        "confidence": "Moderate on reported events and stored prices; low on broad regime",
+        "marketConfirmation": "Friday IT +7.43pp, PSU banks +7.16pp relative 3m; all 19 negative monthly acceleration",
+        "contradictions": "Lower crude settlement versus weekend shipping risk; lower airspace closure quote does not establish maritime safety",
+        "missingSignals": "Primary cash, sector allocations, subscriptions, CFTC/TIC, credit spreads and fresh earnings"
+      },
+      "keyNumbers": [
+        {
+          "name": "Brent / WTI",
+          "value": "84.77 / 77.20 USD per barrel",
+          "period": "11 Dec settlement",
+          "dataClass": "reported futures prices",
+          "source": "https://www.business-standard.com/amp/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 13120.61; sell 13565.06; net -444.45 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 15314.10; sell 14041.78; net +1272.32 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "Iran airspace YES",
+          "value": "38.65c vs 52.65c; volume $380911.26; liquidity $33403.74",
+          "period": "13 Dec 05:20:16 UTC vs 12 Dec 15:52:12 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
+        },
+        {
+          "name": "January hike YES",
+          "value": "74.5c unchanged; volume $225104.88; liquidity $899318.56",
+          "period": "same snapshots",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        },
+        {
+          "name": "Riyad Bank stake",
+          "value": "17%; SAR14.3bn / USD3.81bn",
+          "period": "13 Dec reported",
+          "dataClass": "announced transaction",
+          "source": "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
+        },
+        {
+          "name": "NSDL sector allocations",
+          "value": "Unavailable primary",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "CFTC positioning",
+          "value": "Unavailable numeric",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC country flows",
+          "value": "Unavailable numeric",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-13-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Shipping",
+          "geography": "Middle East/India",
+          "title": "Weekend shipping incidents challenge oil relief",
+          "whatHappened": "13 Dec Reuters reports Iranian claims of three tanker incidents in Hormuz and renewed Saudi-Houthi hostilities; Gulf equities mostly fell Sunday.",
+          "whyItMatters": [
+            "Physical disruption can raise freight and insurance even if benchmark crude falls.",
+            "Indian import costs and working capital may rise if delivered supply is interrupted."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Refiners, airlines",
+          "proxies": "Paints, fertilisers, tyres, logistics",
+          "whatCouldChange": "Independent maritime confirmation, freight quotes and Monday crude",
+          "caution": "Claims not independently confirmed; no verified closure or lost export volume.",
+          "sources": [
+            "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/",
+            "https://www.dawn.com/news/2050884"
+          ],
+          "evidenceType": "Reported claims and observed market reaction"
+        },
+        {
+          "id": "2026-12-13-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "US/India/Vietnam/China",
+          "title": "G20 trade negotiations advance",
+          "whatHappened": "12 Dec US officials said Vietnam agreement signing planned and substantial completion of India talks possible; Reuters published 13 Dec.",
+          "whyItMatters": [
+            "Tariff relief could improve exporter landed-price competitiveness.",
+            "Vietnam preferences could alter relative sourcing economics for Indian manufacturers."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Textiles, auto components, electronics",
+          "proxies": "Ports, logistics, contract manufacturing",
+          "whatCouldChange": "Signed text, tariff schedules and effective dates",
+          "caution": "Negotiation is not enacted policy; China truce extension not agreed.",
+          "sources": [
+            "https://theprint.in/world/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/3125072/",
+            "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/"
+          ],
+          "evidenceType": "Reported official statements"
+        },
+        {
+          "id": "2026-12-13-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Energy",
+          "geography": "Global/India",
+          "title": "Friday oil settlement confirmed in reporting",
+          "whatHappened": "11 Dec Brent settled $84.77 (-6%), WTI $77.20 (-5.75%); Reuters syndicated 13 Dec.",
+          "whyItMatters": [
+            "Lower benchmark oil could reduce import bill and inflation.",
+            "Feedstock savings could support tyre and paint margins but inventory timing matters."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, upstream oil, refiners",
+          "proxies": "Paints, chemicals, tyres",
+          "whatCouldChange": "Monday futures, physical premiums and INR",
+          "caution": "Weekend shipping risk may reverse relief; weak demand can also depress oil.",
+          "sources": [
+            "https://www.business-standard.com/amp/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html"
+          ],
+          "evidenceType": "Reported settlement"
+        },
+        {
+          "id": "2026-12-13-pm-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Corporate transaction",
+          "geography": "Saudi Arabia",
+          "title": "Kingdom Holding agrees Riyad Bank stake purchase",
+          "whatHappened": "13 Dec Reuters reports agreement to buy 17% stake from PIF for SAR14.3bn ($3.81bn).",
+          "whyItMatters": [
+            "Ownership transfer changes sovereign fund exposure and buyer concentration.",
+            "Potential capital recycling is relevant to Gulf financial liquidity, not necessarily new bank capital."
+          ],
+          "smartMoney": "Announced stake transfer, not confirmed settlement or Indian equity flow",
+          "direct": "Riyad Bank, Kingdom Holding",
+          "proxies": "Gulf financial services",
+          "whatCouldChange": "Closing conditions, filings and funding structure",
+          "caution": "Secondary transfer does not itself increase bank capital.",
+          "sources": [
+            "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
+          ],
+          "evidenceType": "Reported transaction"
+        },
+        {
+          "id": "2026-12-13-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Rates/geopolitics",
+          "geography": "US/Iran/India",
+          "title": "Stored event prices diverge",
+          "whatHappened": "13 Dec 05:20:16.763058 UTC Iran full airspace closure by Dec 15 YES 38.65c vs 52.65c on 12 Dec 15:52:12.828557 UTC; January Fed +25bp YES unchanged 74.5c.",
+          "whyItMatters": [
+            "Airspace repricing suggests lower priced closure risk but does not measure maritime safety.",
+            "Persistent rate hike pricing keeps refinancing and discount-rate risks relevant."
+          ],
+          "smartMoney": "Not measured; betting turnover is not institutional flow",
+          "direct": "Airlines, banks, NBFCs",
+          "proxies": "Realty, logistics",
+          "whatCouldChange": "Actual aviation notices, Fed guidance, yields",
+          "caution": "Contract-specific resolution and low liquidity; snapshot predates later reporting.",
+          "sources": [
+            "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+            "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Stored betting prices"
+        },
+        {
+          "id": "2026-12-13-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Technical",
+          "geography": "India",
+          "title": "Friday tyre signals now available on completed bars",
+          "whatHappened": "11 Dec Apollo Tyres close 456.80 vs prior 55-session high 440.75, volume 5.06x; CEAT close 3715.50 vs 200DMA 3456.39, volume 4.56x.",
+          "whyItMatters": [
+            "Cross-company strength merits checking replacement demand and input-cost sensitivity.",
+            "Apollo 200DMA slope -1.768% and CEAT CMF -0.035 temper long-term confirmation."
+          ],
+          "smartMoney": "Not measured; delivery does not identify investor",
+          "direct": "Tyres",
+          "proxies": "Rubber, carbon black, autos",
+          "whatCouldChange": "Apollo holds 440.75 for two closes; CEAT holds 3456.39; margins and demand",
+          "caution": "No Sunday trading; revised availability not new Sunday breakout. Corporate action or reversal invalidates.",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+            "https://www.sectoralpha.in/stocks/apollo-tyres-ltd",
+            "https://corporate.apollotyres.com/press-and-media/news/financial/q2-h1-fy27/"
+          ],
+          "evidenceType": "Repository technical observations; Apollo close corroborated"
+        },
+        {
+          "id": "2026-12-13-pm-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Capital",
+          "geography": "India",
+          "title": "Friday cash baseline and monthly subscriptions remain mixed",
+          "whatHappened": "11 Dec FII -444.45 crore and DII +1272.32 crore corroborated; November equity subscriptions previously reported 6929 crore (-79%).",
+          "whyItMatters": [
+            "Domestic cash buying offsets foreign supply at aggregate level.",
+            "Monthly subscriptions measure different activity and suggest weaker marginal fund demand."
+          ],
+          "smartMoney": "Secondary cash and subscriptions; sector attribution unavailable",
+          "direct": "Large caps, asset managers",
+          "proxies": "Brokers, small caps",
+          "whatCouldChange": "Primary NSE/AMFI and NSDL sector rows",
+          "caution": "No new Sunday transactions; prior provider conflict unresolved.",
+          "sources": [
+            "https://www.indmoney.com/share-market-today/fii-dii-data",
+            "https://www.nseindia.com/reports/fii-dii",
+            "https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/"
+          ],
+          "evidenceType": "Secondary corroboration"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: IT rank 1 +7.43pp relative, week +3.85%, month +5.87%, 3m +18.22%, acceleration -8.05pp; unchanged Friday bars; verify client capex.",
+        "PSU banks rank 2 +7.16pp relative, week +2.63%, month +7.43%, 3m +17.95%, acceleration -6.72; verify credit costs.",
+        "Private banks +5.60pp relative, acceleration -3.78; deposit costs.",
+        "Auto -5.68pp relative, acceleration -13.09; Apollo and CEAT Friday strength not broad rotation; verify rubber costs and demand.",
+        "Airlines and paints: Friday oil relief now challenged by shipping reports; verify landed costs.",
+        "Realty +0.77pp relative, acceleration -4.48; verify mortgage rates.",
+        "Pharma +3.13pp relative, acceleration -5.31; verify export pricing and tariff text.",
+        "Healthcare +0.87pp relative; Fortis remains below 200DMA; JLHL adjustment issue unresolved.",
+        "Metals -21.23pp relative, acceleration -15.94; verify inventories."
+      ],
+      "cooling": [
+        "All 19 monthly acceleration negative; no new Sunday index bars.",
+        "IT relative lead narrowed from +10.74pp on 9 Dec; PSU improved from +6.27pp.",
+        "Domestic monthly fund subscription slowdown remains unconfirmed in primary table."
+      ],
+      "risks": [
+        "Hormuz shipping disruption",
+        "Oil reversal",
+        "Trade negotiation failure",
+        "US rate tightening",
+        "Foreign cash selling",
+        "AI capex slowdown",
+        "Stale news and corporate action adjustment"
+      ],
+      "whatChanged": [
+        "New Sunday shipping reporting challenges de-escalation thesis.",
+        "G20 India/Vietnam negotiations now reported by US officials.",
+        "Friday oil settlement clarified.",
+        "Iran airspace YES -14pp vs actual prior snapshot; January hike unchanged.",
+        "Apollo 55-session breakout and CEAT reclaim newly visible on completed Friday bars; no new Sunday trade.",
+        "Saudi stake transaction reported; not settled flow."
+      ],
+      "tomorrowChecklist": [
+        "Monday crude, freight and physical shipping confirmation",
+        "Signed G20 trade text and effective dates",
+        "Primary NSE/NSDL/AMFI records",
+        "CFTC Tuesday positions and monthly TIC country transactions",
+        "Apollo and CEAT follow-through and earnings; verify JLHL adjustments",
+        "Actual yields, credit spreads and AI capex",
+        "Investigate stale news pipeline"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/",
+        "https://www.dawn.com/news/2050884",
+        "https://theprint.in/world/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/3125072/",
+        "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
+        "https://www.business-standard.com/amp/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
+        "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.sectoralpha.in/stocks/apollo-tyres-ltd",
+        "https://corporate.apollotyres.com/press-and-media/news/financial/q2-h1-fy27/",
+        "https://www.indmoney.com/share-market-today/fii-dii-data",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.reuters.com/world/india/india-equity-fund-investments-hit-42-month-low-investors-cash-stock-gains-2026-12-10/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "All 13 repository datasets accessed. News/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; 1322 articles, 15/15 feeds, lexical -12.5 stale, not sentiment.",
+        "Sector 13 Dec 05:20:16.678154 UTC; Polymarket/history 05:20:16.763058 UTC; scanner 05:20:19.431217 UTC; 19:00 IST pipeline completion unconfirmed.",
+        "Flows/editorial 11 Nov; watch universe 12 Nov; 9 Dec audit present. No flow file changes.",
+        "NSE page no numeric rows, NSDL/AMFI inaccessible, CFTC/TIC landing pages only; no fresh verified issuer CDS, enacted tariffs or earnings. Dashboard inaccessible.",
+        "Scanner 22/22 ready; Fortis/HDFC/TCS repeated flags excluded, JLHL adjustment anomaly unresolved. Apollo Q2 FY27 company release revenue 7968 crore +17% YoY is historical context, not new earnings."
+      ]
+    },
+    {
       "id": "2026-12-12-pm",
       "asOf": "2026-12-12",
       "createdAt": "2026-12-12T13:55:07Z",
