@@ -3,6 +3,326 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-14-pm",
+      "asOf": "2026-12-14",
+      "createdAt": "2026-12-14T13:53:16Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "PM — Monday completed Indian session; evening source pipeline not confirmed",
+      "coverageWindow": {
+        "start": "2026-11-30",
+        "end": "2026-12-14"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Record trade deficit and above-target CPI; PSU banks fall on pension ruling; crude rebounds",
+      "executiveSummary": "Monday Nifty +0.04% to 25931.50, 11 of 16 sectors lower; PSU banks -2.6% on reported pension ruling. November goods deficit USD49.63bn and CPI 6.17% reported. Brent rebounds intraday. New stored Fed hike quote +2pp and airspace quote +1.5pp. https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/ https://www.reuters.com/world/india/indias-november-merchandise-trade-deficit-widens-4963-billion-2026-12-14/ https://www.etnownews.com/markets/sensex-nifty-50-end-flat-ahead-of-india-cpi-inflation-data-what-moved-the-markets-top-gainers-and-losers-article-156672440/amp",
+      "regime": {
+        "label": "Insufficient evidence for broad regime; weak breadth and external/inflation pressure",
+        "change": "Morning Asian rebound gives way to flat Indian close and PSU bank-specific liability risk",
+        "confidence": "Moderate on corroborated close and reported macro releases; low on capital rotation",
+        "marketConfirmation": "Nifty +0.04%; 11/16 sectors lower; PSU banks -2.6%; repository Friday ranks unchanged",
+        "contradictions": "Flat benchmark masks weak breadth; Friday oil relief versus Monday rebound; exporter optimism versus record deficit",
+        "missingSignals": "Monday primary cash, completed sector and company bars, official CPI/trade tables, credit spreads, NSDL/AMFI/CFTC/TIC"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty 50",
+          "value": "25931.50; +0.04%",
+          "period": "14 Dec close",
+          "dataClass": "reported price",
+          "source": "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/"
+        },
+        {
+          "name": "PSU banks",
+          "value": "-2.6%",
+          "period": "14 Dec close",
+          "dataClass": "reported price",
+          "source": "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/"
+        },
+        {
+          "name": "Goods deficit",
+          "value": "USD49.63bn vs 39.88bn",
+          "period": "Nov vs Oct",
+          "dataClass": "reported macro",
+          "source": "https://www.reuters.com/world/india/indias-november-merchandise-trade-deficit-widens-4963-billion-2026-12-14/"
+        },
+        {
+          "name": "CPI",
+          "value": "6.17% vs 6.09% YoY",
+          "period": "Nov vs Oct",
+          "dataClass": "secondary macro",
+          "source": "https://www.etnownews.com/markets/sensex-nifty-50-end-flat-ahead-of-india-cpi-inflation-data-what-moved-the-markets-top-gainers-and-losers-article-156672440/amp"
+        },
+        {
+          "name": "Brent",
+          "value": "USD86; +1.4%",
+          "period": "14 Dec intraday",
+          "dataClass": "reported price",
+          "source": "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 13120.61; sell 13565.06; net -444.45 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 15314.10; sell 14041.78; net +1272.32 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/"
+        },
+        {
+          "name": "Monday FII/DII",
+          "value": "Unavailable reliable gross/net; conflicting providers",
+          "period": "14 Dec",
+          "dataClass": "missing",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "January Fed hike YES",
+          "value": "77.5c vs 75.5c; volume USD150213.18; liquidity USD944197.67",
+          "period": "14 Dec 04:31:52.912892 UTC vs 13 Dec 14:46:14.570784 UTC",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        },
+        {
+          "name": "Iran airspace YES",
+          "value": "30.05c vs 28.55c; volume USD120559.57; liquidity USD26720.22",
+          "period": "same snapshots",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-14-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "External balance",
+          "geography": "India",
+          "title": "Record merchandise deficit",
+          "whatHappened": "14 Dec Reuters reports November goods deficit USD49.63bn vs 39.88bn October; exports 42.08bn, imports 91.71bn; services surplus estimated 16.09bn.",
+          "whyItMatters": [
+            "Larger import bill increases dollar demand and external funding sensitivity.",
+            "Oil and gold import growth can squeeze importer margins and household purchasing power."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Importers, FX-sensitive banks",
+          "proxies": "Airlines, paints, jewellery",
+          "whatCouldChange": "Next trade release, landed oil costs and USD/INR",
+          "caution": "Goods deficit is not current account deficit; services offset; primary table not retrieved.",
+          "sources": [
+            "https://www.reuters.com/world/india/indias-november-merchandise-trade-deficit-widens-4963-billion-2026-12-14/"
+          ],
+          "evidenceType": "Secondary report of official data"
+        },
+        {
+          "id": "2026-12-14-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Bank liabilities",
+          "geography": "India",
+          "title": "PSU banks fall on pension ruling",
+          "whatHappened": "14 Dec Reuters reports Supreme Court pension revision ruling and PSU bank index decline 2.6%.",
+          "whyItMatters": [
+            "Higher pension obligations could increase employee expense or actuarial provisions.",
+            "Capital and earnings pressure may reduce capacity for lending or dividends."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "PSU banks",
+          "proxies": "Credit-dependent borrowers; private banks as relative comparator",
+          "whatCouldChange": "Court text and bank-specific actuarial disclosures",
+          "caution": "No quantified liability or uniform impact established.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/"
+          ],
+          "evidenceType": "Reported legal event and price reaction"
+        },
+        {
+          "id": "2026-12-14-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Inflation",
+          "geography": "India",
+          "title": "November CPI rises above tolerance ceiling",
+          "whatHappened": "14 Dec ET Now reports CPI 6.17% YoY versus 6.09% October.",
+          "whyItMatters": [
+            "Persistent inflation can constrain monetary easing and raise refinancing costs.",
+            "Real household income and discretionary demand may weaken."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "NBFCs, banks, consumer",
+          "proxies": "Realty, autos, durables",
+          "whatCouldChange": "Official CPI components, RBI guidance and yield curve",
+          "caution": "Primary release not retrieved; one print does not establish next policy move.",
+          "sources": [
+            "https://www.etnownews.com/markets/sensex-nifty-50-end-flat-ahead-of-india-cpi-inflation-data-what-moved-the-markets-top-gainers-and-losers-article-156672440/amp"
+          ],
+          "evidenceType": "Secondary reported macro release"
+        },
+        {
+          "id": "2026-12-14-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Energy / conflict",
+          "geography": "Middle East / India",
+          "title": "Crude rebounds after Friday relief",
+          "whatHappened": "14 Dec Reuters reports Brent near USD86, up 1.4% intraday amid Saudi/Houthi risk; airspace YES 30.05c vs 28.55c in stored snapshots.",
+          "whyItMatters": [
+            "Higher landed fuel costs could reverse margin relief for importers.",
+            "Freight and insurance may diverge from benchmark crude."
+          ],
+          "smartMoney": "Not measured; betting volume is not capital flow",
+          "direct": "Airlines, refiners",
+          "proxies": "Tyres, paints, fertilisers",
+          "whatCouldChange": "Physical transits, freight premiums and settlement",
+          "caution": "Intraday quote not settlement; airspace is not maritime safety.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/",
+            "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Reported intraday price and stored quote"
+        },
+        {
+          "id": "2026-12-14-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Trade",
+          "geography": "India / Canada / US",
+          "title": "Exporters respond to concluded Canada talks",
+          "whatHappened": "14 Dec Reuters reports textile and seafood shares rising after India-Canada talks concluded and hopes for US deal.",
+          "whyItMatters": [
+            "Effective tariff cuts could improve landed competitiveness.",
+            "Rules of origin and compliance costs determine actual order conversion."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Textiles, seafood",
+          "proxies": "Cold chain, ports, logistics",
+          "whatCouldChange": "Signed text, ratification, tariff schedules and export orders",
+          "caution": "Negotiation conclusion is not effective tariff reduction.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/",
+            "https://www.reuters.com/world/india/indias-november-merchandise-trade-deficit-widens-4963-billion-2026-12-14/"
+          ],
+          "evidenceType": "Reported negotiation and price reaction"
+        },
+        {
+          "id": "2026-12-14-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Auto regulation",
+          "geography": "India",
+          "title": "Two-wheeler ABS proposal weighs on shares",
+          "whatHappened": "14 Dec Reuters reports proposed mandatory anti-lock braking systems; Hero MotoCorp down 4.5%, TVS Motor down 2%.",
+          "whyItMatters": [
+            "Additional component costs may pressure entry-level margins if not passed through.",
+            "Brake and sensor suppliers could gain content per vehicle if rule takes effect."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Two-wheeler OEMs",
+          "proxies": "Brake systems, sensors, component suppliers",
+          "whatCouldChange": "Final notification, effective date, supplier orders and retail pricing",
+          "caution": "Proposal not enacted; demand elasticity and scope unknown.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/"
+          ],
+          "evidenceType": "Reported proposal and price reaction"
+        },
+        {
+          "id": "2026-12-14-pm-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "AI / rates",
+          "geography": "Global / India",
+          "title": "Global rebound fades; January hike quote rises",
+          "whatHappened": "14 Dec Reuters reports fading stock rebound; stored January Fed +25bp YES 77.5c versus 75.5c.",
+          "whyItMatters": [
+            "Higher discount rates can compress growth equity valuations.",
+            "AI earnings and financing guidance may alter demand for IT and power infrastructure."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, NBFCs",
+          "proxies": "Data centre power, cooling, realty",
+          "whatCouldChange": "Oracle/Micron results, sovereign yields, credit spreads",
+          "caution": "No new earnings or issuer CDS verified; betting quote not policy.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+            "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Reported market reaction and stored quote"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: Friday IT rank 1, +7.43pp relative 3m, week +3.85%, month +5.87%, 3m +18.22%, acceleration -8.05pp; AI earnings test.",
+        "PSU banks Friday rank 2 +7.16pp relative, week +2.63%, month +7.43%, 3m +17.95%, acceleration -6.72pp; Monday -2.6% reported; pension liability quantification needed.",
+        "Private banks rank 3 +5.60pp relative, acceleration -3.78; verify deposits and comparative liability exposure.",
+        "Pharma +3.13pp relative; verify export pricing.",
+        "Auto -5.68pp relative, acceleration -13.09; ABS proposal and tyre input costs; no fresh company bars.",
+        "Airlines/paints: oil rebound challenges relief; verify landed costs.",
+        "Textiles/seafood: trade talks not enacted; verify orders.",
+        "Realty +0.77pp relative; CPI and refinancing pressure.",
+        "Metals -21.23pp relative; verify inventories and demand."
+      ],
+      "cooling": [
+        "All 19 stored Friday sector acceleration values negative; Monday rank changes unmeasured.",
+        "No new qualifying technical signal; scanner 22/22, six flagged, all Friday bars. Apollo/CEAT already reported; JLHL adjustment concern remains."
+      ],
+      "risks": [
+        "Pension provisions",
+        "Persistent CPI above 6%",
+        "Oil and shipping disruption",
+        "External deficit and FX pressure",
+        "Trade implementation delays",
+        "AI earnings and credit deterioration",
+        "Unreconciled cash and stale pipelines"
+      ],
+      "whatChanged": [
+        "Monday flat close with weak breadth versus morning rebound.",
+        "Record November trade deficit and reported CPI release.",
+        "PSU bank pension ruling and two-wheeler ABS proposal introduce specific earnings risks.",
+        "Fed YES +2pp and airspace YES +1.5pp versus stored prior; no fresh Monday technical bars."
+      ],
+      "tomorrowChecklist": [
+        "Retrieve official CPI and trade tables",
+        "Verify court ruling and bank disclosures",
+        "Reconcile Monday NSE gross/net and NSDL sector allocations",
+        "Check AMFI primary tables, CFTC and TIC numeric records",
+        "Check signed trade text and ABS notification",
+        "Verify oil settlement, FX, yields and credit spreads",
+        "Refresh Monday sector and company bars; repair news pipeline"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/india/indias-november-merchandise-trade-deficit-widens-4963-billion-2026-12-14/",
+        "https://www.reuters.com/world/india/indian-shares-end-flat-caution-ahead-inflation-data-2026-12-14/",
+        "https://www.etnownews.com/markets/sensex-nifty-50-end-flat-ahead-of-india-cpi-inflation-data-what-moved-the-markets-top-gainers-and-losers-article-156672440/amp",
+        "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system",
+        "https://www.zynnect.com/fii-dii",
+        "https://pocketx.in/market-insights/2026-12-14"
+      ],
+      "limitations": [
+        "All 13 repository datasets retrieved. News/ranked/scans/pulse stale 9 Dec 13:18:10.979237 UTC; lexical -12.5 not sentiment. Flows/editorial 11 Nov; watch universe 12 Nov; 9 Dec audit present.",
+        "Sector generated 14 Dec 04:31:52.826373 UTC; Polymarket/history 04:31:52.912892 UTC; scanner 04:31:54.352572 UTC. Evening refresh unconfirmed; prices remain 11 Dec.",
+        "NSE primary page exposes no numeric rows; Moneycontrol latest 11 Dec; Zynnect Monday claims +1190/+668 crore but historical rows conflict; PocketX reports inconsistent Nifty and repeats earlier flows; exclude both pending reconciliation.",
+        "NSDL and AMFI inaccessible; CFTC/TIC landing pages only. No new verified country allocations, institutional stake transactions, issuer CDS, earnings, election outcome or enacted tariff changes. No flow file changes.",
+        "Prior November AMFI secondary net 6929 crore is monthly subscriptions, not stock purchases; not newly verified. Signals dashboard inaccessible."
+      ]
+    },
+    {
       "id": "2026-12-14-am",
       "asOf": "2026-12-14",
       "createdAt": "2026-12-14T01:56:50Z",
