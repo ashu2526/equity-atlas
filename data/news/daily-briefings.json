@@ -3,6 +3,322 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-14-am",
+      "asOf": "2026-12-14",
+      "createdAt": "2026-12-14T01:56:50Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "AM — Monday pre-open; prior completed Indian session 11 December",
+      "coverageWindow": {
+        "start": "2026-11-30",
+        "end": "2026-12-14"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Asian rebound faces AI earnings and central-bank tests; airspace risk quote falls further; India pre-open evidence mixed",
+      "executiveSummary": "New since Sunday PM: Reuters reports Asian rebound and upcoming Oracle/Micron earnings and central bank decisions. Stored Sunday evening airspace YES falls 10.10pp and January Fed hike YES rises 1pp. No fresh Indian bars. News archive stale; morning pipeline completion unconfirmed. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+      "regime": {
+        "label": "Insufficient evidence for broad regime; selective leadership with cooling momentum",
+        "change": "Asian rebound and new stored event repricing; Indian completed prices unchanged",
+        "confidence": "Moderate on stored observations and reported events; low on structural regime",
+        "marketConfirmation": "11 Dec IT +7.43pp and PSU banks +7.16pp relative 3m; all 19 monthly acceleration negative",
+        "contradictions": "Asian rebound versus AI financing concerns; lower airspace quote versus maritime risk; domestic cash support versus weak subscriptions",
+        "missingSignals": "Primary NSE, NSDL, AMFI, CFTC/TIC, credit spreads, actual new earnings and Monday Indian close"
+      },
+      "keyNumbers": [
+        {
+          "name": "Brent / WTI",
+          "value": "84.77 / 77.20 USD per barrel",
+          "period": "11 Dec settlement",
+          "dataClass": "reported futures prices",
+          "source": "https://www.business-standard.com/amp/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 13120.61; sell 13565.06; net -444.45 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 15314.10; sell 14041.78; net +1272.32 INR crore",
+          "period": "11 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "Riyad Bank stake",
+          "value": "17%; SAR14.3bn / USD3.81bn",
+          "period": "13 Dec reported",
+          "dataClass": "announced transaction",
+          "source": "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
+        },
+        {
+          "name": "NSDL sector allocations",
+          "value": "Unavailable primary",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "CFTC positioning",
+          "value": "Unavailable numeric",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+        },
+        {
+          "name": "TIC country flows",
+          "value": "Unavailable numeric",
+          "period": "latest",
+          "dataClass": "missing",
+          "source": "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+        },
+        {
+          "name": "Iran airspace YES",
+          "value": "28.55c vs 38.65c; 24h volume USD353995.04; liquidity USD32967.80",
+          "period": "13 Dec 14:46:14.570784 UTC vs 05:20:16.763058 UTC",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
+        },
+        {
+          "name": "January Fed hike YES",
+          "value": "75.5c vs 74.5c; 24h volume USD239426.81; liquidity USD734157.65",
+          "period": "same snapshots",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        },
+        {
+          "name": "November equity subscriptions",
+          "value": "6929 crore INR; large cap -3521; mid cap +3801; small cap +5258",
+          "period": "November; reported 10 Dec",
+          "dataClass": "secondary fund subscriptions",
+          "source": "https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html"
+        },
+        {
+          "name": "FII index futures net OI",
+          "value": "-82750 vs -84703 contracts",
+          "period": "11 Dec vs 10 Dec",
+          "dataClass": "secondary derivatives positioning",
+          "source": "https://fiianddiidata.com/"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-14-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "AI / markets",
+          "geography": "Asia/US/India",
+          "title": "Asian rebound faces AI earnings test",
+          "whatHappened": "14 Dec Reuters reports Asian equities recovering after Friday US bounce; Oracle and Micron earnings and Thursday US Commerce testimony are upcoming.",
+          "whyItMatters": [
+            "Cloud capex guidance can change expected demand for chips and electrical infrastructure.",
+            "Financing constraints can raise discount rates and delay Indian IT project conversion."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT services, semiconductors",
+          "proxies": "Power equipment, cooling, data centre contractors",
+          "whatCouldChange": "Actual earnings, capex guidance and order conversion",
+          "caution": "A rebound is not proof of capex acceleration; no fresh earnings yet.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+          ],
+          "evidenceType": "Reported market reaction and scheduled catalysts"
+        },
+        {
+          "id": "2026-12-14-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "Global/India",
+          "title": "Central bank week and January Fed repricing",
+          "whatHappened": "14 Dec Reuters reports multiple central bank meetings this week with three expected to hike. Stored January +25bp YES rises from 74.5c to 75.5c between 13 Dec 05:20:16.763058 and 14:46:14.570784 UTC.",
+          "whyItMatters": [
+            "Higher global yields could raise refinancing costs for leveraged borrowers.",
+            "Currency and duration repricing could affect foreign equity demand and bank treasury marks."
+          ],
+          "smartMoney": "Not measured; betting volume not institutional flow",
+          "direct": "Banks, NBFCs, realty",
+          "proxies": "Autos, infrastructure",
+          "whatCouldChange": "Actual decisions, sovereign curves and credit spreads",
+          "caution": "Expected hikes are not enacted policy; issuer CDS unavailable.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+            "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Reported expectations and stored betting prices"
+        },
+        {
+          "id": "2026-12-14-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Energy / geopolitics",
+          "geography": "Middle East/India",
+          "title": "Airspace quote falls further while maritime risk unresolved",
+          "whatHappened": "13 Dec 14:46:14.570784 UTC Iran full airspace closure by December 15, 2026? YES 28.55c versus 38.65c at 05:20:16.763058 UTC. Friday oil decline and weekend shipping claims remain prior context.",
+          "whyItMatters": [
+            "Lower aviation disruption risk could ease rerouting costs if actual notices confirm.",
+            "Maritime insurance and physical crude premiums can remain high independently of airspace."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, refiners",
+          "proxies": "Paints, tyres, fertilisers",
+          "whatCouldChange": "Actual aviation notices, tanker transits, landed crude and Monday settlement",
+          "caution": "Airspace contract is not Hormuz safety; no new physical confirmation.",
+          "sources": [
+            "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+            "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+            "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
+          ],
+          "evidenceType": "Stored quote and previously reported context"
+        },
+        {
+          "id": "2026-12-14-am-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Trade / policy",
+          "geography": "US/India/Vietnam/China",
+          "title": "G20 trade prospects remain conditional",
+          "whatHappened": "13 Dec Reuters reports possible India and Vietnam agreements and continuing China truce talks; Jan 10 expiry remains a risk.",
+          "whyItMatters": [
+            "Tariff reductions could improve exporter competitiveness if effective schedules change.",
+            "Preferential access for Vietnam could divert sourcing away from India."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Textiles, electronics, auto components",
+          "proxies": "Ports, logistics",
+          "whatCouldChange": "Signed agreements, customs notices and rules of origin",
+          "caution": "No enacted tariff change verified; talks may fail.",
+          "sources": [
+            "https://theprint.in/world/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/3125072/",
+            "https://www.reuters.com/world/us/weakened-trump-goes-g20-florida-search-win-2026-12-13/"
+          ],
+          "evidenceType": "Reported negotiations; carry-forward"
+        },
+        {
+          "id": "2026-12-14-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Capital / positioning",
+          "geography": "India",
+          "title": "Friday cash conflict and futures positioning distinction",
+          "whatHappened": "11 Dec combined cash reported FII -444.45 crore and DII +1272.32 crore; alternative NSE-only-labelled provider reports opposite directions. Secondary futures tracker reports FII net index futures OI -82750 contracts vs -84703 prior.",
+          "whyItMatters": [
+            "Domestic aggregate buying may absorb foreign supply but does not identify sector demand.",
+            "Narrowing futures shorts can reduce hedging pressure without implying cash purchases."
+          ],
+          "smartMoney": "Secondary reported cash and derivatives positions; primary reconciliation missing",
+          "direct": "Large caps, brokers",
+          "proxies": "Asset managers, banks",
+          "whatCouldChange": "Exchange-specific cash rows and participant OI file",
+          "caution": "Provider coverage differs; futures contracts are not cash flows or necessarily speculative.",
+          "sources": [
+            "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+            "https://hypernextsolutions.com/dii-fii/history/2026/12",
+            "https://fiianddiidata.com/",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Corroborated secondary cash; secondary positioning"
+        },
+        {
+          "id": "2026-12-14-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Fund subscriptions",
+          "geography": "India",
+          "title": "Monthly fund category divergence qualifies domestic support",
+          "whatHappened": "10 Dec reporting of November AMFI data: equity net 6929 crore, large-cap -3521, mid-cap +3801, small-cap +5258 crore; gold and silver ETFs each above 9000 crore.",
+          "whyItMatters": [
+            "Category divergence may affect marginal demand and asset manager fee mix.",
+            "Precious-metal subscriptions compete for household savings but do not prove equity liquidation funded them."
+          ],
+          "smartMoney": "Reported net subscriptions, not underlying stock trades; primary table unavailable",
+          "direct": "AMCs, large and small cap funds",
+          "proxies": "Brokers, ETF market makers",
+          "whatCouldChange": "Primary monthly tables and subsequent subscriptions",
+          "caution": "Monthly lag; category flows cannot identify industry purchases.",
+          "sources": [
+            "https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html",
+            "https://www.moneycontrol.com/news/business/mutual-funds/amfi-november-2026-mutual-fund-inflows-sip-contributions-aum-14100048.html"
+          ],
+          "evidenceType": "Secondary AMFI reporting; additional category detail"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: IT rank 1 +7.43pp relative, week +3.85%, month +5.87%, 3m +18.22%, acceleration -8.05pp; unchanged Friday bars; verify client capex.",
+        "PSU banks rank 2 +7.16pp relative, week +2.63%, month +7.43%, 3m +17.95%, acceleration -6.72; verify credit costs.",
+        "Private banks +5.60pp relative, acceleration -3.78; deposit costs.",
+        "Auto -5.68pp relative, acceleration -13.09; Apollo and CEAT Friday strength (already reported) not broad rotation; verify rubber costs and demand.",
+        "Airlines and paints: Friday oil relief now challenged by shipping reports; verify landed costs.",
+        "Realty +0.77pp relative, acceleration -4.48; verify mortgage rates.",
+        "Pharma +3.13pp relative, acceleration -5.31; verify export pricing and tariff text.",
+        "Healthcare +0.87pp relative; Fortis remains below 200DMA; JLHL adjustment issue unresolved.",
+        "Metals -21.23pp relative, acceleration -15.94; verify inventories."
+      ],
+      "cooling": [
+        "All 19 monthly acceleration negative; no new Indian bars.",
+        "IT relative lead narrowed from +10.74pp on 9 Dec to +7.43pp on 11 Dec; PSU banks rose from +6.27 to +7.16pp.",
+        "No new acceleration established."
+      ],
+      "risks": [
+        "Physical shipping disruption and crude reversal",
+        "AI earnings disappointment",
+        "Global yield rise",
+        "Trade negotiations fail",
+        "Foreign cash selling",
+        "Credit spread widening",
+        "Stale pipeline and corporate action data quality"
+      ],
+      "whatChanged": [
+        "Asian equities rebound reported Monday; upcoming Oracle/Micron earnings and central bank decisions are tests, not outcomes.",
+        "Iran airspace YES -10.10pp and January Fed hike YES +1pp versus actual stored prior snapshot.",
+        "Additional secondary AMFI category detail and index futures positioning; not fresh transactions.",
+        "No new technical signal: Apollo and CEAT Friday bars already covered; Fortis, HDFC and TCS repeated flags excluded."
+      ],
+      "tomorrowChecklist": [
+        "Verify Monday cash and sector closing bars",
+        "Check actual oil and freight premiums, aviation notices",
+        "Check central bank decisions and yields",
+        "Verify Oracle/Micron earnings when released",
+        "Verify signed G20 text and effective tariff dates",
+        "Reconcile primary NSE, NSDL, AMFI, CFTC and TIC",
+        "Check Apollo/CEAT follow-through and repair stale news pipeline"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+        "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+        "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/",
+        "https://theprint.in/world/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/3125072/",
+        "https://www.reuters.com/world/us/weakened-trump-goes-g20-florida-search-win-2026-12-13/",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://hypernextsolutions.com/dii-fii/history/2026/12",
+        "https://fiianddiidata.com/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html",
+        "https://www.moneycontrol.com/news/business/mutual-funds/amfi-november-2026-mutual-fund-inflows-sip-contributions-aum-14100048.html",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.amfiindia.com/research-information/other-data/mf-industry-data",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://home.treasury.gov/data/treasury-international-capital-tic-system"
+      ],
+      "limitations": [
+        "All 13 datasets retrieved. News/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; 1322 articles, 15/15 feeds, lexical -12.5 stale, not sentiment.",
+        "Sector 13 Dec 14:46:14.492303 UTC; Polymarket/history 14:46:14.570784 UTC; scanner 14:46:15.950822 UTC. 07:00 IST pipeline completion unconfirmed.",
+        "Flows/editorial 11 Nov; watch universe 12 Nov; 9 Dec audit present; next scheduled audit 23 Dec. No flow file changes.",
+        "NSE numeric rows not exposed; NSDL/AMFI inaccessible; CFTC/TIC landing pages only; no primary country allocations, new issuer CDS, enacted tariffs or fresh earnings verified. Signals dashboard inaccessible.",
+        "Scanner 22/22 ready, five flagged stocks; all completed 11 Dec bars, no new qualifying signal versus Sunday PM. No fresh price or institutional inference."
+      ]
+    },
+    {
       "id": "2026-12-13-pm",
       "asOf": "2026-12-13",
       "createdAt": "2026-12-13T13:53:15.009Z",
