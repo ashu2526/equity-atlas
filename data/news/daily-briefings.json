@@ -3,6 +3,248 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-15-pm",
+      "asOf": "2026-12-15",
+      "createdAt": "2026-12-15T13:55:38Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence",
+      "marketSession": "PM — Tuesday Indian close; 19:00 pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-01",
+        "end": "2026-12-15"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "US–India interim trade deal signed; bond yields ease as domestic institutions turn net sellers",
+      "executiveSummary": "Trade signing is a material change from prior negotiations; tariff implementation unknown. Indian yields ease and secondary cash data show foreign buying but domestic selling. Broad regime unconfirmed. https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/ https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms https://marketdly.com/india/",
+      "regime": {
+        "label": "Insufficient evidence; selective relief",
+        "change": "Trade signing and lower yields offset domestic cash selling",
+        "confidence": "Moderate on reported events; low on broad regime",
+        "marketConfirmation": "Reported flat/weak equity close; exact close conflicts; bond yield lower",
+        "contradictions": "Foreign buying versus domestic selling; lower yields versus elevated CPI",
+        "missingSignals": "Primary flows, completed Tuesday sector bars, credit spreads, earnings and official tariff text"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII cash",
+          "value": "Buy 16772.64; sell 15704.44; net +1068.20 INR crore",
+          "period": "15 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://marketdly.com/india/"
+        },
+        {
+          "name": "DII cash",
+          "value": "Buy 11557.60; sell 14033.55; net -2475.95 INR crore",
+          "period": "15 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://indmarket.in/fii-dii-activity"
+        },
+        {
+          "name": "Benchmark yield",
+          "value": "7.1934%; -6bp",
+          "period": "15 Dec",
+          "dataClass": "reported bond yield",
+          "source": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-15-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "India/US",
+          "title": "Interim trade agreement signed",
+          "whatHappened": "Reuters on 15 Dec reports signing on 14 Dec; final tariffs undisclosed.",
+          "whyItMatters": [
+            "Lower effective tariffs could improve export competitiveness.",
+            "Reduced uncertainty could support investment, but rules of origin determine benefits."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Textiles, seafood, pharma",
+          "proxies": "Ports, logistics",
+          "whatCouldChange": "Published tariff schedule and orders",
+          "caution": "Signing is not effective tariff reduction.",
+          "sources": [
+            "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/",
+            "https://upstox.com/news/market-news/stocks/markets-wrap-dec-15-nifty-50-sensex-end-flat-despite-buying-cues-in-pharma-auto-stocks-after-us-india-interim-trade-deal/article-205078/"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-15-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "India",
+          "title": "Bond yields ease",
+          "whatHappened": "15 Dec reported benchmark yield 7.1934%, down six bp, three-week low.",
+          "whyItMatters": [
+            "Lower sovereign yields can reduce marginal financing costs.",
+            "Bond portfolios may benefit from duration gains."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFCs",
+          "proxies": "Realty, housing materials",
+          "whatCouldChange": "Sustained yield decline and credit spreads",
+          "caution": "CPI above tolerance remains a constraint.",
+          "sources": [
+            "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-15-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Capital",
+          "geography": "India",
+          "title": "Foreign buying continues; domestic selling resumes",
+          "whatHappened": "15 Dec secondary reports FII +1068.20 and DII -2475.95 INR crore.",
+          "whyItMatters": [
+            "Combined net selling of 1407.75 crore contrasts with prior session buying.",
+            "Foreign buying alone cannot establish sector allocation."
+          ],
+          "smartMoney": "Secondary aggregate cash only; primary unverified",
+          "direct": "Liquid equities",
+          "proxies": "Brokers, exchanges",
+          "whatCouldChange": "Primary NSE and NSDL reconciliation",
+          "caution": "Conflicting provider reports excluded.",
+          "sources": [
+            "https://marketdly.com/india/",
+            "https://indmarket.in/fii-dii-activity",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-15-pm-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Energy/FX",
+          "geography": "India/global",
+          "title": "Oil and currency relief",
+          "whatHappened": "15 Dec reporting describes softer Brent and rupee up 0.2%.",
+          "whyItMatters": [
+            "Lower oil reduces import bill and fuel costs.",
+            "Stronger rupee reduces imported input costs but can reduce export translation."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, paints",
+          "proxies": "Tyres, chemicals",
+          "whatCouldChange": "Oil settlement and FX close",
+          "caution": "Record November goods deficit remains an offset.",
+          "sources": [
+            "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/",
+            "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-15-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Monetary policy",
+          "geography": "US/global",
+          "title": "January hike quote retreats",
+          "whatHappened": "15 Dec 10:56:42.159879 UTC YES 76.5c vs 80.5c on 14 Dec 16:02:18.263853 UTC; volume USD606370.37 liquidity USD428682.75.",
+          "whyItMatters": [
+            "Lower priced tightening risk could ease discount-rate pressure.",
+            "Actual Fed policy and dollar yields govern refinancing."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, NBFCs",
+          "proxies": "Data centre infrastructure",
+          "whatCouldChange": "Fed releases and Treasury yields",
+          "caution": "Betting quote is not policy or calibrated probability.",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Stored betting quote"
+        },
+        {
+          "id": "2026-12-15-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Geopolitics",
+          "geography": "Iran/global",
+          "title": "Airspace closure quote falls near deadline",
+          "whatHappened": "15 Dec same snapshot YES 0.7c vs 26.85c; volume USD221394.91 liquidity USD65192.43.",
+          "whyItMatters": [
+            "Reduced priced aviation disruption could lower perceived rerouting risk.",
+            "Physical shipping risk can remain independent of airspace."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines",
+          "proxies": "Insurance, shipping",
+          "whatCouldChange": "Actual airspace notices and vessel movements",
+          "caution": "Deadline decay and settlement rules may dominate; no de-escalation established.",
+          "sources": [
+            "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+          ],
+          "evidenceType": "Stored betting quote"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 14 Dec bars unchanged; IT rank 1 +6.51pp relative 3m, week -1.47%, month +6.28%, acceleration +2.34pp; verify AI earnings.",
+        "Private banks rank 2 +5.95pp relative, week +0.73%, month +6.88%, acceleration -1.42pp; deposit costs.",
+        "Pharma +4.59pp relative; verify tariff scope and pricing.",
+        "PSU banks: pension provisions unresolved.",
+        "NBFCs and realty: lower yields conditional relief; verify funding spreads.",
+        "Textiles and seafood: signed deal, effective tariffs unknown.",
+        "Airlines and paints: softer oil conditional relief; verify landed costs.",
+        "Tyres: verify rubber costs and margins."
+      ],
+      "cooling": [
+        "No fresh sector rank change since AM; 15 Dec 10:56:42 UTC refresh still 14 Dec index bars.",
+        "Scanner 22 ready, 3 flagged; Fortis 14 Dec stale, Apollo and TCS short/long conflict previously observed, volume 0.78x and 0.87x respectively; no new qualifying breakout asserted."
+      ],
+      "risks": [
+        "Tariff implementation",
+        "Inflation persistence",
+        "Oil reversal",
+        "FX and external deficit",
+        "Domestic cash selling",
+        "AI earnings and credit risk",
+        "Stale source pipelines"
+      ],
+      "whatChanged": [
+        "Trade deal signing reported after prior negotiation-only assessment.",
+        "DII net turns negative versus +812.33 crore on 14 Dec secondary data.",
+        "Fed hike YES falls 4pp; Iran airspace YES falls 26.15pp versus actual prior snapshot.",
+        "Bond yield falls six bp; sector bars unchanged."
+      ],
+      "tomorrowChecklist": [
+        "Retrieve official trade text and tariff schedule",
+        "Reconcile primary NSE gross/net and exact index close",
+        "Retrieve NSDL sector allocation, AMFI, CFTC and TIC primary tables",
+        "Refresh completed sector and company bars",
+        "Verify oil, FX, credit spreads and AI earnings",
+        "Repair news archive"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/",
+        "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
+        "https://marketdly.com/india/",
+        "https://indmarket.in/fii-dii-activity",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://upstox.com/news/market-news/stocks/markets-wrap-dec-15-nifty-50-sensex-end-flat-despite-buying-cues-in-pharma-auto-stocks-after-us-india-interim-trade-deal/article-205078/"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse stale since 9 Dec 13:18:10.979237 UTC; headline index -12.5 not current sentiment.",
+        "Sector generated 15 Dec 10:56:42.087758 UTC; Polymarket 10:56:42.159879 UTC; scanner 10:56:43.267905 UTC; evening refresh unconfirmed.",
+        "Flows/editorial dated 11 Nov; audit 9 Dec. No primary NSE, NSDL, AMFI, CFTC, TIC numbers verified; no new institutional stake, election, earnings or CDS event established. Conflicting PocketX cash/index data excluded. No flow archive changes.",
+        "Six themes include betting and price observations, not six independently verified news events. Dashboard rendering not verified."
+      ]
+    },
+    {
       "id": "2026-12-14-pm",
       "asOf": "2026-12-14",
       "createdAt": "2026-12-14T13:53:16Z",
