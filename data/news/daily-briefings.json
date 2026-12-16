@@ -3,6 +3,269 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-16-pm",
+      "asOf": "2026-12-16",
+      "createdAt": "2026-12-16T13:57:43.363Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "PM — completed 16 Dec India session; latest signals refresh 18:13 IST, 19:00 pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-02",
+        "end": "2026-12-16"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Rural credit stress hits PSU banks as pharma leadership strengthens and foreign cash buying fails to prevent broad decline",
+      "executiveSummary": "Nifty closes 25666.70, down 0.90%; 14 of 16 major sectors decline. Rural credit stress adds a new earnings risk beyond prior pension concerns. Pharma relative leadership accelerates; PSU banks fall from rank 3 to 9. Secondary combined-exchange cash data indicate foreign net buying and domestic selling, not a broad recovery. https://www.reuters.com/world/india/indian-shares-likely-open-subdued-lower-crude-oil-prices-support-2026-12-16/ https://www.reuters.com/world/india/rupee-set-hold-near-92-fading-oil-worries-edge-over-asian-peers-2026-12-16/ https://strota.in/fii-dii-data/2026-12-16 https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+      "regime": {
+        "label": "Broad session weakness with selective defensive leadership; structural regime insufficient evidence",
+        "change": "New rural credit stress and weaker breadth versus AM",
+        "confidence": "Moderate on prices and secondary reporting; low on structural flows",
+        "marketConfirmation": "Nifty -0.90%, PSU banks -3.8%, IT -2.7%; pharma relative +7.28pp",
+        "contradictions": "Reported foreign buying despite index decline; Fed betting quote falls despite hawkish commentary",
+        "missingSignals": "Primary NSE/NSDL, CFTC, TIC, global fund flows, issuer credit spreads and official waiver text"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty 50",
+          "value": "25666.70; -0.90%",
+          "period": "16 Dec close",
+          "dataClass": "repository price and Reuters",
+          "source": "https://www.reuters.com/world/india/indian-shares-likely-open-subdued-lower-crude-oil-prices-support-2026-12-16/"
+        },
+        {
+          "name": "FII combined",
+          "value": "buy 15165.96; sell 13181.55; net +1984.41 INR crore",
+          "period": "16 Dec",
+          "dataClass": "secondary provisional combined exchange cash",
+          "source": "https://strota.in/fii-dii-data/2026-12-16"
+        },
+        {
+          "name": "DII combined",
+          "value": "buy 16890.94; sell 17317.30; net -426.36 INR crore",
+          "period": "16 Dec",
+          "dataClass": "secondary provisional combined exchange cash",
+          "source": "https://strota.in/fii-dii-data/2026-12-16"
+        },
+        {
+          "name": "USD/INR",
+          "value": "92.09 vs 91.99",
+          "period": "16 Dec reported intraday",
+          "dataClass": "secondary FX",
+          "source": "https://www.reuters.com/world/india/rupee-set-hold-near-92-fading-oil-worries-edge-over-asian-peers-2026-12-16/"
+        },
+        {
+          "name": "Fed January hike YES",
+          "value": "76.5c vs 77.5c prior snapshot; 79.5c AM baseline; USD279668.11 volume24h; USD539608.15 liquidity",
+          "period": "16 Dec 12:43:06.827675 UTC vs 06:44:45.695603 UTC",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        },
+        {
+          "name": "AMFI equity subscriptions",
+          "value": "+6929 INR crore",
+          "period": "Nov 2026; carried from AM",
+          "dataClass": "prior report primary evidence not re-retrieved",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-16-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Rural credit stress",
+          "geography": "India",
+          "title": "Maharashtra waiver and microfinance deterioration",
+          "whatHappened": "16 Dec Reuters reports drought-relief farm loan waiver and CreditAccess Grameen weak momentum/asset quality; PSU banks fell 3.8%.",
+          "whyItMatters": [
+            "Repayment discipline may deteriorate beyond eligible borrowers.",
+            "Higher credit costs and slower origination can reduce ROA."
+          ],
+          "smartMoney": "Not measured; no sector or issuer buyer attribution",
+          "direct": "PSU banks, microfinance",
+          "proxies": "Rural autos, consumer lenders",
+          "whatCouldChange": "Collection efficiency, PAR30, provisions and actual waiver eligibility",
+          "caution": "Waiver is not automatic cancellation of all microfinance loans.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-likely-open-subdued-lower-crude-oil-prices-support-2026-12-16/"
+          ],
+          "evidenceType": "Secondary reporting; primary event record not independently retrieved"
+        },
+        {
+          "id": "2026-12-16-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Global rates/FX",
+          "geography": "US/India",
+          "title": "Dollar strengthens on hawkish Fed remarks",
+          "whatHappened": "16 Dec Reuters reports Williams indicated further tightening may be needed; dollar index 106.2, INR 92.09 versus 91.99.",
+          "whyItMatters": [
+            "Dollar debt servicing and imported costs rise.",
+            "Export translation may improve but higher discount rates and weaker demand offset."
+          ],
+          "smartMoney": "Not measured; no sector or issuer buyer attribution",
+          "direct": "IT, importers, NBFCs",
+          "proxies": "Airlines, chemicals",
+          "whatCouldChange": "US yields, INR close and official speech",
+          "caution": "Intraday FX is not settlement; policy comments are not enacted hikes.",
+          "sources": [
+            "https://www.reuters.com/world/india/rupee-set-hold-near-92-fading-oil-worries-edge-over-asian-peers-2026-12-16/"
+          ],
+          "evidenceType": "Secondary reporting; primary event record not independently retrieved"
+        },
+        {
+          "id": "2026-12-16-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "AI risk",
+          "geography": "Japan/Korea/India",
+          "title": "Asian technology selloff spreads",
+          "whatHappened": "16 Dec Nikkei and KOSPI fell over 2% in reported trading; Indian IT fell 2.7%.",
+          "whyItMatters": [
+            "AI capex return concerns can compress technology multiples.",
+            "Client budget restraint may affect Indian services revenue and data centre suppliers."
+          ],
+          "smartMoney": "Not measured; no sector or issuer buyer attribution",
+          "direct": "IT, semiconductors",
+          "proxies": "Power equipment, data centres",
+          "whatCouldChange": "Order conversion, capex cash flow, earnings revisions",
+          "caution": "Price declines alone do not establish cancelled orders.",
+          "sources": [
+            "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl"
+          ],
+          "evidenceType": "Secondary reporting; primary event record not independently retrieved"
+        },
+        {
+          "id": "2026-12-16-pm-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Monetary policy",
+          "geography": "Indonesia",
+          "title": "Indonesia raises rates to support rupiah",
+          "whatHappened": "16 Dec Reuters reports surprise central bank hike; exact size not independently retrieved.",
+          "whyItMatters": [
+            "Currency defence can raise domestic funding costs.",
+            "Regional rate divergence may alter relative carry and capital allocation."
+          ],
+          "smartMoney": "Not measured; no sector or issuer buyer attribution",
+          "direct": "Indonesian banks, consumer",
+          "proxies": "Indian exporters competing in Asia",
+          "whatCouldChange": "Official decision, rupiah and local bond yields",
+          "caution": "No country flow inferred from policy.",
+          "sources": [
+            "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/"
+          ],
+          "evidenceType": "Secondary reporting; primary event record not independently retrieved"
+        },
+        {
+          "id": "2026-12-16-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Commodities",
+          "geography": "Global/India",
+          "title": "Gold declines amid rate expectations",
+          "whatHappened": "16 Dec spot gold reported at USD3686.46/oz at 0130 GMT, down 0.5%.",
+          "whyItMatters": [
+            "Higher real yields can reduce bullion demand.",
+            "Lower gold import prices may ease Indian import bill, subject to INR and volumes."
+          ],
+          "smartMoney": "Not measured; no sector or issuer buyer attribution",
+          "direct": "Jewellery, gold lenders",
+          "proxies": "Retail consumption",
+          "whatCouldChange": "Gold settlement, INR, import volumes and collateral LTV",
+          "caution": "Intraday quote and price move are not ETF redemptions.",
+          "sources": [
+            "https://bfsi.economictimes.indiatimes.com/articles/gold-slips-on-fed-rate-hike-bets/136776343"
+          ],
+          "evidenceType": "Secondary reporting; primary event record not independently retrieved"
+        },
+        {
+          "id": "2026-12-16-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Corporate credit",
+          "geography": "India",
+          "title": "Jio Credit accepts long-duration bond bids",
+          "whatHappened": "15 Dec Reuters reports INR12.72bn 10-year bonds at 8.85% coupon; carry-forward credit event not new today.",
+          "whyItMatters": [
+            "Long-term funding can reduce refinancing concentration.",
+            "Coupon is a funding-cost reference, not issuer CDS or market-wide spread."
+          ],
+          "smartMoney": "Not measured; no sector or issuer buyer attribution",
+          "direct": "NBFCs",
+          "proxies": "Housing and consumer credit",
+          "whatCouldChange": "Final allotment, comparable sovereign yield and issue spread",
+          "caution": "Banker report not final filing; no buyer identities.",
+          "sources": [
+            "https://bfsi.economictimes.indiatimes.com/articles/india-new-issue-jio-credit-accepts-bids-for-10-year-bonds-bankers-say/136745984"
+          ],
+          "evidenceType": "Secondary reporting; primary event record not independently retrieved"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: Pharma rank 1 +7.28pp relative vs +6.33 AM; week +1.37%, month +9.64%, 3m +17.83%, acceleration +0.65pp vs -2.05; check generic pricing and tariffs.",
+        "Private banks rank 2 +5.31pp vs +5.67; week -0.29%, month +4.52%, 3m +15.86%, acceleration -4.66; check rural exposure and deposit costs.",
+        "PSU banks rank 9 from 3; +1.00pp vs +5.53; week -5.79%, month -0.79%, 3m +11.55%, acceleration -15.74; verify credit costs and pension provisions.",
+        "IT rank 6 from 8; +2.73pp vs +2.56; week -6.24%, month +3.16%, 3m +13.28%, acceleration +3.11; relative rank improvement masks absolute weakness; verify bookings.",
+        "Healthcare rank 4 +4.88pp vs +3.66; week +1.49%, month +9.42%, 3m +15.43%, acceleration -0.04; verify occupancy.",
+        "Realty rank 3 +4.94pp; acceleration -5.55; funding costs and bookings.",
+        "Auto -4.43pp relative; rural demand and tyre costs conditional.",
+        "Metals -19.12pp relative; month -6.51%; recovery unproven; China demand.",
+        "Oil and gas -10.27pp; cheaper crude conditional relief for airlines/paints; check freight and INR.",
+        "Fed exact contract: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 76.5c, -1pp vs immediate stored snapshot, -3pp vs AM baseline. Betting not equity flow. https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      ],
+      "cooling": [
+        "PSU banks and financials momentum deteriorates; pharma acceleration turns positive. Benchmark week -1.14%, month +1.49%, 3m +10.55%, acceleration -7.78pp.",
+        "No fresh qualifying technical breakout: Rainbow and Fortis bars 15 Dec stale; Apollo 446.60, volume 0.77x, 200DMA slope -1.52%; TCS 2562.10, volume 1.11x, slope -1.60%, close location zero. Both existing countertrend flags, not new breaks. Verify exchange bars and earnings."
+      ],
+      "risks": [
+        "Rural repayment contagion",
+        "US tightening and USD strength",
+        "AI capex monetization",
+        "Shipping disruption and landed fuel costs",
+        "Domestic liquidity weakness",
+        "Unimplemented tariff schedules",
+        "Stale news archive"
+      ],
+      "whatChanged": [
+        "Pharma acceleration positive; PSU banks rank 3 to 9; broad decline despite reported foreign buying.",
+        "Maharashtra waiver and microfinance stress add new credit-cost channel.",
+        "Fed quote falls 3pp versus AM baseline despite hawkish remarks.",
+        "Completed 16 Dec sector bars available; no new qualifying technical alert."
+      ],
+      "tomorrowChecklist": [
+        "Obtain official Maharashtra waiver and CreditAccess filing; check collection efficiency and provisions.",
+        "Reconcile NSE both scopes and NSDL fortnight, CFTC and TIC country records.",
+        "Verify AMFI monthly data and global subscriptions; do not equate AUM with flows.",
+        "Check official Fed/Indonesia decisions, USD/INR and credit spreads.",
+        "Check tariff implementation, shipping notices and crude settlement.",
+        "Restore news pipeline and refresh stale company bars."
+      ],
+      "sources": [
+        "https://www.reuters.com/world/india/indian-shares-likely-open-subdued-lower-crude-oil-prices-support-2026-12-16/",
+        "https://www.reuters.com/world/india/rupee-set-hold-near-92-fading-oil-worries-edge-over-asian-peers-2026-12-16/",
+        "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
+        "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/",
+        "https://bfsi.economictimes.indiatimes.com/articles/gold-slips-on-fed-rate-hike-bets/136776343",
+        "https://bfsi.economictimes.indiatimes.com/articles/india-new-issue-jio-credit-accepts-bids-for-10-year-bonds-bankers-say/136745984",
+        "https://strota.in/fii-dii-data/2026-12-16",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://www.pocketx.in/market-insights"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse stale since 9 Dec 13:18:10.979237 UTC; headline index -12.5 not current sentiment. Flows/editorial 11 Nov; audit 9 Dec; no audit due.",
+        "Sector 16 Dec 12:43:06.762483 UTC; Polymarket/history 12:43:06.827675 UTC; scanner 12:43:13.370761 UTC; 19:00 pipeline completion unconfirmed.",
+        "NSE primary page has no numeric rows; Strota current combined figures unconfirmed by Moneycontrol (through 15 Dec); PocketX labels prior-day numbers as today and excluded. NSE-only current figures unavailable. NSDL, CFTC, TIC, global fund flows, institutional stakes and issuer CDS unavailable. No flows file change.",
+        "Six themes include one prior-day credit event; no fresh verified election, tariff implementation, geopolitical event or primary earnings filing. Dashboard rendering not checked."
+      ]
+    },
+    {
       "id": "2026-12-16-am",
       "asOf": "2026-12-16",
       "createdAt": "2026-12-16T01:58:13Z",
