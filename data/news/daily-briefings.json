@@ -3,6 +3,315 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-16-am",
+      "asOf": "2026-12-16",
+      "createdAt": "2026-12-16T01:58:13Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for broad regime",
+      "marketSession": "AM — overnight US close and completed 15 Dec India session; 07:00 pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-02",
+        "end": "2026-12-16"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Pharma displaces IT in relative leadership as US equities fall, oil hits four-month low and Fed hike pricing rebounds",
+      "executiveSummary": "New completed Indian sector bars show pharma rank 1 and IT rank 8; overnight US equities fall despite Oracle guidance. Oil decline is both import-cost relief and a demand warning. AMFI confirms weak November equity subscriptions despite positive AUM. Cash data discrepancies are substantially explained by exchange scope, not necessarily erroneous data. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/ https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/ https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json https://compoundingai.in/fii-dii-data/2026-12-15",
+      "regime": {
+        "label": "Selective defensive leadership; insufficient evidence for broad regime",
+        "change": "Prior selective relief now faces US equity weakness and pharma leadership replacing IT",
+        "confidence": "Moderate on reported prices and AMFI; low on structural rotation",
+        "marketConfirmation": "Nifty 25900.60 (-0.12%); S&P 500 -1.30%; pharma +6.33pp relative 3m",
+        "contradictions": "Oracle guidance improves while US equities fall; oil relief versus demand weakness; IT monthly acceleration positive despite rank decline",
+        "missingSignals": "Primary NSE/NSDL cash and sector rows, CFTC, TIC, issuer credit, official trade text"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty 50",
+          "value": "25900.60; -0.12%",
+          "period": "15 Dec close",
+          "dataClass": "repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Brent / WTI",
+          "value": "83.17 / 76.08 USD/bbl",
+          "period": "15 Dec settlement",
+          "dataClass": "reported price",
+          "source": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+        },
+        {
+          "name": "FII combined exchanges",
+          "value": "buy 16772.64; sell 15704.44; net +1068.20 INR crore",
+          "period": "15 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://pivoq.in/market/fii-dii"
+        },
+        {
+          "name": "DII combined exchanges",
+          "value": "buy 11557.60; sell 14033.55; net -2475.95 INR crore",
+          "period": "15 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://pivoq.in/market/fii-dii"
+        },
+        {
+          "name": "FII NSE only",
+          "value": "buy 15589.87; sell 14699.84; net +890.03 INR crore",
+          "period": "15 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://hypernextsolutions.com/dii-fii/history/2026/12"
+        },
+        {
+          "name": "DII NSE only",
+          "value": "buy 10327.02; sell 12318.56; net -1991.54 INR crore",
+          "period": "15 Dec",
+          "dataClass": "secondary provisional cash",
+          "source": "https://hypernextsolutions.com/dii-fii/history/2026/12"
+        },
+        {
+          "name": "Equity MF subscriptions",
+          "value": "+6929 INR crore",
+          "period": "Nov 2026",
+          "dataClass": "AMFI primary net subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Financial services / metals FPI",
+          "value": "+40216 / -4446 INR crore",
+          "period": "16–30 Nov",
+          "dataClass": "secondary NSDL-derived sector allocation; primary unverified",
+          "source": "https://compoundingai.in/fii-dii-data/2026-12-15"
+        },
+        {
+          "name": "January Fed hike YES",
+          "value": "79.5c vs 76.5c; volume USD263135.41; liquidity USD445135.77",
+          "period": "15 Dec 20:41:15.204935 UTC vs 10:56:42.159879 UTC",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-16-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Global risk",
+          "geography": "US/global",
+          "title": "US equities decline despite AI earnings relief",
+          "whatHappened": "15 Dec US close: Dow -1.62%, S&P -1.30%, Nasdaq -0.87%; S&P down 6.1% in December.",
+          "whyItMatters": [
+            "Lower risk appetite can raise equity risk premiums for Indian exporters.",
+            "Treasury demand can lower sovereign yields without improving corporate credit."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, financials",
+          "proxies": "NBFCs, capital-market infrastructure",
+          "whatCouldChange": "Breadth, credit spreads and US yields",
+          "caution": "One session does not establish structural outflows.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-16-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Energy",
+          "geography": "Global/India",
+          "title": "Crude reaches four-month low",
+          "whatHappened": "15 Dec Brent 83.17 and WTI 76.08 USD/bbl; demand concerns outweighed shipping risks.",
+          "whyItMatters": [
+            "Lower landed fuel costs can support importer margins and external balances.",
+            "Demand weakness can reduce export orders and upstream earnings."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, upstream oil",
+          "proxies": "Paints, tyres, chemicals",
+          "whatCouldChange": "Inventories, landed crude and freight costs",
+          "caution": "Supply disruption or FX depreciation can offset relief.",
+          "sources": [
+            "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-16-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "AI capex",
+          "geography": "US/India",
+          "title": "Oracle guidance and contracts contrast with chip weakness",
+          "whatHappened": "15 Dec Reuters reports Oracle revenue outlook above expectations and USD42bn new hyperscaler contracts; Nvidia fell 3.6% amid reported China shipment suspension.",
+          "whyItMatters": [
+            "Contract commitments support infrastructure demand but not immediate cash generation.",
+            "Export restrictions and financing costs can reduce chip sales and project returns."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, semiconductors",
+          "proxies": "Power equipment, data centres",
+          "whatCouldChange": "Cash conversion, capex and official export rules",
+          "caution": "Contracts are not realized revenue; primary filing not retrieved.",
+          "sources": [
+            "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-16-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Rates/FX",
+          "geography": "US/Japan/Europe/India",
+          "title": "US producer prices soften while dollar strengthens",
+          "whatHappened": "15 Dec reporting: November US PPI -0.1%; Treasury yields eased; yen reached 162 per dollar.",
+          "whyItMatters": [
+            "Lower producer inflation can ease discount-rate pressure.",
+            "Dollar strength can raise imported costs and dollar debt servicing in emerging markets."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFCs, exporters",
+          "proxies": "Realty, autos",
+          "whatCouldChange": "Official PPI, Treasury curve, USD/INR",
+          "caution": "Safe-haven bond buying does not prove easing policy.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-16-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Geopolitics",
+          "geography": "Middle East/global",
+          "title": "Shipping disruption reports persist despite cheaper oil",
+          "whatHappened": "15 Dec Reuters reports maritime security incidents in the Middle East.",
+          "whyItMatters": [
+            "Insurance and rerouting costs may rise even when crude falls.",
+            "Delayed deliveries can raise working capital and input costs."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Shipping, airlines",
+          "proxies": "Insurance, chemicals",
+          "whatCouldChange": "Freight rates and official maritime notices",
+          "caution": "No broad de-escalation inferred from oil or expiring betting contracts.",
+          "sources": [
+            "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/"
+          ],
+          "evidenceType": "Secondary reporting"
+        },
+        {
+          "id": "2026-12-16-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Capital",
+          "geography": "India",
+          "title": "AMFI confirms weak November subscriptions",
+          "whatHappened": "November AMFI report: equity scheme net inflow INR6929 crore; secondary comparison October INR32993.62 crore.",
+          "whyItMatters": [
+            "Subscriptions fell about 79% despite rising equity AUM.",
+            "AMFI reports mutual funds net sold equities in November, illustrating subscriptions versus actual trading."
+          ],
+          "smartMoney": "AMFI November equity scheme subscriptions +6929 crore; small-cap +5258, mid-cap +3801, flexi-cap +3122 crore; MF equity investment -25888 crore in AMFI compilation.",
+          "direct": "Asset managers, brokers",
+          "proxies": "Small/mid-cap liquidity",
+          "whatCouldChange": "December subscriptions and actual cash purchases",
+          "caution": "Monthly lag; AUM gains are not inflows.",
+          "sources": [
+            "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+            "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november"
+          ],
+          "evidenceType": "Primary AMFI and secondary comparison"
+        },
+        {
+          "id": "2026-12-16-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Valuation",
+          "geography": "US/global",
+          "title": "Brokerage targets revised lower",
+          "whatHappened": "15 Dec Reuters reports JPMorgan and Jefferies lowered S&P targets.",
+          "whyItMatters": [
+            "Lower expected returns may constrain valuation multiples.",
+            "Reduced risk budgets could affect emerging-market allocations."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Global equities",
+          "proxies": "Indian IT, brokers",
+          "whatCouldChange": "Actual earnings revisions and fund flows",
+          "caution": "Analyst targets are opinions, not observed capital movements.",
+          "sources": [
+            "https://www.reuters.com/business/jefferies-cuts-2027-sp-500-target-market-risks-mount-2026-12-15/"
+          ],
+          "evidenceType": "Secondary reporting"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: Pharma rank 1 from behind IT; +6.33pp relative vs +4.59 prior, week +2.29%, month +8.63%, 3m +18.36%, acceleration -2.05pp; check generic pricing and effective tariffs.",
+        "Private banks rank 2 +5.67pp vs +5.95, week +0.41%, month +6.28%, 3m +17.70%, acceleration -1.94pp; check deposit costs.",
+        "IT rank 8 from 1, relative +2.56pp vs +6.51, week -2.28%, month +6.06%, 3m +14.59%, acceleration +6.04pp; Oracle guidance versus weak chip prices; verify client budgets.",
+        "Healthcare rank 5 +3.66pp relative, week +2.10%, month +9.42%; hospital occupancy and margins; Rainbow divergence.",
+        "PSU banks rank 3 +5.53pp, acceleration -10.78pp; pension liability check.",
+        "Realty rank 4 +5.17pp, acceleration -7.95pp; verify funding spreads.",
+        "Metals rank 19 -20.15pp, month -7.97%; China demand and realized prices.",
+        "Auto rank 12 -3.99pp, week +1.77%; verify volumes and component tariffs.",
+        "Oil & gas rank 15 -9.43pp; airlines/paints/tyres conditional input relief; check landed costs.",
+        "Fed exact contract: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 79.5c vs 76.5c (+3pp) at stored timestamps above; betting not institutional flow. https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      ],
+      "cooling": [
+        "Pharma leads but monthly acceleration remains negative; IT relative rank falls despite positive acceleration. Benchmark 3m +12.03%, week -0.13%, month +3.01%, acceleration -5.62pp.",
+        "Rainbow 15 Dec new scanner 200-DMA loss watch (1333.63), volume 1.70x, CMF -0.338, 20d return +1.75%, 60d -11.82%; healthcare index leads while stock diverges. Confirm exchange bars, occupancy/ARPOB and margins; reclaim 200-DMA and CMF normalization invalidate. Not institutional flow. Apollo, TCS, Fortis bars 14 Dec excluded as stale."
+      ],
+      "risks": [
+        "US equity drawdown",
+        "Dollar strength",
+        "Shipping disruption",
+        "Oil demand weakness",
+        "AI capex cash conversion",
+        "Domestic subscription slowdown",
+        "Unimplemented tariff schedules",
+        "Stale news pipeline"
+      ],
+      "whatChanged": [
+        "Pharma rank 1, IT rank 8 versus prior rank 1; completed 15 Dec bars now available.",
+        "Fed hike quote rebounds 3pp versus actual prior snapshot.",
+        "Overnight US selloff despite Oracle guidance; crude settlement four-month low.",
+        "AMFI primary monthly subscriptions retrieved; exchange scope explains much of secondary cash discrepancy."
+      ],
+      "tomorrowChecklist": [
+        "Check official trade tariff schedules and corporate orders",
+        "Reconcile primary NSE both scopes and NSDL sector rows",
+        "Check CFTC positioning and TIC country transactions, global fund flows",
+        "Check Rainbow exchange bars and filings; refresh stale names",
+        "Check oil inventories, maritime notices, credit spreads and USD/INR",
+        "Restore news archive and confirm morning pipeline"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
+        "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://pivoq.in/market/fii-dii",
+        "https://compoundingai.in/fii-dii-data/2026-12-15",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.reuters.com/business/jefferies-cuts-2027-sp-500-target-market-risks-mount-2026-12-15/",
+        "https://cafemutual.com/news/industry/39532-amfi-monthly-equity-mutual-fund-inflows-plunge-79-to-rs-6929-crore-in-november",
+        "https://hypernextsolutions.com/dii-fii/history/2026/12"
+      ],
+      "limitations": [
+        "News articles/ranked/scans/pulse stale since 9 Dec 13:18:10.979237 UTC; headline index -12.5 not current sentiment. Flows/editorial 11 Nov; last audit 9 Dec; no audit due today.",
+        "Sector refresh 15 Dec 20:41:15.142005 UTC; Polymarket/history 20:41:15.204935 UTC; scanner 20:41:22.524547 UTC. 07:00 IST pipeline not confirmed.",
+        "Primary NSE page retrieved but numeric rows absent; NSDL sector numbers secondary only. CFTC, TIC, global fund flows, institutional stakes, issuer CDS, election outcomes and official corporate filings not independently verified. No flow archive change.",
+        "Dashboard access failed; live rendering unverified. News stories use secondary reporting except AMFI; some share underlying Reuters reporting."
+      ]
+    },
+    {
       "id": "2026-12-15-pm",
       "asOf": "2026-12-15",
       "createdAt": "2026-12-15T13:55:38Z",
