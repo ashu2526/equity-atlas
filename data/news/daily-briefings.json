@@ -3,6 +3,277 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-17-pm",
+      "asOf": "2026-12-17",
+      "createdAt": "2026-12-17T13:55:14Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — 17 Dec close; evening pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-03",
+        "end": "2026-12-17"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "EU–India FTA signature confirmed; oil and rupee pressure persist as pharma outperforms IT",
+      "executiveSummary": "Official EU and India records confirm 16 Dec FTA signature, not entry into force. Nifty nearly flat on 17 Dec with improving sector breadth but IT weakness and higher oil. RBI liquidity intervention reported. Latest cash flow remains 16 Dec; structural regime insufficient evidence. https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023 https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350736&lang=1&reg=3 https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/ https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/ https://in.marketscreener.com/news/rupee-set-to-retreat-on-fed-driven-dollar-rally-higher-oil-ce7850dcdf8cfe26",
+      "regime": {
+        "label": "Selective defensive leadership; insufficient evidence for broad risk-on",
+        "change": "Breadth improves from 2/16 to 11/16 advancing; trade signature now verified",
+        "confidence": "Moderate on official trade and reported prices; low on flows",
+        "marketConfirmation": "Nifty -0.03%, pharma +1.4%, IT -2.1%, INR 92.2925",
+        "contradictions": "Improved breadth despite oil and FX stress; US tech rebound did not lift Indian IT",
+        "missingSignals": "17 Dec cash, sector bars, primary NSDL/AMFI/CFTC/TIC, credit spreads"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty",
+          "value": "25660.25 (-0.03%)",
+          "period": "17 Dec close",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/"
+        },
+        {
+          "name": "USD/INR",
+          "value": "92.2925",
+          "period": "17 Dec close",
+          "dataClass": "secondary FX",
+          "source": "https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/"
+        },
+        {
+          "name": "Brent",
+          "value": "USD87.40",
+          "period": "17 Dec reported intraday",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 15165.96 sell 13181.55 net +1984.41 INR crore",
+          "period": "16 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://upstox.com/fii-dii-data/"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 16890.94 sell 17317.30 net -426.36 INR crore",
+          "period": "16 Dec",
+          "dataClass": "secondary cash",
+          "source": "https://upstox.com/fii-dii-data/"
+        },
+        {
+          "name": "FII index futures",
+          "value": "net -95753 contracts vs -86881 on 15 Dec",
+          "period": "16 Dec",
+          "dataClass": "broker positioning",
+          "source": "https://www.sbisecurities.in/fileserver/research/reports/Daily%20Market%20Mirror%20%2017-12-2026.pdf"
+        },
+        {
+          "name": "Fed hike YES",
+          "value": "78.5 cents unchanged; volume24h USD214620.61 liquidity USD1161733.67",
+          "period": "17 Dec 07:33:34.074249 UTC vs 16 Dec 21:53:28.614472 UTC",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-17-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "India/EU",
+          "title": "EU FTA signed, implementation pending",
+          "whatHappened": "16 Dec signature confirmed by EU treaty register and 17 Dec PIB; over 99% of Indian exports covered by liberalisation per joint statement.",
+          "whyItMatters": [
+            "Tariff reductions could improve exporter landed competitiveness.",
+            "European import competition could compress domestic protected margins."
+          ],
+          "smartMoney": "Not measured at event or sector level",
+          "direct": "Textiles, machinery, pharma, IT",
+          "proxies": "Logistics, testing, packaging",
+          "whatCouldChange": "Ratification, provisional application notifications and product schedules",
+          "caution": "Signature is not effective tariff reduction; rules of origin matter.",
+          "sources": [
+            "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023",
+            "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350736&lang=1&reg=3"
+          ],
+          "evidenceType": "Primary official"
+        },
+        {
+          "id": "2026-12-17-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Energy",
+          "geography": "Gulf/India",
+          "title": "Oil shock persists",
+          "whatHappened": "17 Dec Reuters reports Brent $87.40, up about 5% in two days; tanker disruption reports persist.",
+          "whyItMatters": [
+            "Higher import bill pressures INR and inflation.",
+            "Fuel and petrochemical costs can compress margins."
+          ],
+          "smartMoney": "Not measured at event or sector level",
+          "direct": "Airlines, refiners, paints",
+          "proxies": "Tyres, fertilisers, logistics",
+          "whatCouldChange": "Physical shipments, insurance and landed crude",
+          "caution": "Specific Iranian tanker-fire claim not independently verified; oil may reverse.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/",
+            "https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-17-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "FX/rates",
+          "geography": "US/India",
+          "title": "Rupee closes weaker",
+          "whatHappened": "17 Dec INR 92.2925/USD, down 0.2%; Reuters reports January Fed hike futures pricing 80.4%.",
+          "whyItMatters": [
+            "Dollar liabilities and imports become more costly.",
+            "Higher discount rates may offset exporter translation gains."
+          ],
+          "smartMoney": "Not measured at event or sector level",
+          "direct": "NBFC, IT, importers",
+          "proxies": "Realty, autos",
+          "whatCouldChange": "Official Fed releases, INR and funding spreads",
+          "caution": "Futures pricing is not policy; hedges can offset FX.",
+          "sources": [
+            "https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-17-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Liquidity",
+          "geography": "India",
+          "title": "RBI cash infusion",
+          "whatHappened": "17 Dec Reuters reports fourth longer-duration liquidity injection in ten days as overnight rates approach corridor ceiling.",
+          "whyItMatters": [
+            "Liquidity can reduce short-term funding friction.",
+            "Repeated injections may signal tight banking liquidity despite support."
+          ],
+          "smartMoney": "Not measured at event or sector level",
+          "direct": "Banks, NBFC",
+          "proxies": "Housing finance",
+          "whatCouldChange": "RBI auction result, WACR and CD spreads",
+          "caution": "Amount unavailable; liquidity operation is not a policy rate cut.",
+          "sources": [
+            "https://in.marketscreener.com/news/rupee-set-to-retreat-on-fed-driven-dollar-rally-higher-oil-ce7850dcdf8cfe26"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-17-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Equity breadth",
+          "geography": "India",
+          "title": "Flat close masks sector divergence",
+          "whatHappened": "17 Dec Reuters Nifty 25660.25 (-0.03%), Sensex 83586.55 (+0.06%), 11/16 sectors rise; pharma +1.4%, IT -2.1%.",
+          "whyItMatters": [
+            "Defensive relative strength may reflect earnings resilience.",
+            "IT weakness despite overnight US tech rebound challenges global read-through."
+          ],
+          "smartMoney": "Not measured at event or sector level",
+          "direct": "Pharma, IT",
+          "proxies": "Hospitals, technology vendors",
+          "whatCouldChange": "Completed sector bars, bookings, earnings revisions",
+          "caution": "Price moves do not identify buyers; preliminary Upstox close differs.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/"
+          ],
+          "evidenceType": "Secondary closing report"
+        },
+        {
+          "id": "2026-12-17-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Monetary policy",
+          "geography": "UK/Europe",
+          "title": "BoE hold reported; ECB decision unconfirmed",
+          "whatHappened": "17 Dec reporting indicates BoE held rates; ECB hike expected, not verified as enacted at cutoff.",
+          "whyItMatters": [
+            "Rate divergence changes sterling and euro translation.",
+            "Financing conditions affect European demand and Indian export orders."
+          ],
+          "smartMoney": "Not measured at event or sector level",
+          "direct": "Exporters, IT",
+          "proxies": "Auto components, chemicals",
+          "whatCouldChange": "Official central bank decisions and FX",
+          "caution": "Do not treat anticipated ECB move as fact.",
+          "sources": [
+            "https://www.globalbankingandfinance.com/tech-bounce-lifts-stocks-ahead-ecb-boe-rate-decisions/"
+          ],
+          "evidenceType": "Secondary; primary pending"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 16 Dec bars unchanged; pharma rank 1 relative +7.28pp, week +1.37%, month +9.64%, 3m +17.83%, acceleration +0.65pp; verify generic pricing.",
+        "Private banks rank 2 relative +5.31pp, week -0.29%, month +4.52%, 3m +15.86%, acceleration -4.66pp; verify deposit costs.",
+        "IT relative +2.73pp, week -6.24%, month +3.16%, 3m +13.28%, acceleration +3.11pp; 17 Dec decline contradicts recovery.",
+        "PSU banks relative +1pp, acceleration -15.74pp; rural credit provisions remain unresolved.",
+        "Textiles and machinery: FTA signature new confirmation; effective tariffs and orders needed.",
+        "Airlines and paints: crude/FX pressure; check hedges and pricing.",
+        "NBFC and realty: RBI liquidity relief conditional on funding spreads.",
+        "Healthcare relative +4.88pp; hospital occupancy and margins needed.",
+        "Fed exact YES: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 78.5c unchanged versus actual previous snapshot; betting not institutional flow. https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      ],
+      "cooling": [
+        "IT session weakness, PSU bank momentum, crude-cost relief.",
+        "Rainbow 16 Dec close 1326.1 below 200DMA 1334.17, volume 2.37x, CMF -0.22; prior distribution flag persists with higher volume but price recovered from 1299.20; not a new 17 Dec signal. Fortis 0.66x volume, Apollo 0.77x, TCS 1.08x; no fresh confirmed breakout asserted. Verify exchange bars, occupancy and margins; recovery above 200DMA and CMF normalisation invalidates Rainbow risk."
+      ],
+      "risks": [
+        "Oil shipping disruption",
+        "INR depreciation",
+        "Fed tightening",
+        "Rural credit losses",
+        "Trade implementation delays",
+        "AI earnings disappointment",
+        "Bank liquidity stress"
+      ],
+      "whatChanged": [
+        "Official EU FTA signature verified; implementation pending.",
+        "17 Dec breadth improves but IT falls and pharma rises.",
+        "RBI fourth liquidity infusion reported.",
+        "16 Dec index futures net shorts increase 8872 contracts despite cash buying; no 17 Dec flow verified.",
+        "Fed betting quote unchanged; no new sector bars."
+      ],
+      "tomorrowChecklist": [
+        "Check EU ratification and product schedules",
+        "Retrieve 17 Dec NSE cash and sector bars",
+        "Verify RBI auction amount and official BoE/ECB decisions",
+        "Check NSDL fortnight, AMFI, CFTC and TIC primary tables",
+        "Check physical Gulf shipments and crude",
+        "Refresh scanner and compare 17 Dec bars"
+      ],
+      "sources": [
+        "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350736&lang=1&reg=3",
+        "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/",
+        "https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/",
+        "https://in.marketscreener.com/news/rupee-set-to-retreat-on-fed-driven-dollar-rally-higher-oil-ce7850dcdf8cfe26",
+        "https://www.sbisecurities.in/fileserver/research/reports/Daily%20Market%20Mirror%20%2017-12-2026.pdf",
+        "https://upstox.com/fii-dii-data/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.globalbankingandfinance.com/tech-bounce-lifts-stocks-ahead-ecb-boe-rate-decisions/",
+        "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+        "https://www.nseindia.com/reports/fii-dii"
+      ],
+      "limitations": [
+        "News articles/ranked/scans/pulse stale 9 Dec 13:18:10.979237 UTC; flows/editorial 11 Nov; audit 9 Dec, next due 23 Dec.",
+        "Sector generated 17 Dec 07:33:33.996518 UTC, Polymarket 07:33:34.074249 UTC, scanner 07:33:37.561017 UTC; bars 16 Dec. Evening pipeline not confirmed.",
+        "17 Dec cash unavailable; conflicting PocketX values excluded as recycled prior sessions. Primary NSE/NSDL/AMFI/CFTC/TIC and institutional stakes unavailable; no new issuer CDS or election event verified. No flows changes.",
+        "Six themes include price and policy reporting, not six independently primary-verified events. Live dashboard not verified. AM entry absent; PM only upsert."
+      ]
+    },
+    {
       "id": "2026-12-16-pm",
       "asOf": "2026-12-16",
       "createdAt": "2026-12-16T13:57:43.363Z",
