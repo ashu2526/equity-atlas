@@ -3,6 +3,311 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-18-am",
+      "asOf": "2026-12-18",
+      "createdAt": "2026-12-18T01:50:09Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "AM — overnight 17 Dec global close and completed 17 Dec India session; 07:00 pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-04",
+        "end": "2026-12-18"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "ECB tightening confirmed; crude nears $90 and Micron warning qualifies US tech rally as Indian pharma leads",
+      "executiveSummary": "ECB hike and BoE hold now primary-confirmed. Brent settlement $89.66; Nasdaq +4.14% but Micron after-hours weakness qualifies AI optimism. Both Indian institutional groups reportedly bought on 17 Dec, while IT relative leadership deteriorates. October TIC sharply lower than September. https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/ https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/ https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/ https://strota.in/fii-dii-data/2026-12-17 https://home.treasury.gov/news/press-releases/sb0712/",
+      "regime": {
+        "label": "Selective defensive leadership; insufficient evidence for broad risk-on",
+        "change": "New completed sector bars, dual cash buying, official European decisions and higher oil settlement",
+        "confidence": "Moderate on official decisions and stored prices; low on structural flows",
+        "marketConfirmation": "Nifty 25660.25; pharma +7.23pp relative, IT +0.37pp; Nasdaq +4.14%",
+        "contradictions": "US tech rally vs Indian IT weakness and Micron warning; cash buying vs flat index; private bank relative gains but cooling momentum",
+        "missingSignals": "Primary NSE/NSDL, CFTC numeric positions, country TIC transactions, credit spreads, earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "ECB deposit rate",
+          "value": "2.75% (+25bp)",
+          "period": "effective 23 Dec",
+          "dataClass": "official policy",
+          "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        },
+        {
+          "name": "BoE Bank Rate",
+          "value": "4% hold, 5-4",
+          "period": "17 Dec release",
+          "dataClass": "official policy",
+          "source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+        },
+        {
+          "name": "Brent",
+          "value": "USD89.66",
+          "period": "17 Dec settlement",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+        },
+        {
+          "name": "Nasdaq",
+          "value": "+4.14%",
+          "period": "17 Dec close",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/"
+        },
+        {
+          "name": "FII cash",
+          "value": "buy 14220.80 sell 12748.14 net +1472.66 INR crore",
+          "period": "17 Dec",
+          "dataClass": "secondary provisional combined exchange",
+          "source": "https://strota.in/fii-dii-data/2026-12-17"
+        },
+        {
+          "name": "DII cash",
+          "value": "buy 15790.01 sell 14439.52 net +1350.49 INR crore",
+          "period": "17 Dec",
+          "dataClass": "secondary provisional combined exchange",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "AMFI equity subscriptions",
+          "value": "+6929 vs +32994 INR crore",
+          "period": "Nov vs Oct",
+          "dataClass": "primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf#page=5"
+        },
+        {
+          "name": "TIC total",
+          "value": "+19.1 vs +261 USD bn",
+          "period": "Oct vs Sep",
+          "dataClass": "primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712/"
+        },
+        {
+          "name": "TIC private/official",
+          "value": "+38.6/-19.5 USD bn",
+          "period": "Oct",
+          "dataClass": "primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712/"
+        },
+        {
+          "name": "Treasury holdings",
+          "value": "Japan 1094.0 vs 1063.1; UK 944.9 vs 985.8; China 558.7 vs 563.9 USD bn",
+          "period": "Oct vs Sep month end",
+          "dataClass": "primary holdings not transactions",
+          "source": "https://ticdata.treasury.gov/Publish/slt_table5.html?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "name": "Fed hike YES",
+          "value": "82.5c vs 78.5c; 24h volume USD686547.34; liquidity USD762479.52",
+          "period": "17 Dec 18:35:01.952332 UTC vs 07:33:34.074249 UTC",
+          "dataClass": "stored betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-18-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Energy",
+          "geography": "Gulf/India",
+          "title": "Crude settlement extends supply shock",
+          "whatHappened": "17 Dec Brent settled $89.66, WTI $81.51; Reuters reports renewed tanker disruption.",
+          "whyItMatters": [
+            "Higher landed crude raises import bill and FX demand.",
+            "Freight and insurance costs can compress margins even without physical shortages."
+          ],
+          "smartMoney": "Not measured at event/sector level",
+          "direct": "Airlines, paints, refiners",
+          "proxies": "Tyres, fertilisers, logistics",
+          "whatCouldChange": "Physical export volumes and landed prices",
+          "caution": "Short covering can amplify prices; exports continue; reversal in freight and oil invalidates.",
+          "sources": [
+            "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-18-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "Eurozone",
+          "title": "ECB hike now official",
+          "whatHappened": "17 Dec ECB raised rates 25bp, deposit rate 2.75% effective 23 Dec; 2027 inflation projection 3.1%.",
+          "whyItMatters": [
+            "Higher financing costs may weaken European discretionary demand.",
+            "Higher discount rates can offset export currency benefits."
+          ],
+          "smartMoney": "Not measured at event/sector level",
+          "direct": "IT, engineering exporters",
+          "proxies": "Auto components, chemicals",
+          "whatCouldChange": "Eurozone orders, EUR/INR, credit spreads",
+          "caution": "Further hikes not committed; stronger orders could offset.",
+          "sources": [
+            "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+          ],
+          "evidenceType": "Primary"
+        },
+        {
+          "id": "2026-12-18-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "AI/earnings",
+          "geography": "US/China",
+          "title": "Micron outlook challenges broad AI rally",
+          "whatHappened": "17 Dec Reuters reports $68bn revenue guidance +/- $1.5bn, $25bn packaging investment and >6% after-hours decline; HBM 2027 supply reportedly committed.",
+          "whyItMatters": [
+            "Packaging investment could increase equipment and power demand.",
+            "Export licensing and consumer weakness constrain NAND and device volumes."
+          ],
+          "smartMoney": "Not measured at event/sector level",
+          "direct": "Semiconductors, electronics",
+          "proxies": "Transformers, cooling, IT services",
+          "whatCouldChange": "Official earnings release, capex milestones and free cash flow",
+          "caution": "Capacity announcements are not realised orders; export rules not confirmed changed.",
+          "sources": [
+            "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-18-am-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Rates",
+          "geography": "UK",
+          "title": "BoE holds despite tightening expectations",
+          "whatHappened": "17 Dec official minutes: 5-4 hold at 4%; November CPI 3.6%.",
+          "whyItMatters": [
+            "Avoided immediate incremental borrowing cost.",
+            "Persistent inflation and split vote leave future funding pressure possible."
+          ],
+          "smartMoney": "Not measured at event/sector level",
+          "direct": "UK-facing IT and exporters",
+          "proxies": "Textiles, business services",
+          "whatCouldChange": "Wages, sterling, February decision",
+          "caution": "Hold is not easing; renewed energy inflation could reverse.",
+          "sources": [
+            "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+          ],
+          "evidenceType": "Primary"
+        },
+        {
+          "id": "2026-12-18-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Equities/FX",
+          "geography": "US/India",
+          "title": "US technology rally contrasts with Indian IT",
+          "whatHappened": "17 Dec Nasdaq +4.14% and Nvidia +11.7% reported; dollar retreats from recent high.",
+          "whyItMatters": [
+            "Improved risk appetite could reduce equity risk premiums.",
+            "Indian IT earnings depend on client budgets rather than semiconductor prices."
+          ],
+          "smartMoney": "Not measured at event/sector level",
+          "direct": "IT, electronics",
+          "proxies": "Data centre suppliers",
+          "whatCouldChange": "Indian IT relative breadth and bookings",
+          "caution": "Short covering or after-hours earnings reversal; no enacted chip export change verified.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+            "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-18-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Capital flows",
+          "geography": "US/global",
+          "title": "October TIC sharply weaker than September",
+          "whatHappened": "15 Dec release newly retrieved: October net TIC +$19.1bn vs September +$261bn; long-term US securities net foreign sales $29.1bn.",
+          "whyItMatters": [
+            "Lower foreign demand may increase marginal funding pressure.",
+            "Private and official flows diverge; aggregate inflows can coexist with securities sales."
+          ],
+          "smartMoney": "October aggregate TIC measured; country transactions unavailable",
+          "direct": "Global duration, banks",
+          "proxies": "Indian NBFC and realty",
+          "whatCouldChange": "November TIC due Jan 19; Treasury auctions and yields",
+          "caution": "Lagged October data cannot establish December positioning; holdings changes not transactions.",
+          "sources": [
+            "https://home.treasury.gov/news/press-releases/sb0712/",
+            "https://home.treasury.gov/news/press-releases/sb0693/",
+            "https://ticdata.treasury.gov/Publish/slt_table5.html?trk=article-ssr-frontend-pulse_little-text-block"
+          ],
+          "evidenceType": "Primary"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 17 Dec completed bars; Nifty 3m +10.27%, week -0.23%, month +1.07%, acceleration -8.61pp.",
+        "Pharma rank 1, relative +7.23pp vs +7.28; week +3.21%, month +10.92%, 3m +17.50%, acceleration +1.71pp vs +0.65; verify generic pricing.",
+        "Private banks rank 2 relative +6.58pp vs +5.31; week +0.91%, month +4.05%, 3m +16.85%, acceleration -6.10pp; deposit costs counterevidence.",
+        "Healthcare rank 3 vs 4, relative +4.83pp, week +3.39%, month +10.40%, 3m +15.10%, acceleration +0.52pp; occupancy and margins.",
+        "IT rank 9 vs 6, relative +0.37pp vs +2.73; week -6.48%, month +1.91%, 3m +10.64%, acceleration +2.76pp; US rally not earnings confirmation.",
+        "PSU banks rank 8, relative +2.10pp, week -5.16%, month -2.13%, 3m +12.37%, acceleration -19.32pp; rural credit provisions.",
+        "Realty rank 5 relative +3.25pp, acceleration -9.95pp; funding costs.",
+        "Metals rank 19 relative -20.13pp, month -7.50%, acceleration -10.77pp; China orders.",
+        "Airlines/paints/tyres: oil settlement higher; check hedges and landed inputs.",
+        "Electrical equipment: Micron packaging investment conditional on orders; verify project execution.",
+        "Exact YES: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 82.5c +4pp against actual prior stored snapshot. Betting not probability or institutional flows. https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      ],
+      "cooling": [
+        "IT relative leadership, PSU banks monthly momentum, realty and metals.",
+        "Scanner 22 ready, 3 flags all dated 16 Dec (Fortis, Apollo Tyres, TCS), excluded as stale. Rainbow flag absent in current scan; not enough to establish fresh reclaim without matched prior bars. No fresh qualifying breakout asserted."
+      ],
+      "risks": [
+        "Oil and freight escalation",
+        "INR depreciation",
+        "European and US tightening",
+        "AI capex monetisation",
+        "Rural credit provisions",
+        "Domestic liquidity stress",
+        "FTA implementation delays"
+      ],
+      "whatChanged": [
+        "ECB expected hike now official; BoE hold primary confirmed.",
+        "Brent settlement $89.66 vs prior intraday $87.40.",
+        "17 Dec FII and DII both net buyers, secondary sources agree; previous DII net selling reversed.",
+        "Pharma acceleration rises; IT relative return falls 2.36pp; healthcare rank improves.",
+        "Fed YES rises 4pp in actual stored snapshots.",
+        "October TIC primary data newly retrieved, not a new overnight event."
+      ],
+      "tomorrowChecklist": [
+        "Verify NSE cash primary and NSDL fortnightly allocation",
+        "Check physical Gulf exports and freight",
+        "Retrieve Micron primary filing and export-control rules",
+        "Check INR, WACR, sovereign yields and credit spreads",
+        "Check CFTC and TIC country transaction tables",
+        "Verify scanner exchange bars and news pipeline"
+      ],
+      "sources": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+        "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+        "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+        "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+        "https://home.treasury.gov/news/press-releases/sb0712/",
+        "https://ticdata.treasury.gov/Publish/slt_table5.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://strota.in/fii-dii-data/2026-12-17",
+        "https://www.indmoney.com/share-market-today/fii-dii-data",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf#page=5",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+      ],
+      "limitations": [
+        "News articles/ranked/scans/pulse stale 9 Dec 13:18:10.979237 UTC; flows/editorial 11 Nov; audit 9 Dec next due 23 Dec.",
+        "Sector generated 17 Dec 18:35:01.878064 UTC, Polymarket/history 18:35:01.952332 UTC, scanner 18:35:09.940200 UTC; morning pipeline not confirmed.",
+        "NSE primary numeric rows, NSDL fortnight, CFTC numeric positions, country TIC transactions, global fund subscriptions, institutional stakes and issuer CDS unavailable; no new election or enacted tariff verified. No flows changes.",
+        "TIC table cached versions differ in coverage; October holdings from October-dated version, not flow. Dashboard inaccessible. Micron primary filing not retrieved."
+      ]
+    },
+    {
       "id": "2026-12-17-pm",
       "asOf": "2026-12-17",
       "createdAt": "2026-12-17T13:55:14Z",
