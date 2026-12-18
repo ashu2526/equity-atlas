@@ -3,6 +3,301 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-18-pm",
+      "asOf": "2026-12-18",
+      "createdAt": "2026-12-18T13:53:28.200Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — 18 Dec India close; 19:00 pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-04",
+        "end": "2026-12-18"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "BOJ raises rates to 1.5%; India ends week lower despite Friday rebound, pharma leads as oil and AI risks persist",
+      "executiveSummary": "Japan tightening is the principal new policy event. Friday Nifty close 25728.55, weekly -0.8%; pharma +4.9% weekly versus IT -4.4%. Brent near $90 and mixed global equities temper recovery. Sun Pharma acquisition completion verified retrospectively. https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/ https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/ https://www.whitecase.com/news/press-release/white-case-advises-sun-pharma-successful-completion-us1175-billion-acquisition",
+      "regime": {
+        "label": "Selective defensive leadership; insufficient evidence for structural risk-on",
+        "change": "Japan joins European tightening; weekly India breadth weak despite Friday gains; no new sector bars",
+        "confidence": "Moderate on policy and reported prices; low on capital rotation",
+        "marketConfirmation": "Nifty Friday +0.27% calculated from prior close; 14 of 16 sectors down over week as reported",
+        "contradictions": "Friday rebound and pharma gains vs weekly broad weakness; yen weak despite hike",
+        "missingSignals": "18 Dec primary cash flows, NSDL, CFTC, credit spreads, fresh sector bars and earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "BOJ rate",
+          "value": "1.5% (from 1.25%), 7-2",
+          "period": "18 Dec",
+          "dataClass": "primary policy",
+          "source": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        },
+        {
+          "name": "Nifty",
+          "value": "25728.55; weekly -0.8%",
+          "period": "18 Dec close",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/"
+        },
+        {
+          "name": "Sensex",
+          "value": "83654.4; weekly -1.1%",
+          "period": "18 Dec close",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/"
+        },
+        {
+          "name": "Brent",
+          "value": "USD89.90 intraday",
+          "period": "18 Dec",
+          "dataClass": "secondary price",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+        },
+        {
+          "name": "USDINR",
+          "value": "92.27 at 11 IST; close unavailable",
+          "period": "18 Dec",
+          "dataClass": "secondary intraday price",
+          "source": "https://in.marketscreener.com/news/oil-surge-ai-trade-rally-cloud-rupee-outlook-ce7850dddf8cf026"
+        },
+        {
+          "name": "Sun Organon",
+          "value": "USD11.75bn acquisition; USD14/share cash",
+          "period": "11 Dec completion; counsel 14 Dec",
+          "dataClass": "transaction not portfolio flow",
+          "source": "https://www.whitecase.com/news/press-release/white-case-advises-sun-pharma-successful-completion-us1175-billion-acquisition"
+        },
+        {
+          "name": "AMFI debt subscriptions",
+          "value": "-28667 INR crore; silver ETF +9278; gold ETF +9077",
+          "period": "November",
+          "dataClass": "primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "FII/DII gross and net",
+          "value": "Unavailable for 18 Dec; prior 17 Dec secondary figures in AM report",
+          "period": "18 Dec",
+          "dataClass": "missing primary transaction",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "Fed YES",
+          "value": "82.5c unchanged; volume USD675865.37; liquidity USD1124060.74",
+          "period": "18 Dec 06:56:23.978990 UTC",
+          "dataClass": "betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-18-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "Japan/global",
+          "title": "BOJ raises policy rate",
+          "whatHappened": "18 Dec BOJ set overnight rate around 1.5%, vote 7-2.",
+          "whyItMatters": [
+            "Higher yen funding costs may affect leveraged carry positions and global discount rates.",
+            "Japanese domestic banks may benefit from repricing but bond duration losses can offset."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFC, realty",
+          "proxies": "Housing materials, autos",
+          "whatCouldChange": "JPY, JGB yields, funding spreads",
+          "caution": "Yen remained weak; no carry unwind measured.",
+          "sources": [
+            "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+          ],
+          "evidenceType": "Primary policy / secondary market"
+        },
+        {
+          "id": "2026-12-18-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Energy/FX",
+          "geography": "Gulf/India",
+          "title": "Oil remains near $90; rupee recovery stalls",
+          "whatHappened": "18 Dec Reuters reports Brent $89.90 intraday and INR 92.27 at 11 IST.",
+          "whyItMatters": [
+            "Import bill and dollar demand can pressure INR and inflation.",
+            "Fuel and freight costs may compress margins before retail repricing."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, paints, refiners",
+          "proxies": "Tyres, fertilisers, logistics",
+          "whatCouldChange": "Physical shipments, landed crude, FX close",
+          "caution": "Intraday prices not settlement; de-escalation and lower freight invalidate.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+            "https://in.marketscreener.com/news/oil-surge-ai-trade-rally-cloud-rupee-outlook-ce7850dddf8cf026"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-18-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Equities",
+          "geography": "India",
+          "title": "Friday rebound fails to erase weekly losses",
+          "whatHappened": "18 Dec Nifty 25728.55, weekly -0.8%; IT -4.4%, PSU banks -2.8%, pharma +4.9% weekly.",
+          "whyItMatters": [
+            "Weak breadth limits evidence for lower risk premiums.",
+            "Rural credit concerns could raise provisions; IT demand uncertainty can lower growth."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, PSU banks, pharma",
+          "proxies": "Microfinance, brokers",
+          "whatCouldChange": "NSE breadth, earnings, NSDL purchases",
+          "caution": "Weekly returns not flows; one-week reversal not structural.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-18-pm-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Corporate transaction",
+          "geography": "India/US",
+          "title": "Sun Pharma acquisition now independently verified",
+          "whatHappened": "11 Dec completion of Organon acquisition; counsel confirms on 14 Dec; Sun +12.7% weekly reported 18 Dec.",
+          "whyItMatters": [
+            "Women's health and established brands expand revenue mix.",
+            "Acquisition financing and integration may raise interest expense and execution risk."
+          ],
+          "smartMoney": "Corporate all-cash acquisition USD11.75bn; institutional portfolio flow not measured",
+          "direct": "Sun Pharma, specialty pharma",
+          "proxies": "Contract manufacturing, distribution",
+          "whatCouldChange": "Consolidated leverage, cash conversion and integration",
+          "caution": "Deal value not institutional portfolio purchases; synergies unproven.",
+          "sources": [
+            "https://www.whitecase.com/news/press-release/white-case-advises-sun-pharma-successful-completion-us1175-billion-acquisition",
+            "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+            "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/"
+          ],
+          "evidenceType": "Company release and transaction counsel"
+        },
+        {
+          "id": "2026-12-18-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Competition",
+          "geography": "India",
+          "title": "Reported Adani airline talks add competitive risk",
+          "whatHappened": "18 Dec reports of exploratory talks with Rakesh Gangwal; IndiGo fell nearly 4% early.",
+          "whyItMatters": [
+            "New capacity could pressure yields if launched.",
+            "Airport and ground service volumes could rise, but fuel costs and capital needs constrain entry."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines",
+          "proxies": "Airports, ground services",
+          "whatCouldChange": "Binding agreement, regulatory approvals, fleet orders",
+          "caution": "Talks are not a completed deal; no close or institutional stake verified.",
+          "sources": [
+            "https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-4-as-adani-group-reportedly-explores-airline-venture-with-co-founder-rakesh-gangwal-14106752.html"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-18-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Growth/AI",
+          "geography": "France/US/China",
+          "title": "Growth and AI demand concerns qualify overnight rally",
+          "whatHappened": "18 Dec reports French growth forecasts cut; global equities mixed as investors reassess AI demand.",
+          "whyItMatters": [
+            "Weaker European demand can reduce export orders.",
+            "AI funding constraints and Chinese device weakness can delay capex and IT bookings."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, engineering, chemicals",
+          "proxies": "Cooling, transformers, electronics",
+          "whatCouldChange": "Official French forecast, hyperscaler capex, bookings",
+          "caution": "French primary forecast not retrieved; commentary is not enacted policy.",
+          "sources": [
+            "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-france-cuts-growth-forecasts-warns-of-energy-price-surge-and-political-uncertainty/articleshow/136848013.cms",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+          ],
+          "evidenceType": "Secondary"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: latest completed bars still 17 Dec; refreshed 18 Dec 06:56:23.904959 UTC; no new rank changes versus AM.",
+        "Pharma rank 1 +7.23pp relative 3m, week +3.21%, month +10.92%, acceleration +1.71pp; Friday weekly reporting supports leadership; check Sun integration and generic pricing.",
+        "Private banks rank 2 +6.58pp relative, week +0.91%, month +4.05%, acceleration -6.10pp; verify deposit costs.",
+        "Healthcare rank 3 +4.83pp relative, week +3.39%, month +10.40%, acceleration +0.52pp; verify occupancy.",
+        "IT rank 9 +0.37pp relative, week -6.48%, month +1.91%, acceleration +2.76pp; Friday weekly weakness supports caution; verify bookings.",
+        "PSU banks +2.10pp relative, month -2.13%, acceleration -19.32pp; check credit costs.",
+        "Realty +3.25pp relative; funding costs after BOJ hike.",
+        "Metals -20.13pp relative; verify China demand.",
+        "Airlines/paints: oil and potential airline competition; verify fares and hedges.",
+        "Electrical equipment: AI order conversion not proven.",
+        "Fed exact YES: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 82.5c at 18 Dec 06:56:23.978990 UTC vs 17 Dec 18:35:01.952332 UTC 82.5c; volume USD675865.37, liquidity USD1124060.74. Not objective probability or institutional flow. https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      ],
+      "cooling": [
+        "IT and PSU bank weekly performance; private bank monthly acceleration remains negative.",
+        "Scanner refreshed 18 Dec 06:56:27.189106 UTC, 22 ready, 2 existing flags Fortis/Apollo Tyres dated 17 Dec; volume ratios 0.43/0.49, not fresh breakout confirmation. TCS flag absent; no reversal asserted. No 18 Dec bars."
+      ],
+      "risks": [
+        "Oil/freight escalation",
+        "Yen funding repricing",
+        "INR depreciation",
+        "AI capex delays",
+        "Rural credit provisions",
+        "Acquisition leverage",
+        "Trade ratification delays"
+      ],
+      "whatChanged": [
+        "BOJ official hike versus AM",
+        "Friday close and weekly breadth now reported",
+        "Sun acquisition independently verified; older event not new today",
+        "Fed YES unchanged despite refreshed liquidity",
+        "Scanner flags reduced from three to two; no new qualifying alert",
+        "3–14d context: 9 Dec IT lead gave way to pharma by 16 Dec; 15 Dec trade catalyst not evidence of implementation; 14 Dec inflation and trade deficit remain background"
+      ],
+      "tomorrowChecklist": [
+        "Next trading session 21 Dec: verify 18 Dec NSE gross/net and NSDL fortnightly allocations",
+        "Check completed sector and stock bars and pipeline timestamps",
+        "Check CFTC latest Tuesday positions after release",
+        "Verify oil settlement, INR close, JGB and US yields, credit spreads",
+        "Check Sun financing and airline filings",
+        "Check trade implementation and official French projections"
+      ],
+      "sources": [
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/",
+        "https://in.marketscreener.com/news/oil-surge-ai-trade-rally-cloud-rupee-outlook-ce7850dddf8cf026",
+        "https://www.whitecase.com/news/press-release/white-case-advises-sun-pharma-successful-completion-us1175-billion-acquisition",
+        "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+        "https://www.moneycontrol.com/news/business/markets/indigo-shares-fall-4-as-adani-group-reportedly-explores-airline-venture-with-co-founder-rakesh-gangwal-14106752.html",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-france-cuts-growth-forecasts-warns-of-energy-price-surge-and-political-uncertainty/articleshow/136848013.cms"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse last 9 Dec 13:18:10.979237 UTC; lexical -12.5 stale, not sentiment. Flows/editorial 11 Nov; latest audit 9 Dec.",
+        "18 Dec evening pipeline not confirmed; sector and stock bars 17 Dec; Polymarket latest 06:56 UTC.",
+        "NSE page no numerical rows; NSDL inaccessible; CFTC index accessible but numeric positions not retrieved. No current country fund flows, institutional stakes or issuer CDS verified.",
+        "AMFI November and TIC October re-opened; lagged, not new December flows. No fresh trade/election enactment verified. No flow file edits.",
+        "Dashboard rendering inaccessible; six ranked themes include one older transaction and one secondary growth report; not six primary-confirmed new events."
+      ]
+    },
+    {
       "id": "2026-12-18-am",
       "asOf": "2026-12-18",
       "createdAt": "2026-12-18T01:50:09Z",
