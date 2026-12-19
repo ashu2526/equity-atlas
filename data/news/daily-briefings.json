@@ -3,6 +3,326 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-19-pm",
+      "asOf": "2026-12-19",
+      "createdAt": "2026-12-19T13:52:23.340Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — Saturday 19 Dec; no new Indian trading session; latest full session 18 Dec; 19:00 pipeline unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-05",
+        "end": "2026-12-19"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Iran sanctions add Indian shipping compliance risk; crude settles above $90, domestic bond pressure offsets foreign cash buying",
+      "executiveSummary": "Newly verified OFAC measures and reported Gulf contract renegotiation raise compliance and procurement risks. Friday Brent settlement $90.01, WTI $81.25; reported resilient Gulf exports counter physical shortage thesis. Weekly provisional foreign cash buying positive but conflicting broader flow totals must not be conflated. https://ofac.treasury.gov/recent-actions/20261218/ https://au.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-4842601 https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/ https://www.financialexpress.com/market/fiis-net-buy-rs-4126-crore-in-biggest-inflow-since-december-10-diis-offload-rs-151-crore-4414267/",
+      "regime": {
+        "label": "Selective defensive leadership; insufficient evidence for structural risk-on",
+        "change": "Incremental energy compliance and domestic funding risks; no fresh Indian price bars",
+        "confidence": "High on OFAC action; moderate on reported prices; low on sector flows",
+        "marketConfirmation": "18 Dec Nifty 25728.55, week -0.75%; Brent settlement $90.01",
+        "contradictions": "Gulf exports reportedly resilient despite risk premium; foreign buying vs negative weekly equity return; sanctions additions and removals coexist",
+        "missingSignals": "Primary cash rows, NSDL sector allocations, CFTC numeric positions, country flows, credit spreads and new earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII gross buy/sell/net",
+          "value": "34773.36 / 30647.19 / +4126.17 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary corroborated provisional cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "DII gross buy/sell/net",
+          "value": "22763.41 / 22914.20 / -150.79 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary corroborated provisional cash",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "Nifty 50",
+          "value": "25728.55; week -0.75%; 3m +10.20%",
+          "period": "18 Dec",
+          "dataClass": "Repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Nasdaq",
+          "value": "+1.92%",
+          "period": "18 Dec US close",
+          "dataClass": "Secondary price",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+        },
+        {
+          "name": "Accenture bookings",
+          "value": "USD21.45bn",
+          "period": "Q1 FY27 ended 30 Nov",
+          "dataClass": "Primary corporate filing",
+          "source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+        },
+        {
+          "name": "Canadian FDI pledge",
+          "value": "USD250bn over 15 years",
+          "period": "18 Dec statement",
+          "dataClass": "Reported commitment not flow",
+          "source": "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/"
+        },
+        {
+          "name": "AMFI equity subscriptions",
+          "value": "+6929 INR crore; debt -28667; silver ETF +9278; gold ETF +9077",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC",
+          "value": "October +USD19.1bn total net; long-term foreign net -29.1bn (prior report; not newly extracted)",
+          "period": "October",
+          "dataClass": "Lagged prior primary observation",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712/"
+        },
+        {
+          "name": "Brent / WTI settlement",
+          "value": "USD90.01 / 81.25 per barrel",
+          "period": "18 Dec",
+          "dataClass": "Secondary futures settlement",
+          "source": "https://au.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-4842601"
+        },
+        {
+          "name": "Weekly FII/DII",
+          "value": "+10393.43 / -890.28 INR crore",
+          "period": "Week ended 18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://www.financialexpress.com/market/fiis-net-buy-rs-4126-crore-in-biggest-inflow-since-december-10-diis-offload-rs-151-crore-4414267/"
+        },
+        {
+          "name": "Fed YES",
+          "value": "82.5c unchanged; volume USD513399.98; liquidity USD1229538.51",
+          "period": "19 Dec 06:42:23.957744 UTC",
+          "dataClass": "Betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-19-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Sanctions",
+          "geography": "US/India/Gulf",
+          "title": "US adds Iran-related sanctions and wind-down license",
+          "whatHappened": "18 Dec OFAC published new designations and a wind-down license involving U M Khona and Co.",
+          "whyItMatters": [
+            "Compliance and counterparty screening may delay payments and cargo clearance.",
+            "Alternative compliant suppliers and logistics may gain demand while affected intermediaries face revenue and working-capital risk."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Shipping agents, customs brokers, refiners",
+          "proxies": "Marine insurance, trade finance, ports",
+          "whatCouldChange": "License scope, actual cargo delays and company disclosures",
+          "caution": "Targeted action is not a blanket ban on Indian refiners; no aggregate loss quantified.",
+          "sources": [
+            "https://ofac.treasury.gov/recent-actions/20261218/",
+            "https://ir.usembassy.gov/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/"
+          ],
+          "evidenceType": "Primary official"
+        },
+        {
+          "id": "2026-12-19-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Energy",
+          "geography": "India/China/Gulf",
+          "title": "Refiners seek flexible 2027 Gulf supply terms",
+          "whatHappened": "18 Dec Reuters reported delayed negotiations and requests for flexible volumes and contractual protection.",
+          "whyItMatters": [
+            "Flexible sourcing could reduce disruption and inventory costs if agreed.",
+            "Unresolved contracts could raise spot procurement and freight exposure, compressing refining margins."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Refiners",
+          "proxies": "Storage, shipping, alternative crude suppliers",
+          "whatCouldChange": "Signed contracts, landed costs and utilization",
+          "caution": "Negotiation is not a signed contract; oversupply could offset premiums.",
+          "sources": [
+            "https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-19-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Commodities",
+          "geography": "Global/India",
+          "title": "Brent settles above $90 despite resilient reported exports",
+          "whatHappened": "18 Dec Brent settled $90.01, WTI $81.25; Brent gained over 6% weekly. Reuters cited a bank estimate of resilient Gulf exports.",
+          "whyItMatters": [
+            "Higher import costs can worsen inflation and external balance.",
+            "Fuel-intensive margins face pressure while upstream realizations may benefit."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, paints, upstream",
+          "proxies": "Tyres, freight, fertilisers",
+          "whatCouldChange": "Physical export volumes, INR and freight",
+          "caution": "Risk premium and thin liquidity may reverse; bank estimate is not independently measured.",
+          "sources": [
+            "https://au.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-4842601"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-19-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "India",
+          "title": "Domestic bond and liquidity pressure qualifies equity rebound",
+          "whatHappened": "18 Dec Reuters reported third session of bond weakness ahead of supply and widening liquidity deficit; November inflation reported 6.17%.",
+          "whyItMatters": [
+            "Higher yields raise discount rates and refinancing costs.",
+            "Bank treasury valuations and deposit competition may pressure earnings."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFCs, realty",
+          "proxies": "Housing materials, autos",
+          "whatCouldChange": "RBI liquidity operations, auction cutoffs, actual closing yields",
+          "caution": "Intraday report is not closing yield; liquidity injection could reverse pressure.",
+          "sources": [
+            "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-19-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Flows",
+          "geography": "India",
+          "title": "Weekly foreign cash buying contrasts with weak equities",
+          "whatHappened": "19 Dec Financial Express reports week ended 18 Dec FII +10393.43 crore, DII -890.28 crore; ET cash table rounds to +10393.5/-890.3. Separate ET article reports 13941 crore equity buying, scope not reconciled.",
+          "whyItMatters": [
+            "Net foreign demand supports liquidity but cannot identify sector allocations.",
+            "Domestic selling and negative benchmark week qualify broad risk appetite."
+          ],
+          "smartMoney": "Reported provisional cash, not sector flow",
+          "direct": "Liquid equities",
+          "proxies": "Exchanges, brokers",
+          "whatCouldChange": "Primary exchange rows and NSDL scope reconciliation",
+          "caution": "Do not combine different reporting universes; year-end rebalancing may distort.",
+          "sources": [
+            "https://www.financialexpress.com/market/fiis-net-buy-rs-4126-crore-in-biggest-inflow-since-december-10-diis-offload-rs-151-crore-4414267/",
+            "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pump-rs-13941-crore-into-equities-will-christmas-cheer-keep-the-buying-momentum-alive/articleshow/136872163.cms",
+            "https://economictimes.indiatimes.com/markets/fii-dii-activity/cash-provisional",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Secondary corroborated cash"
+        },
+        {
+          "id": "2026-12-19-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Sanctions",
+          "geography": "US/Gulf/Russia",
+          "title": "Targeted delistings and Lukoil license coexist with tightening",
+          "whatHappened": "18 Dec OFAC also issued amended Russia-related license for contingent Lukoil International sale negotiations; 19 Dec Reuters reported removal of six companies and nine tankers from sanctions list.",
+          "whyItMatters": [
+            "Targeted removals may reduce compliance constraints for specific counterparties.",
+            "Contingent sale negotiations can change asset ownership and future supply arrangements if completed."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Energy traders, shipping",
+          "proxies": "Trade finance, insurance",
+          "whatCouldChange": "License terms, completed transaction and actual shipment data",
+          "caution": "No broad sanctions relief or completed sale inferred.",
+          "sources": [
+            "https://ofac.treasury.gov/recent-actions/20261218/",
+            "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/"
+          ],
+          "evidenceType": "Primary license and secondary delistings"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 18 Dec completed bars, refreshed 19 Dec 06:42:23.874053 UTC; same completed bars and ranks as AM. Price returns not institutional flows.",
+        "Pharma rank 1, relative +8.46pp vs +7.23; week +4.86%, month +12.39%, 3m +18.66%, acceleration +2.30pp; verify generic pricing and acquisition integration.",
+        "Healthcare rank 2 from 3, relative +5.95pp vs +4.83; week +4.79%, month +11.89%, 3m +16.15%, acceleration +1.04pp; verify occupancy and margins.",
+        "Private banks rank 3 from 2, relative +5.60pp vs +6.58; week -1.03%, month +4.22%, 3m +15.80%, acceleration -7.31pp; deposit costs.",
+        "PSU banks rank 4, relative +4.92pp vs +2.10; week -2.78%, month +0.34%, 3m +15.12%, acceleration -14.72pp; rural provisions.",
+        "IT rank 7 from 9, relative +3.10pp vs +0.37; week -4.38%, month +4.58%, 3m +13.30%, acceleration +5.39pp; bookings and guidance.",
+        "Realty relative -0.07pp vs +3.25; month +1.20%, acceleration -11.37pp; funding spreads.",
+        "Metals relative -21.04pp vs -20.13; month -4.78%, acceleration -6.07pp; China orders.",
+        "Airlines/paints: fuel and freight risk; hedges and pricing needed. Electrical equipment: AI order conversion unproven.",
+        "Fed exact YES question unchanged 82.5c vs 18 Dec 18:17:32.564433 UTC; latest 19 Dec 06:42:23.957744 UTC; volume USD513399.98, liquidity USD1229538.51. https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "Russia x Ukraine ceasefire by December 31, 2026? YES 6.55c vs 7.15c, -0.60pp; same timestamps; volume USD265237.95, liquidity USD94296.85. Potential energy/freight exposure; no actual ceasefire inferred. https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+        "Crude all-time-high September 30 2027 contract 17.5c, volume USD3217.39 liquidity USD93428.94; different expiry from AM March contract, no comparable prior quote. https://polymarket.com/event/crude-oil-all-time-high-by",
+        "No new completed company bar; Medanta and Fortis unchanged. Apollo Tyres flag present again, same 18 Dec date and previously observed metrics; MRF flag absent in latest scanner. Treat as scanner inconsistency, not new price event. 22/22 ready, 3 flags. Verify exchange bars before interpreting."
+      ],
+      "cooling": [
+        "Banking and realty momentum cooling unchanged since AM; oil-sensitive margins face incremental compliance risk.",
+        "IT recovery unproven; no new earnings or AI capex confirmation."
+      ],
+      "risks": [
+        "Oil and freight disruption",
+        "Yen funding repricing",
+        "USD/INR depreciation",
+        "AI capex and discretionary demand",
+        "Rural credit provisions",
+        "Trade implementation delays",
+        "Year-end liquidity distortions"
+      ],
+      "whatChanged": [
+        "OFAC primary action newly verified; Gulf contract negotiation risk newly identified.",
+        "Friday crude settlement replaces intraday quote; domestic bond pressure newly assessed.",
+        "Weekly cash totals corroborated but separate 13941 crore report not reconciled.",
+        "Sector bars unchanged; Fed quote unchanged, Russia ceasefire quote -0.60pp; scanner flags inconsistent on same bar date.",
+        "3–14d context: 9 Dec IT leadership displaced by pharma; BOJ tightening and pending trade implementation remain background."
+      ],
+      "tomorrowChecklist": [
+        "21 Dec next expected trading session: primary NSE and NSDL reconciliation",
+        "Check CFTC 15 Dec positions and country TIC transactions",
+        "Verify oil settlement, INR close and credit spreads",
+        "Check tariff implementation and Canadian disbursement",
+        "Check Medanta exchange bars and earnings; MRF follow-through",
+        "Check fresh news pipeline and market breadth"
+      ],
+      "sources": [
+        "https://www.indmoney.com/share-market-today/fii-dii-data",
+        "https://upstox.com/fii-dii-data/?f=rrB5",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India.pdf",
+        "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/",
+        "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+        "https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/",
+        "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/watch-universe.json",
+        "https://polymarket.com/event/crude-oil-all-time-high-by",
+        "https://ofac.treasury.gov/recent-actions/20261218/",
+        "https://au.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-4842601",
+        "https://www.reuters.com/business/energy/chinese-indian-refiners-seek-loosen-terms-gulf-oil-contracts-2026-12-18/",
+        "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+        "https://www.financialexpress.com/market/fiis-net-buy-rs-4126-crore-in-biggest-inflow-since-december-10-diis-offload-rs-151-crore-4414267/",
+        "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pump-rs-13941-crore-into-equities-will-christmas-cheer-keep-the-buying-momentum-alive/articleshow/136872163.cms",
+        "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
+        "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; 541 headlines, lexical -12.5 stale. Flows/editorial 11 Nov; audit 9 Dec; watch universe 12 Nov.",
+        "Sector 19 Dec 06:42:23.874053 UTC; Polymarket/history 06:42:23.957744 UTC; scanner 06:42:25.330728 UTC; 19:00 pipeline unconfirmed.",
+        "NSE page retrieved but numeric rows not exposed; NSDL inaccessible; CFTC methodology retrieved but numeric positions unavailable. AMFI November primary rechecked; TIC October release retrieved but country rows not extracted. Prior AM figures carried as dated context, not new observations.",
+        "No new independently verified election, issuer CDS event, institutional stake transaction or corporate earnings; six stories are incremental research themes, not six new events since AM. Dashboard inaccessible. No flow edits; next audit 23 Dec."
+      ]
+    },
+    {
       "id": "2026-12-19-am",
       "asOf": "2026-12-19",
       "createdAt": "2026-12-19T01:57:58.144Z",
