@@ -3,6 +3,305 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-19-am",
+      "asOf": "2026-12-19",
+      "createdAt": "2026-12-19T01:57:58.144Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "AM — Saturday 19 Dec; prior full India session 18 Dec; 07:00 pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-05",
+        "end": "2026-12-19"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Foreign cash buying accelerates; pharma widens lead, US rally broadens but trade implementation and AI demand remain conditional",
+      "executiveSummary": "Friday cash figures now corroborated by two secondary providers; US close stronger, but Micron weak. Fresh completed sector bars confirm pharma and healthcare leadership; Medanta volume-backed breakout is a new research observation. Official US trade statement clarifies entry into force remains pending. https://www.indmoney.com/share-market-today/fii-dii-data https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/ https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India.pdf https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "regime": {
+        "label": "Selective defensive leadership with tactical global rebound; structural regime insufficient evidence",
+        "change": "Foreign cash buying accelerates; healthcare overtakes private banks; IT relative recovery but negative week",
+        "confidence": "Moderate on prices and filing; low on sector capital rotation",
+        "marketConfirmation": "Nifty 25728.55; week -0.75%; Nasdaq +1.92% Friday",
+        "contradictions": "Foreign buying vs weak India weekly breadth; chip rally vs Micron decline; yen weak despite BOJ hike",
+        "missingSignals": "Primary NSE, NSDL, CFTC numeric positions, credit spreads, country transactions, earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII gross buy/sell/net",
+          "value": "34773.36 / 30647.19 / +4126.17 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary corroborated provisional cash",
+          "source": "https://www.indmoney.com/share-market-today/fii-dii-data"
+        },
+        {
+          "name": "DII gross buy/sell/net",
+          "value": "22763.41 / 22914.20 / -150.79 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary corroborated provisional cash",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "Nifty 50",
+          "value": "25728.55; week -0.75%; 3m +10.20%",
+          "period": "18 Dec",
+          "dataClass": "Repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "Nasdaq",
+          "value": "+1.92%",
+          "period": "18 Dec US close",
+          "dataClass": "Secondary price",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+        },
+        {
+          "name": "Accenture bookings",
+          "value": "USD21.45bn",
+          "period": "Q1 FY27 ended 30 Nov",
+          "dataClass": "Primary corporate filing",
+          "source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+        },
+        {
+          "name": "Canadian FDI pledge",
+          "value": "USD250bn over 15 years",
+          "period": "18 Dec statement",
+          "dataClass": "Reported commitment not flow",
+          "source": "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/"
+        },
+        {
+          "name": "AMFI equity subscriptions",
+          "value": "+6929 INR crore; debt -28667; silver ETF +9278; gold ETF +9077",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC",
+          "value": "October +USD19.1bn total net; long-term foreign net -29.1bn (prior report; not newly extracted)",
+          "period": "October",
+          "dataClass": "Lagged prior primary observation",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712/"
+        },
+        {
+          "name": "Fed YES",
+          "value": "82.5c unchanged; volume USD158901.80; liquidity USD985001.97",
+          "period": "18 Dec 18:17:32.564433 UTC",
+          "dataClass": "Betting quote",
+          "source": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-19-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "India cash",
+          "geography": "India",
+          "title": "Foreign net buying accelerates; domestic net selling resumes",
+          "whatHappened": "18 Dec FII gross buys/sells 34773.36/30647.19 crore, net +4126.17 vs +1472.66 on 17 Dec; DII 22763.41/22914.20, net -150.79 vs +1350.49.",
+          "whyItMatters": [
+            "Foreign net demand supports aggregate liquidity but does not identify sectors.",
+            "Domestic reversal and weak weekly breadth qualify broad risk appetite."
+          ],
+          "smartMoney": "Secondary providers agree; NSE primary blocked.",
+          "direct": "Liquid equities",
+          "proxies": "Brokers, exchanges",
+          "whatCouldChange": "Primary cash rows, breadth, NSDL sector transactions",
+          "caution": "Expiry/rebalancing can distort a single day; reversal invalidates persistence.",
+          "sources": [
+            "https://www.indmoney.com/share-market-today/fii-dii-data",
+            "https://upstox.com/fii-dii-data/?f=rrB5",
+            "https://www.nseindia.com/reports/fii-dii"
+          ],
+          "evidenceType": "Secondary corroborated"
+        },
+        {
+          "id": "2026-12-19-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Global equities/AI",
+          "geography": "US/China",
+          "title": "US rally broadens but Micron falls",
+          "whatHappened": "18 Dec Nasdaq +1.92%, +7.7% over three sessions; Micron -6.2% despite earnings beat, with reported export and demand constraints.",
+          "whyItMatters": [
+            "Higher equity prices can reduce implied equity risk premiums.",
+            "Chip demand and export restrictions can diverge from broad equity momentum and constrain supplier orders."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, semiconductor suppliers",
+          "proxies": "Power equipment, cooling",
+          "whatCouldChange": "Hyperscaler orders, chip guidance, Indian IT bookings",
+          "caution": "Oversold bounce is not earnings recovery; renewed selloff invalidates.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-19-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "India/US/Canada",
+          "title": "Trade implementation remains pending; Canadian investment pledge reported",
+          "whatHappened": "18 Dec minister reported USD250bn Canadian FDI commitment over 15 years. Official US joint statement dated 14 Dec confirms substantial conclusion, with internal procedures before signature and entry into force.",
+          "whyItMatters": [
+            "Lower effective tariffs could support export margins and volumes after implementation.",
+            "Infrastructure and mineral investment could increase project demand if actual disbursement occurs."
+          ],
+          "smartMoney": "Pledge not realized FDI or portfolio flow",
+          "direct": "Textiles, pharma, infrastructure",
+          "proxies": "Ports, engineering, logistics",
+          "whatCouldChange": "Ratification, tariff schedules, actual FDI disbursements",
+          "caution": "No enacted tariff schedule verified; delays or exclusions invalidate.",
+          "sources": [
+            "https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India.pdf",
+            "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/"
+          ],
+          "evidenceType": "Primary US statement; secondary Canadian pledge"
+        },
+        {
+          "id": "2026-12-19-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Energy/geopolitics",
+          "geography": "Gulf/India",
+          "title": "Brent rises as tanker disruption persists",
+          "whatHappened": "18 Dec Reuters reported Brent higher but US crude lower; no independently verified physical supply loss quantity.",
+          "whyItMatters": [
+            "Imported energy can raise India's dollar demand and inflation.",
+            "Fuel and freight costs can compress margins for transport and chemical users."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, paints, refiners",
+          "proxies": "Tyres, logistics, fertilisers",
+          "whatCouldChange": "Physical cargo volumes, freight, landed crude and INR",
+          "caution": "Benchmark divergence and hedging qualify pass-through; de-escalation invalidates.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+          ],
+          "evidenceType": "Secondary"
+        },
+        {
+          "id": "2026-12-19-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Corporate earnings",
+          "geography": "US/India",
+          "title": "Accenture filing provides mixed IT demand evidence",
+          "whatHappened": "17 Dec filing newly checked: Q1 revenue USD19.44bn, bookings USD21.45bn, book-to-bill 1.1; Reuters reports Q2 guidance USD17.85–18.50bn below consensus.",
+          "whyItMatters": [
+            "Bookings support future revenue conversion but discretionary spending volatility limits visibility.",
+            "Automation can shift demand toward transformation and away from labor-intensive services."
+          ],
+          "smartMoney": "Not measured; company repurchases not portfolio flow",
+          "direct": "Indian IT services",
+          "proxies": "Staffing, office demand, cloud integrators",
+          "whatCouldChange": "January client budgets, Indian earnings and deal conversion",
+          "caution": "One global peer is not representative of all Indian IT firms.",
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+            "https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/"
+          ],
+          "evidenceType": "Primary filing plus secondary consensus"
+        },
+        {
+          "id": "2026-12-19-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Rates/FX",
+          "geography": "Japan/US",
+          "title": "Post-BOJ yen response fades; US yields edge higher",
+          "whatHappened": "18 Dec Reuters reports yen at 161.68/USD after briefly reaching 160.75; US rate futures price about 58bp tightening next year.",
+          "whyItMatters": [
+            "Higher funding and discount rates may constrain leveraged assets.",
+            "Weak yen despite hike contradicts immediate carry-unwind thesis."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "NBFCs, realty, banks",
+          "proxies": "Housing materials, autos",
+          "whatCouldChange": "JGB and Treasury yields, funding spreads, FX",
+          "caution": "Futures pricing is not enacted policy; no issuer CDS or carry liquidation measured.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+            "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/"
+          ],
+          "evidenceType": "Secondary market"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 18 Dec completed bars, generated 18 Dec 18:17:32.483785 UTC. Price returns not institutional flows.",
+        "Pharma rank 1, relative +8.46pp vs +7.23; week +4.86%, month +12.39%, 3m +18.66%, acceleration +2.30pp; verify generic pricing and acquisition integration.",
+        "Healthcare rank 2 from 3, relative +5.95pp vs +4.83; week +4.79%, month +11.89%, 3m +16.15%, acceleration +1.04pp; verify occupancy and margins.",
+        "Private banks rank 3 from 2, relative +5.60pp vs +6.58; week -1.03%, month +4.22%, 3m +15.80%, acceleration -7.31pp; deposit costs.",
+        "PSU banks rank 4, relative +4.92pp vs +2.10; week -2.78%, month +0.34%, 3m +15.12%, acceleration -14.72pp; rural provisions.",
+        "IT rank 7 from 9, relative +3.10pp vs +0.37; week -4.38%, month +4.58%, 3m +13.30%, acceleration +5.39pp; bookings and guidance.",
+        "Realty relative -0.07pp vs +3.25; month +1.20%, acceleration -11.37pp; funding spreads.",
+        "Metals relative -21.04pp vs -20.13; month -4.78%, acceleration -6.07pp; China orders.",
+        "Airlines/paints: fuel and freight risk; hedges and pricing needed. Electrical equipment: AI order conversion unproven.",
+        "Fed exact YES: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? 82.5c at 18 Dec 18:17:32.564433 UTC vs 06:56:23.978990 UTC 82.5c; volume USD158901.80 liquidity USD985001.97. https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "Will Crude Oil reach a new all-time high by March 31, 2027? 4.5c unchanged across same snapshots; volume USD81767.27 liquidity USD131378.55. Not a forecast of ordinary oil increases. https://polymarket.com/event/crude-oil-all-time-high-by",
+        "Medanta 18 Dec close INR1596.20 above prior 20/55 high 1568.80, volume 3.39x, 200DMA 1300.82 rising 2.836% over 20 sessions; RSI75.65 and CMF0.059 temper conviction. Confirm two closes above 1568.80, occupancy, ARPOB, margins, exchange corporate actions; invalidation below breakout. MRF new 200DMA reclaim watch close 131825 vs 129397.62, volume only 1.15x, long average slope -0.993%; not confirmed; check rubber costs and sustained closes. Fortis unchanged; Apollo flag absent, no reversal asserted. https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json"
+      ],
+      "cooling": [
+        "Private banks, PSU banks and realty monthly acceleration negative; IT weekly negative despite relative rebound.",
+        "No new sector FPI data; no fresh issuer CDS event established."
+      ],
+      "risks": [
+        "Oil and freight disruption",
+        "Yen funding repricing",
+        "USD/INR depreciation",
+        "AI capex and discretionary demand",
+        "Rural credit provisions",
+        "Trade implementation delays",
+        "Year-end liquidity distortions"
+      ],
+      "whatChanged": [
+        "18 Dec cash rows newly corroborated; foreign buying +2653.51 crore versus prior day, DII turns seller.",
+        "US Friday close now available.",
+        "18 Dec completed sector bars replace 17 Dec; healthcare rank 2; pharma widens lead; realty loses relative advantage.",
+        "Medanta fresh breakout and MRF tentative reclaim; scanner 22/22 ready, 3 flags.",
+        "US trade primary statement clarifies earlier signed-deal language: substantial conclusion is not entry into force.",
+        "3–14d context: 9 Dec IT leadership gave way to pharma; 14 Dec inflation/trade deficit and 18 Dec BOJ tightening remain background."
+      ],
+      "tomorrowChecklist": [
+        "21 Dec next expected trading session: primary NSE and NSDL reconciliation",
+        "Check CFTC 15 Dec positions and country TIC transactions",
+        "Verify oil settlement, INR close and credit spreads",
+        "Check tariff implementation and Canadian disbursement",
+        "Check Medanta exchange bars and earnings; MRF follow-through",
+        "Check fresh news pipeline and market breadth"
+      ],
+      "sources": [
+        "https://www.indmoney.com/share-market-today/fii-dii-data",
+        "https://upstox.com/fii-dii-data/?f=rrB5",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+        "https://www.commerce.gov.in/files/2026-12/Joint%20Statement%20on%20an%20Interim%20Bilateral%20Trade%20Agreement%20Between%20the%20USA%20and%20India.pdf",
+        "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/",
+        "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+        "https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/",
+        "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/watch-universe.json",
+        "https://polymarket.com/event/crude-oil-all-time-high-by"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse last 9 Dec 13:18:10.979237 UTC; 541 headlines, lexical -12.5 stale. Flows/editorial 11 Nov; audit 9 Dec.",
+        "Sector/Polymarket refreshed 18 Dec 18:17 UTC; stock scanner 18:17:39.139466 UTC; watch universe 12 Nov. 19 Dec morning pipeline not confirmed.",
+        "NSE region blocked; NSDL inaccessible; CFTC methodology accessible but numeric positions not retrieved. No fresh country flows, stake transactions, election or issuer CDS event independently verified.",
+        "AMFI November rechecked; TIC October prior figures not freshly extracted. No flow file edits. Dashboard rendering inaccessible.",
+        "Six ranked themes include retrospective filing and trade clarification, not six new overnight events. No fortnight audit due until 23 Dec."
+      ]
+    },
+    {
       "id": "2026-12-18-pm",
       "asOf": "2026-12-18",
       "createdAt": "2026-12-18T13:53:28.200Z",
