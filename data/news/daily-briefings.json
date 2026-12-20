@@ -3,6 +3,305 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-20-am",
+      "asOf": "2026-12-20",
+      "createdAt": "2026-12-20T01:50:47Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "AM — Sunday 20 Dec; latest completed Indian session 18 Dec; 07:00 refresh not confirmed",
+      "coverageWindow": {
+        "start": "2026-12-06",
+        "end": "2026-12-20"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Fuel export duty relief offsets some crude risk; Sun Pharma refinancing and coal safety reviews sharpen sector-specific exposures",
+      "executiveSummary": "Incremental research: diesel export duty reduction, Sun Pharma credit filing, coal safety review and reported Russian refinery disruption. No new Indian trading bars. AMFI subscriptions and TIC aggregate transactions reverified; secondary NSDL sector figures are not primary-confirmed. https://taxguru.in/excise-duty/diesel-export-saed-reduced-rs-8-rs-0-50-litre-wef-17th-december-2026.html https://sunpharma.com/wp-content/uploads/2026/12/Intimation-to-SE-SPILGTC-SP-Credit-Rating.pdf https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/ https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
+      "regime": {
+        "label": "Selective defensive price leadership; insufficient evidence for structural regime",
+        "change": "No new price confirmation; incremental policy offset and corporate credit/safety risks",
+        "confidence": "Moderate on dated price and primary filings; low on structural flows",
+        "marketConfirmation": "18 Dec Nifty week -0.75%; pharma +8.46pp and healthcare +5.95pp relative 3m",
+        "contradictions": "Foreign cash buying vs weak breadth; pharma strength vs acquisition financing risk; oil risk vs export duty relief",
+        "missingSignals": "Primary NSE numerical rows, NSDL sector rows, country TIC, CFTC numeric positions, current credit spreads, new bars"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII buy/sell/net",
+          "value": "34773.36 / 30647.19 / +4126.17 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "22763.41 / 22914.20 / -150.79 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "FII/DII 7-day",
+          "value": " +10393.5 / -890.3 INR crore",
+          "period": "Through 18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://economictimes.indiatimes.com/markets/fii-dii-activity/cash-provisional"
+        },
+        {
+          "name": "Financial services / metals FPI",
+          "value": "+40216 / -4446 INR crore",
+          "period": "16–30 Nov",
+          "dataClass": "Secondary reported NSDL sector transactions; primary unavailable",
+          "source": "https://compoundingai.in/fii-dii-data/2026-12-18"
+        },
+        {
+          "name": "Equity fund subscriptions",
+          "value": "+6929 vs +32994 INR crore October",
+          "period": "November",
+          "dataClass": "Primary AMFI subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Large/small/mid-cap subscriptions",
+          "value": "-3521 / +5258 / +3801 INR crore",
+          "period": "November",
+          "dataClass": "Primary AMFI subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Debt / silver ETF / gold ETF",
+          "value": "-28667 / +9278 / +9077 INR crore",
+          "period": "November",
+          "dataClass": "Primary AMFI subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC total / private / official",
+          "value": "+19.1 / +38.6 / -19.5 USD billion",
+          "period": "October",
+          "dataClass": "Primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "Foreign long-term US securities net sales",
+          "value": "-29.1 USD billion",
+          "period": "October",
+          "dataClass": "Primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "Nifty 50",
+          "value": "25728.55; week -0.75%; month +1.98%; 3m +10.20%",
+          "period": "18 Dec",
+          "dataClass": "Repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-20-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Energy policy",
+          "geography": "India",
+          "title": "Fuel export duty cut offsets part of crude risk",
+          "whatHappened": "17 Dec notification 61/2026 reduces diesel export duty from INR8 to INR0.5/litre; Reuters report also says jet fuel duty cut from INR7.5 to zero.",
+          "whyItMatters": [
+            "Diesel export duty falls INR7.5/litre, potentially improving export netbacks before feedstock and freight costs.",
+            "Export-oriented refining may gain relative to domestic-only marketing; government receipts may fall at unchanged volumes."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Refiners",
+          "proxies": "Ports, storage, shipping",
+          "whatCouldChange": "Actual export volumes, refining cracks, landed feedstock",
+          "caution": "Not a retail fuel price cut; official CBIC PDF inaccessible, notification reproduced by tax publication and corroborated by Reuters.",
+          "sources": [
+            "https://taxguru.in/excise-duty/diesel-export-saed-reduced-rs-8-rs-0-50-litre-wef-17th-december-2026.html",
+            "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.18_12_2026-2.pdf#page=12"
+          ],
+          "evidenceType": "Corroborated secondary reproduction of enacted notification"
+        },
+        {
+          "id": "2026-12-20-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Corporate credit",
+          "geography": "India/US",
+          "title": "Sun Pharma acquisition financing adds a credit dimension to pharma leadership",
+          "whatHappened": "11 Dec Organon acquisition closed at USD14/share cash; 15 Dec S&P assigned BBB+ stable to Sun Pharma and financing subsidiary, citing USD11.5bn acquisition and bridge loan due Oct 2027.",
+          "whyItMatters": [
+            "Broader women's health and branded generics portfolio can expand revenues.",
+            "Bridge refinancing and integration costs may offset operating synergies; S&P estimates debt/EBITDA 1.8x FY28 then 1.5x FY29, not realized results."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Pharma",
+          "proxies": "Contract manufacturing, lenders",
+          "whatCouldChange": "Refinancing terms, cash conversion, integration disclosures",
+          "caution": "Rating is not CDS or guarantee; deal is older, credit filing newly checked.",
+          "sources": [
+            "https://www.organon.com/news/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/",
+            "https://sunpharma.com/wp-content/uploads/2026/12/Intimation-to-SE-SPILGTC-SP-Credit-Rating.pdf"
+          ],
+          "evidenceType": "Primary company and rating disclosure"
+        },
+        {
+          "id": "2026-12-20-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Geopolitics",
+          "geography": "Russia/Ukraine",
+          "title": "Russian refinery disruption risk persists",
+          "whatHappened": "19 Dec Ukraine reported striking Ilsky refinery; regional authorities confirmed a fire at an unnamed enterprise; Reuters could not independently verify attribution.",
+          "whyItMatters": [
+            "Product supply interruptions could widen diesel cracks and alter Indian refinery export economics.",
+            "Freight and insurance costs may offset gains; alternative suppliers may face additional demand."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Refining, energy",
+          "proxies": "Shipping, fertilisers, airlines",
+          "whatCouldChange": "Verified outage duration and export volumes",
+          "caution": "Design capacity is not lost output; no independently verified outage magnitude.",
+          "sources": [
+            "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/"
+          ],
+          "evidenceType": "Attributed reporting"
+        },
+        {
+          "id": "2026-12-20-am-4",
+          "rank": 4,
+          "importance": "medium",
+          "theme": "Mining safety",
+          "geography": "India",
+          "title": "Coal operator contract review and underground safety audits",
+          "whatHappened": "19 Dec Reuters reported Eastern Coalfields seeking suspension of private operator contract following fatal mine disaster and planning fresh underground safety audits.",
+          "whyItMatters": [
+            "Safety spending and potential downtime may increase operating costs.",
+            "Monitoring and mechanisation suppliers may see orders if audits lead to procurement; local coal availability could affect power fuel mix."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Coal mining",
+          "proxies": "Mining equipment, power, industrial sensors",
+          "whatCouldChange": "Formal contract action, audit results and output data",
+          "caution": "No national coal shortage or awarded equipment contract established.",
+          "sources": [
+            "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/"
+          ],
+          "evidenceType": "Attributed reporting"
+        },
+        {
+          "id": "2026-12-20-am-5",
+          "rank": 5,
+          "importance": "high",
+          "theme": "FX and breadth",
+          "geography": "India",
+          "title": "Rupee recovery stalls while equity breadth remains weak",
+          "whatHappened": "18 Dec Reuters reported INR92.27/USD at 11am IST, versus prior close 92.2925; 14 of 16 major sectors fell over the week.",
+          "whyItMatters": [
+            "Importer dollar demand and expensive crude can pressure landed input costs and inflation.",
+            "Exporters may gain translation benefits but hedges and foreign demand determine earnings; narrow breadth weakens aggregate cash-flow interpretation."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Importers, IT, banks",
+          "proxies": "Paints, tyres, airlines",
+          "whatCouldChange": "Official closing FX, breadth, RBI liquidity",
+          "caution": "Intraday FX is not closing price; no new Sunday price bars.",
+          "sources": [
+            "https://in.marketscreener.com/news/oil-surge-ai-trade-rally-cloud-rupee-outlook-ce7850dddf8cf026",
+            "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/"
+          ],
+          "evidenceType": "Secondary market observations"
+        },
+        {
+          "id": "2026-12-20-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Global liquidity / AI",
+          "geography": "Global",
+          "title": "Survey optimism conflicts with hedge exposure and AI earnings risk",
+          "whatHappened": "15 Dec BofA survey reported 59% soft landing expectation versus 50% in November and 3.5% cash; Reuters 18 Dec described chip rebound alongside export restrictions and mixed earnings signals.",
+          "whyItMatters": [
+            "Low survey cash may limit incremental buying capacity if earnings disappoint.",
+            "AI infrastructure demand could support electrical equipment and cooling, but export controls and slower growth can delay orders."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "IT, semiconductors",
+          "proxies": "Transformers, cooling, industrial capex",
+          "whatCouldChange": "Actual capex commitments, order conversion, US inflation and yields",
+          "caution": "Survey allocations are not executed flows; no new capex commitment verified.",
+          "sources": [
+            "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
+            "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-18/"
+          ],
+          "evidenceType": "Secondary survey and market reporting"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 18 Dec bars unchanged; refresh 19 Dec 17:47:35.769965 UTC. Pharma week +4.86%, month +12.39%, 3m +18.66%, relative +8.46pp, acceleration +2.30pp; healthcare +4.79/+11.89/+16.15%, relative +5.95pp, acceleration +1.04pp. Ranks 1/2 unchanged. Monitor earnings and integration.",
+        "Private banks relative +5.60pp, week -1.03%, month +4.22%, acceleration -7.31pp; PSU banks +4.92pp relative, week -2.78%, month +0.34%, acceleration -14.72pp. Deposit costs and provisions; secondary Nov financial FPI +40216 crore not current flow.",
+        "IT relative +3.10pp, week -4.38%, month +4.58%, acceleration +5.39pp; verify budgets and bookings. Electrical equipment conditional on capex orders.",
+        "Refiners: duty relief conditional on export mix and cracks; oil & gas relative -9.46pp. Airlines/paints/tyres: monitor landed costs and hedges.",
+        "Coal/mining equipment: audit-driven spending possible, no orders confirmed. Metals relative -21.04pp; secondary Nov FPI -4446 crore not current flow.",
+        "Realty/NBFC: realty relative -0.07pp, acceleration -11.37pp; verify funding spreads and bookings.",
+        "Fed January 25bp hike exact YES 82.5c unchanged, volume USD386357.20, liquidity USD1265055.63. Russia x Ukraine ceasefire by December 31, 2026? 5.75c vs 6.55c (-0.80pp), volume USD103014.90 liquidity USD105162.13. Both latest 19 Dec 17:47:35.858386 UTC vs 06:42:23.957744 UTC, matched stored IDs. https://polymarket.com/event/fed-decision-in-january-20260729233815502 https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+        "Company scanner 19 Dec 17:47:36.800739 UTC, 22/22 ready, 3 flags, bars 18 Dec. Medanta/Fortis unchanged; MRF reappears and Apollo Tyres disappears on same bar date; scanner inconsistency not new technical event. Yatharth research candidate: occupancy and capex checks, no new signal."
+      ],
+      "cooling": [
+        "Bank and realty momentum unchanged from prior report; November equity subscriptions fell from 32994 to 6929 crore, not December transactions.",
+        "IT rebound not yet proven; metals underperformance persists."
+      ],
+      "risks": [
+        "Oil/freight disruption",
+        "Rupee depreciation",
+        "Bridge refinancing costs",
+        "Coal safety shutdowns",
+        "US rate repricing",
+        "AI order delays",
+        "Trade implementation and year-end liquidity"
+      ],
+      "whatChanged": [
+        "Newly checked diesel duty notification and Sun Pharma rating disclosure; older dated events not overnight news.",
+        "Coal contract review and reported Russian refinery event dated 19 Dec.",
+        "AMFI category breakdown and TIC aggregate figures independently reverified; secondary NSDL sector figures surfaced but not primary-confirmed.",
+        "Ceasefire YES down 0.80pp; Fed unchanged; sector and company bars unchanged.",
+        "Over 3–14 days leadership shifted from IT on 9 Dec to pharma on 16 Dec; prior 19 Dec PM regime retained with additional sector-specific risks."
+      ],
+      "tomorrowChecklist": [
+        "21 Dec verify NSE cash and NSDL sector primary rows",
+        "Check CBIC gazette and refinery export netbacks",
+        "Check Sun Pharma bridge refinancing disclosures",
+        "Check coal contract and audit notices",
+        "Verify FX close, RBI liquidity, CFTC and country TIC rows",
+        "Check fresh breadth and scanner consistency; no repeat breakout",
+        "Check trade entry into force and AI capex filings"
+      ],
+      "sources": [
+        "https://taxguru.in/excise-duty/diesel-export-saed-reduced-rs-8-rs-0-50-litre-wef-17th-december-2026.html",
+        "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.18_12_2026-2.pdf#page=12",
+        "https://www.organon.com/news/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/",
+        "https://sunpharma.com/wp-content/uploads/2026/12/Intimation-to-SE-SPILGTC-SP-Credit-Rating.pdf",
+        "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/",
+        "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
+        "https://in.marketscreener.com/news/oil-surge-ai-trade-rally-cloud-rupee-outlook-ce7850dddf8cf026",
+        "https://upstox.com/fii-dii-data/?f=rrB5",
+        "https://economictimes.indiatimes.com/markets/fii-dii-activity/cash-provisional",
+        "https://compoundingai.in/fii-dii-data/2026-12-18",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+        "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-18/"
+      ],
+      "limitations": [
+        "News articles, ranked feed, scans and pulse last 9 Dec 13:18:10.979237 UTC; editorial and flows dated 11 Nov; last formal audit 9 Dec. Stale headline index excluded.",
+        "Sector/prediction/stock refresh last 19 Dec 17:47 UTC; no confirmed morning refresh; dashboard inaccessible via web.",
+        "NSE page reached but primary numerical rows not extracted; NSDL inaccessible; CFTC methodology reached but positions unavailable; country TIC rows unavailable. No new verified institutional stake, election, issuer CDS or AI capex event. No flow file mutation.",
+        "Six stories include newly checked older records, not six overnight events. Next fortnight audit 23 Dec."
+      ]
+    },
+    {
       "id": "2026-12-19-pm",
       "asOf": "2026-12-19",
       "createdAt": "2026-12-19T13:52:23.340Z",
