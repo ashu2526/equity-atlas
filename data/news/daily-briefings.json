@@ -3,6 +3,346 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-20-pm",
+      "asOf": "2026-12-20",
+      "createdAt": "2026-12-20T13:52:01Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — Sunday 20 Dec; last completed Indian session 18 Dec; 19:00 refresh unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-06",
+        "end": "2026-12-20"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Product-specific US pipe duties and BOJ tightening qualify trade optimism; temporary Ukraine pauses do not establish lasting peace",
+      "executiveSummary": "Incremental PM research: primary US Commerce pipe subsidy determinations and BOJ rate decision, EU/Canada trade status, Sunday ceasefire reporting and Monday legislative agenda. No new Indian trading bars. CFTC numerical positions newly retrieved; no structural risk-on confirmation. https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351489&lang=2&reg=48 https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+      "regime": {
+        "label": "Selective defensive price leadership; insufficient evidence for structural regime",
+        "change": "New trade remedy and yen funding risks; temporary ceasefire counterweight; no new price confirmation",
+        "confidence": "High on primary decisions, moderate on attributed reporting, low on structural rotation",
+        "marketConfirmation": "18 Dec Nifty week -0.75%; pharma +8.46pp and healthcare +5.95pp relative 3m",
+        "contradictions": "Trade liberalisation vs product-specific duties; temporary ceasefire vs low contract quote; foreign cash buying vs weak breadth",
+        "missingSignals": "Primary NSE/NSDL numerical rows, country TIC, fresh credit spreads and completed bars"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII buy/sell/net",
+          "value": "34773.36 / 30647.19 / +4126.17 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "22763.41 / 22914.20 / -150.79 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "FII/DII 7-day",
+          "value": " +10393.5 / -890.3 INR crore",
+          "period": "Through 18 Dec",
+          "dataClass": "Secondary provisional cash",
+          "source": "https://economictimes.indiatimes.com/markets/fii-dii-activity/cash-provisional"
+        },
+        {
+          "name": "Financial services / metals FPI",
+          "value": "+40216 / -4446 INR crore",
+          "period": "16–30 Nov",
+          "dataClass": "Secondary reported NSDL sector transactions; primary unavailable",
+          "source": "https://compoundingai.in/fii-dii-data/2026-12-18"
+        },
+        {
+          "name": "Equity fund subscriptions",
+          "value": "+6929 vs +32994 INR crore October",
+          "period": "November",
+          "dataClass": "Primary AMFI subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Large/small/mid-cap subscriptions",
+          "value": "-3521 / +5258 / +3801 INR crore",
+          "period": "November",
+          "dataClass": "Primary AMFI subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Debt / silver ETF / gold ETF",
+          "value": "-28667 / +9278 / +9077 INR crore",
+          "period": "November",
+          "dataClass": "Primary AMFI subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC total / private / official",
+          "value": "+19.1 / +38.6 / -19.5 USD billion",
+          "period": "October",
+          "dataClass": "Primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "Foreign long-term US securities net sales",
+          "value": "-29.1 USD billion",
+          "period": "October",
+          "dataClass": "Primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "Nifty 50",
+          "value": "25728.55; week -0.75%; month +1.98%; 3m +10.20%",
+          "period": "18 Dec",
+          "dataClass": "Repository price",
+          "source": "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+        },
+        {
+          "name": "BOJ overnight target",
+          "value": "1.5%",
+          "period": "Effective 21 Dec",
+          "dataClass": "Primary policy",
+          "source": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        },
+        {
+          "name": "CFTC CAD leveraged funds long/short/net",
+          "value": "48310 / 105478 / -57168 contracts",
+          "period": "16 Dec 2026",
+          "dataClass": "Primary futures-only positions; CAD100000 per contract",
+          "source": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+        },
+        {
+          "name": "CFTC EUR leveraged funds long/short/net",
+          "value": "109554 / 188778 / -79224 contracts",
+          "period": "16 Dec 2026",
+          "dataClass": "Primary futures-only positions; EUR125000 per contract",
+          "source": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+        },
+        {
+          "name": "CFTC EUR asset managers net",
+          "value": "+241819 contracts",
+          "period": "16 Dec 2026",
+          "dataClass": "Primary futures-only positions, not cash flow",
+          "source": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-20-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Trade remedies",
+          "geography": "India/US",
+          "title": "US pipe duties qualify headline trade optimism",
+          "whatHappened": "15 Dec US Commerce preliminary subsidy determinations on welded stainless line and pressure pipe; 20 Dec Indian Express reports temporary duties effective 17 Dec.",
+          "whyItMatters": [
+            "Venus 4.09%, Suncity 8.06%, Apex and Trilok 63.10%, others 6.91%: differentiated landed costs can alter export margins.",
+            "US buyers may substitute domestic or alternative suppliers; Indian upstream steel demand and working capital may suffer."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Stainless pipe exporters",
+          "proxies": "Steel mills, logistics, trade finance",
+          "whatCouldChange": "Final determination scheduled 27 Apr 2027; check customs deposits and company US revenue",
+          "caution": "Preliminary, product-specific; not a blanket steel tariff; concurrent antidumping and injury proceedings.",
+          "sources": [
+            "https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and",
+            "https://www.newindianexpress.com/business/2026/Dec/20/the-legal-sport-of-trading-across-borders"
+          ],
+          "evidenceType": "Primary determination plus secondary effective-date report"
+        },
+        {
+          "id": "2026-12-20-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "Japan/global",
+          "title": "BOJ changes overnight target to 1.5%",
+          "whatHappened": "18 Dec BOJ 7–2 decision, effective 21 Dec; basic loan rate 1.75%.",
+          "whyItMatters": [
+            "Higher yen funding costs can reduce leveraged carry attractiveness and raise global discount rates.",
+            "Yen appreciation could raise Japanese machinery import costs for Indian capex buyers; Japanese exporters may face translation pressure."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Banks, duration assets",
+          "proxies": "NBFCs, autos, machinery",
+          "whatCouldChange": "JPY, JGB yields, cross-market credit and cash flows Monday",
+          "caution": "No carry unwind or Indian outflow measured; FX can move opposite on expectations.",
+          "sources": [
+            "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+          ],
+          "evidenceType": "Primary central bank"
+        },
+        {
+          "id": "2026-12-20-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "India/EU",
+          "title": "Signed EU FTA broadens potential export access",
+          "whatHappened": "16 Dec signed FTA, 18 Dec PIB summary describes prospective duty-free access for labour-intensive exports worth over USD33bn.",
+          "whyItMatters": [
+            "Lower tariff barriers could improve textile, leather and engineering competitiveness.",
+            "Testing, logistics and export credit may gain if orders convert; import competition can compress domestic margins."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Textiles, leather, engineering, IT",
+          "proxies": "Ports, packaging, trade finance",
+          "whatCouldChange": "Ratification, effective tariff schedules, rules of origin and order books",
+          "caution": "Signed does not mean effective today; USD33bn is existing export scope, not incremental sales.",
+          "sources": [
+            "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351489&lang=2&reg=48",
+            "https://www.reuters.com/world/india/cars-steel-wines-what-is-eu-india-trade-deal-2026-12-16/"
+          ],
+          "evidenceType": "Primary government plus reporting"
+        },
+        {
+          "id": "2026-12-20-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Geopolitics",
+          "geography": "Russia/Ukraine",
+          "title": "Temporary holiday ceasefires receive public support",
+          "whatHappened": "14 Dec Ukrainian president announced agreement on three periods; 20 Dec Reuters reports Pope welcomed three 48-hour pauses between 24 Dec and 8 Jan.",
+          "whyItMatters": [
+            "If implemented, pauses could reduce near-term freight and energy risk premiums.",
+            "Lower landed fuel costs could help airlines, chemicals and fertilisers, but only if physical supply improves."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Energy, shipping",
+          "proxies": "Airlines, fertilisers, insurance",
+          "whatCouldChange": "Actual compliance, cargo volumes and crude curves",
+          "caution": "Temporary pauses are not permanent peace; latest betting snapshot predates Sunday reporting; contract resolution rules not verified.",
+          "sources": [
+            "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+            "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/"
+          ],
+          "evidenceType": "Primary attributed statement and secondary update"
+        },
+        {
+          "id": "2026-12-20-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Trade and investment",
+          "geography": "India/Canada",
+          "title": "Canada investment pledge is conditional, not realized flow",
+          "whatHappened": "12 Dec CEPA negotiations concluded; 18 Dec minister reported USD250bn investment over 15 years; signing targeted 2027.",
+          "whyItMatters": [
+            "Potential infrastructure, nuclear and minerals projects could expand capital goods demand.",
+            "Tariff access could support labour-intensive exporters and services; import competition affects selected agriculture."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Infrastructure, textiles, services",
+          "proxies": "Electrical equipment, mining, logistics",
+          "whatCouldChange": "Signed agreement, approvals, project-level funding and actual disbursements",
+          "caution": "Pledge is not executed FDI or portfolio flow; no investment timing assumed.",
+          "sources": [
+            "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349174&lang=1&reg=3",
+            "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/"
+          ],
+          "evidenceType": "Primary negotiation status; attributed pledge"
+        },
+        {
+          "id": "2026-12-20-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Domestic policy",
+          "geography": "India",
+          "title": "GST and corporate-law bills on Monday agenda",
+          "whatHappened": "20 Dec reporting says Lok Sabha scheduled to consider three GST amendment bills and corporate law bill on 21 Dec.",
+          "whyItMatters": [
+            "Potential compliance simplification may lower administrative costs for MSMEs and formal supply chains.",
+            "Changes to enforcement and penalties may reduce contingent liabilities; software and compliance providers could see implementation demand."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "MSMEs, formal retail",
+          "proxies": "Accounting software, logistics",
+          "whatCouldChange": "Bill text, passage, assent and commencement",
+          "caution": "Agenda is not enacted law; no tax rate cut assumed.",
+          "sources": [
+            "https://timesofindia.indiatimes.com/business/india-business/parliament-winter-session-3-gst-bills-and-corporate-laws-bill-set-for-lok-sabha-on-december-21/articleshow/136891603.cms"
+          ],
+          "evidenceType": "Secondary parliamentary agenda reporting"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 18 Dec bars unchanged; refresh 19 Dec 17:47:35.769965 UTC. Pharma week +4.86%, month +12.39%, 3m +18.66%, relative +8.46pp, acceleration +2.30pp; healthcare +4.79/+11.89/+16.15%, relative +5.95pp, acceleration +1.04pp. Ranks 1/2 unchanged. Monitor earnings and integration.",
+        "Private banks relative +5.60pp, week -1.03%, month +4.22%, acceleration -7.31pp; PSU banks +4.92pp relative, week -2.78%, month +0.34%, acceleration -14.72pp. Deposit costs and provisions; secondary Nov financial FPI +40216 crore not current flow.",
+        "IT relative +3.10pp, week -4.38%, month +4.58%, acceleration +5.39pp; verify budgets and bookings. Electrical equipment conditional on capex orders.",
+        "Refiners: duty relief conditional on export mix and cracks; oil & gas relative -9.46pp. Airlines/paints/tyres: monitor landed costs and hedges.",
+        "Coal/mining equipment: audit-driven spending possible, no orders confirmed. Metals relative -21.04pp; secondary Nov FPI -4446 crore not current flow.",
+        "Realty/NBFC: realty relative -0.07pp, acceleration -11.37pp; verify funding spreads and bookings.",
+        "Sector leadership and priced event-risk: refreshed 20 Dec 06:51:36.060672 UTC, bars 18 Dec unchanged. Pharma +8.46pp and healthcare +5.95pp relative 3m; ranks unchanged. No new price rotation.",
+        "Fed January 25bp hike YES 83.5c vs 82.5c (+1pp), volume USD130065.74 liquidity USD1226508; Russia x Ukraine ceasefire by December 31, 2026? YES 5.3c vs 5.75c (-0.45pp), volume USD16123.06 liquidity USD103460.53. Matched IDs 3215013/2264328, 20 Dec 06:51:36.124965 UTC vs 19 Dec 17:47:35.858386 UTC. Snapshot predates Sunday ceasefire reporting; betting volume not equity flow. https://polymarket.com/event/fed-decision-in-january-20260729233815502 https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+        "Scanner 20 Dec 06:51:43.495454 UTC, 22 ready, 3 flags Medanta/Fortis/MRF unchanged, bars 18 Dec; no new breakout. Yatharth remains fundamental research candidate.",
+        "Textiles/leather/engineering: conditional FTA upside; verify effective schedules and orders. Stainless pipes: product-specific duty risk; verify US exposure and margin guidance."
+      ],
+      "cooling": [
+        "Bank and realty momentum unchanged from prior report; November equity subscriptions fell from 32994 to 6929 crore, not December transactions.",
+        "IT rebound not yet proven; metals underperformance persists."
+      ],
+      "risks": [
+        "US product-specific duties and antidumping",
+        "Yen funding repricing",
+        "Oil and freight disruption despite temporary pauses",
+        "Rupee and domestic funding pressure",
+        "Trade ratification delays",
+        "AI capex and earnings disappointment",
+        "Year-end liquidity"
+      ],
+      "whatChanged": [
+        "Primary pipe duty rates and BOJ effective-date decision newly examined; older events not new Sunday announcements.",
+        "Sunday ceasefire reporting and parliamentary agenda newly retrieved.",
+        "CFTC primary numerical positions retrieved: CAD and EUR leveraged funds net short; EUR asset managers net long; not equity flow. Report labels comparison date 14 Dec, so not assumed weekly change.",
+        "Fed YES +1pp and ceasefire YES -0.45pp on matched snapshots; no new bars or scanner flags.",
+        "3–14d leadership shifted from IT to pharma as AM documented; no regime upgrade."
+      ],
+      "tomorrowChecklist": [
+        "21 Dec check BOJ implementation, JPY/JGB and Indian funding",
+        "Verify pipe customs deposits and company exposure",
+        "Check FTA ratification and GST bill text",
+        "Verify primary NSE/NSDL and country TIC",
+        "Check actual ceasefire compliance and cargo volumes",
+        "Check fresh sector breadth, scanner bars and news pipeline",
+        "Check corporate earnings, credit events and AI orders"
+      ],
+      "sources": [
+        "https://www.trade.gov/preliminary-affirmative-determinations-countervailing-duty-investigations-welded-stainless-line-and",
+        "https://www.newindianexpress.com/business/2026/Dec/20/the-legal-sport-of-trading-across-borders",
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351489&lang=2&reg=48",
+        "https://www.reuters.com/world/india/cars-steel-wines-what-is-eu-india-trade-deal-2026-12-16/",
+        "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+        "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349174&lang=1&reg=3",
+        "https://www.reuters.com/world/india-says-canada-has-agreed-invest-250-billion-india-over-15-years-2026-12-18/",
+        "https://timesofindia.indiatimes.com/business/india-business/parliament-winter-session-3-gst-bills-and-corporate-laws-bill-set-for-lok-sabha-on-december-21/articleshow/136891603.cms",
+        "https://taxguru.in/excise-duty/diesel-export-saed-reduced-rs-8-rs-0-50-litre-wef-17th-december-2026.html",
+        "https://preppyq.in/wp-content/uploads/2026/12/th.th_international.18_12_2026-2.pdf#page=12",
+        "https://www.organon.com/news/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/",
+        "https://sunpharma.com/wp-content/uploads/2026/12/Intimation-to-SE-SPILGTC-SP-Credit-Rating.pdf",
+        "https://www.reuters.com/world/india/india-coal-mine-disaster-prompts-review-private-mining-contract-safety-audits-2026-12-19/",
+        "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
+        "https://in.marketscreener.com/news/oil-surge-ai-trade-rally-cloud-rupee-outlook-ce7850dddf8cf026",
+        "https://upstox.com/fii-dii-data/?f=rrB5",
+        "https://economictimes.indiatimes.com/markets/fii-dii-activity/cash-provisional",
+        "https://compoundingai.in/fii-dii-data/2026-12-18",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+        "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/",
+        "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-18/",
+        "https://www.cftc.gov/dea/futures/financial_lf.htm"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; editorial/flows 11 Nov; last audit 9 Dec. No current mechanical sentiment.",
+        "Signals refreshed 20 Dec 06:51 UTC; 19:00 pipeline unconfirmed. Dashboard inaccessible via web.",
+        "NSE primary numerical rows unavailable; NSDL inaccessible; AMFI and aggregate TIC rechecked, country TIC unavailable. CFTC positions retrieved, not cash flows. No new verified institutional stake, issuer CDS, election, earnings or AI capex event. No flow file mutation.",
+        "Six stories include older newly examined decisions; no new Indian session. Next audit 23 Dec."
+      ]
+    },
+    {
       "id": "2026-12-20-am",
       "asOf": "2026-12-20",
       "createdAt": "2026-12-20T01:50:47Z",
