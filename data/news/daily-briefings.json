@@ -3,6 +3,309 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-21-pm",
+      "asOf": "2026-12-21",
+      "createdAt": "2026-12-21T13:53:29Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — Monday completed Indian benchmark session; evening repository refresh unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-07",
+        "end": "2026-12-21"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Indian equities retreat as oil and funding pressure persist; US Senate chip restrictions qualify AI demand thesis",
+      "executiveSummary": "Monday NIFTY closes 25,562.55 (-166 points), Sensex 83,277.82 (-376.58); PSU banks lead weakness. INR closes 92.37/USD. US Senate chip-control legislation introduces a concrete counterweight to morning AI earnings thesis, pending House and presidential approval. No fresh sector or stock bars in repository; structural rotation unconfirmed. https://www.rediff.com/business/report/stock-markets-decline-sensex-and-nifty-fall-on-crude-oil-prices/20261221.htm https://www.reuters.com/world/india/rupee-likely-weaken-return-oil-risks-trading-activity-set-thin-2026-12-21/ https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "regime": {
+        "label": "Broad daily equity weakness; structural regime insufficient evidence",
+        "change": "AM oil risk now accompanied by negative Indian close and INR weakness; chip policy risk newly examined",
+        "confidence": "Moderate on reported close and policy stage; low on structural rotation",
+        "marketConfirmation": "NIFTY -0.65%; Sensex -0.45%; PSU banks reported weakest; INR -0.1%",
+        "contradictions": "Asian technology gains versus Indian weakness; reported prior foreign buying versus weak close; yen tightening versus weak Japanese growth",
+        "missingSignals": "21 Dec NSE cash rows, sector and company bars, primary NSDL, country TIC, credit spreads and earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "NIFTY / Sensex",
+          "value": "25562.55 / 83277.82",
+          "period": "21 Dec close",
+          "dataClass": "Reported prices",
+          "source": "https://www.rediff.com/business/report/stock-markets-decline-sensex-and-nifty-fall-on-crude-oil-prices/20261221.htm"
+        },
+        {
+          "name": "USD/INR",
+          "value": "92.37",
+          "period": "21 Dec close",
+          "dataClass": "Reported FX",
+          "source": "https://www.reuters.com/world/india/rupee-likely-weaken-return-oil-risks-trading-activity-set-thin-2026-12-21/"
+        },
+        {
+          "name": "India 10y / liquidity deficit",
+          "value": "7.2093% / INR3.04tn",
+          "period": "21 Dec 11:15 IST / 18 Dec",
+          "dataClass": "Reported intraday yield / liquidity",
+          "source": "https://www.brecorder.com/news/40454591/india-bonds-tread-water-oil-rally-keeps-traders-wary"
+        },
+        {
+          "name": "FII / DII gross buy sell net",
+          "value": "Unavailable",
+          "period": "21 Dec",
+          "dataClass": "Primary rows unavailable",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "FII buy/sell/net",
+          "value": "34773.36 / 30647.19 / +4126.17 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary provisional; date conflict",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "22763.41 / 22914.20 / -150.79 INR crore",
+          "period": "18 Dec",
+          "dataClass": "Secondary provisional; date conflict",
+          "source": "https://upstox.com/fii-dii-data/?f=rrB5"
+        },
+        {
+          "name": "December FPI aggregate",
+          "value": "30684 INR crore",
+          "period": "December through latest reported date, exact cutoff unconfirmed",
+          "dataClass": "Secondary NSDL attribution; not sector flow",
+          "source": "https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-fpi-inflows-to-gold-rates-five-key-factors-that-may-drive-sensex-nifty-50-on-december-21-12492009/amp/1"
+        },
+        {
+          "name": "NSDL sector allocations",
+          "value": "Unavailable",
+          "period": "1–15 Dec",
+          "dataClass": "Primary inaccessible",
+          "source": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx"
+        },
+        {
+          "name": "Equity / debt MF net",
+          "value": "6929 / -28667 INR crore",
+          "period": "November",
+          "dataClass": "Primary subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC total/private/official",
+          "value": "+19.1 / +38.6 / -19.5 USD bn",
+          "period": "October",
+          "dataClass": "Primary aggregate transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CAD leveraged funds long/short/net",
+          "value": "48310 / 105478 / -57168 contracts",
+          "period": "16 Dec",
+          "dataClass": "Primary futures only; CAD100000 each",
+          "source": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-21-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "India equities",
+          "geography": "India",
+          "title": "Monday broad decline confirms near-term pressure",
+          "whatHappened": "21 Dec NIFTY 25562.55, down 166; Sensex 83277.82, down 376.58; PSU banks weakest in reported broad decline.",
+          "whyItMatters": [
+            "Higher oil and funding costs can reduce expected earnings and increase discount rates.",
+            "Bank weakness can affect credit-sensitive realty and consumer demand through financing conditions."
+          ],
+          "smartMoney": "Event-specific executed institutional transactions not measured.",
+          "direct": "Banks, equities",
+          "proxies": "NBFCs, cement, autos",
+          "whatCouldChange": "Fresh breadth and sector close; sustained broad rebound invalidates daily weakness extrapolation",
+          "caution": "One day is not structural rotation; no sector purchases inferred.",
+          "sources": [
+            "https://www.rediff.com/business/report/stock-markets-decline-sensex-and-nifty-fall-on-crude-oil-prices/20261221.htm",
+            "https://economictimes.indiatimes.com/markets/stocks/news/sensex-falls-over-300-points-nifty-below-25600-as-oil-jumps-back-above-90-what-lies-ahead/articleshow/136909898.cms"
+          ],
+          "evidenceType": "Attributed public reporting; interpretation conditional"
+        },
+        {
+          "id": "2026-12-21-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "FX and oil",
+          "geography": "India/Middle East",
+          "title": "Rupee closes weaker despite reported foreign support",
+          "whatHappened": "21 Dec Reuters reports INR 92.37/USD, down 0.1%; Brent near $90.",
+          "whyItMatters": [
+            "Higher dollar import costs pressure fuel users and working capital.",
+            "Export translation gains depend on hedges and demand; thin trading can amplify price moves."
+          ],
+          "smartMoney": "Event-specific executed institutional transactions not measured.",
+          "direct": "Airlines, refiners, importers",
+          "proxies": "Tyres, paints, chemicals, exporters",
+          "whatCouldChange": "Landed oil, freight and INR closes; sustained normalization invalidates cost shock",
+          "caution": "No measured physical supply loss or FX intervention.",
+          "sources": [
+            "https://www.reuters.com/world/india/rupee-likely-weaken-return-oil-risks-trading-activity-set-thin-2026-12-21/"
+          ],
+          "evidenceType": "Attributed public reporting; interpretation conditional"
+        },
+        {
+          "id": "2026-12-21-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "India",
+          "title": "Liquidity deficit constrains bond demand",
+          "whatHappened": "21 Dec Reuters reports 7.2093% benchmark yield at 11:15 IST; Friday banking liquidity deficit INR3.04tn; November CPI 6.17%.",
+          "whyItMatters": [
+            "Liquidity deficit can raise marginal funding costs and compress lender margins.",
+            "Higher sovereign yields can increase corporate hurdle rates and reduce housing affordability."
+          ],
+          "smartMoney": "Event-specific executed institutional transactions not measured.",
+          "direct": "Banks, bonds, NBFCs",
+          "proxies": "Realty, durables, infrastructure",
+          "whatCouldChange": "RBI operations, closing yields, deposit rates; deficit normalization weakens thesis",
+          "caution": "Intraday yield not closing; CPI and liquidity are lagged.",
+          "sources": [
+            "https://www.brecorder.com/news/40454591/india-bonds-tread-water-oil-rally-keeps-traders-wary"
+          ],
+          "evidenceType": "Attributed public reporting; interpretation conditional"
+        },
+        {
+          "id": "2026-12-21-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "AI trade policy",
+          "geography": "US/China/Japan/India",
+          "title": "US Senate passes advanced-chip restrictions",
+          "whatHappened": "20 Dec Senate passage reported 21 Dec; House and presidential approval outstanding; proposed controls cover overseas access and equipment.",
+          "whyItMatters": [
+            "China-exposed chip and equipment revenue may face restrictions; Japanese equipment shares reportedly fell.",
+            "Indian data centres may face compliance and procurement costs; substitution opportunities require actual orders."
+          ],
+          "smartMoney": "Event-specific executed institutional transactions not measured.",
+          "direct": "Semiconductors, cloud",
+          "proxies": "Electrical equipment, cooling, IT integration",
+          "whatCouldChange": "House vote, final text, licences, supplier orders; dilution or rejection invalidates policy thesis",
+          "caution": "Not enacted law; not universal AI demand collapse.",
+          "sources": [
+            "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+            "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+          ],
+          "evidenceType": "Attributed public reporting; interpretation conditional"
+        },
+        {
+          "id": "2026-12-21-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Geopolitics",
+          "geography": "Ukraine/Canada/EU",
+          "title": "Ukraine reports Canadian budget support",
+          "whatHappened": "20 Dec Zelenskiy reports about USD3.15bn Canadian support for 2027 and expected EUR9.8bn EU tranche.",
+          "whyItMatters": [
+            "Budget support may reduce immediate fiscal financing stress.",
+            "Defence funding can sustain procurement demand but does not normalize energy or freight."
+          ],
+          "smartMoney": "Event-specific executed institutional transactions not measured.",
+          "direct": "Sovereign financing, defence",
+          "proxies": "Freight, fertilisers, energy",
+          "whatCouldChange": "Actual disbursement and procurement; delays weaken transmission",
+          "caution": "Announcement not realized flow; no Indian contract or ceasefire inferred.",
+          "sources": [
+            "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/"
+          ],
+          "evidenceType": "Attributed public reporting; interpretation conditional"
+        },
+        {
+          "id": "2026-12-21-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Global rates",
+          "geography": "Japan/India",
+          "title": "BOJ tightening faces growth counterweight",
+          "whatHappened": "21 Dec Reuters analysis notes 1.5% policy rate and Q3 annualized GDP contraction 0.8%; further tightening path uncertain.",
+          "whyItMatters": [
+            "Higher yen funding rates may pressure carry strategies and global discount rates.",
+            "Weak Japanese demand may limit tightening and affect Indian exporters and machinery costs."
+          ],
+          "smartMoney": "Event-specific executed institutional transactions not measured.",
+          "direct": "JPY, Japanese bonds",
+          "proxies": "Indian NBFCs, machinery, IT",
+          "whatCouldChange": "JPY, JGB yields, actual cross-border transactions; pause or stable funding weakens thesis",
+          "caution": "No measured carry liquidation; future rate path is analyst expectation.",
+          "sources": [
+            "https://www.reuters.com/markets/asia/bank-japans-rate-hike-push-faces-political-test-2027-2026-12-21/"
+          ],
+          "evidenceType": "Attributed public reporting; interpretation conditional"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: repository 21 Dec 07:38:07.335564 UTC, underlying 18 Dec bars only. Pharma rank 1, week +4.86%, month +12.39%, 3m +18.66%, relative +8.46pp, acceleration +2.30pp; healthcare rank 2, +4.79/+11.89/+16.15%, relative +5.95pp, acceleration +1.04pp. Monday pharma weakness reported intraday; no updated rank. Check earnings and hospital occupancy.",
+        "IT rank 7 vs rank 1 on 8 Dec; week -4.38%, month +4.58%, 3m +13.30%, relative +3.10pp, acceleration +5.39pp. Chip restrictions qualify AM Micron thesis; check final law and Indian orders.",
+        "Airlines/tyres/paints: oil and INR pressure; check hedges and landed costs; no new margins.",
+        "Refiners: export duty offset vs crude; check netbacks and volumes.",
+        "Polymarket 21 Dec 07:38:07.401295 UTC vs 20 Dec 17:53:09.708282 UTC: Fed +25bp January 2027 YES 84.5c unchanged, volume USD51097.36, liquidity USD1162063.26; Russia forced mobilization by Dec31 2026 YES 1.5c vs 15.55c (-14.05pp), volume USD429270.22, liquidity USD44591.93; ceasefire by Dec31 2026 YES 3.1c vs 5.15c (-2.05pp), volume USD59284.94, liquidity USD94544.22. Expiry mismatch on ceasefire; nearing expiry and contract criteria may drive repricing, not evidence of peace. Betting not institutional flows. https://polymarket.com/event/fed-decision-in-january-20260729233815502 https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+      ],
+      "cooling": [
+        "Private banks rank 3 relative +5.60pp, week -1.03%, month +4.22%, 3m +15.80%, acceleration -7.31pp; PSU banks rank 4 relative +4.92pp, week -2.78%, month +0.34%, 3m +15.12%, acceleration -14.72pp. Monday reported PSU weakness; check NIM and provisions.",
+        "Realty relative -0.07pp, acceleration -11.37pp; funding pressure; check mortgage and borrowing costs.",
+        "Metals relative -21.04pp, month -4.78%; check demand and tariff exposure."
+      ],
+      "risks": [
+        "Brent and freight escalation",
+        "INR depreciation",
+        "RBI liquidity deficit and yields",
+        "US chip legislation and retaliation",
+        "Japanese funding shock",
+        "Thin holiday liquidity and weak breadth",
+        "Unreconciled institutional cash figures"
+      ],
+      "whatChanged": [
+        "Monday benchmark close now available; AM lacked completed session.",
+        "INR closing quote replaces premarket uncertainty.",
+        "US Senate chip restrictions and Japanese equipment weakness qualify AI hardware thesis.",
+        "New Polymarket snapshot shows mobilization and ceasefire contracts both lower; Fed unchanged.",
+        "Friday cash figures conflict: Moneycontrol labels 17 Dec amounts as 18 Dec; Upstox and PTI support FII +4126.17; primary rows unavailable.",
+        "No fresh company bars; Medanta, Fortis and MRF flags unchanged; no new technical event."
+      ],
+      "tomorrowChecklist": [
+        "Retrieve 21 Dec NSE gross buy/sell/net and reconcile date conflict",
+        "Check NSDL 1–15 Dec sector allocation and aggregate scope",
+        "Retrieve completed sector and company bars and breadth",
+        "Check RBI liquidity and closing bond yields",
+        "Check oil cargoes, freight, INR and US PCE release timing",
+        "Verify House chip vote and final policy",
+        "Check corporate filings, actual stakes, credit events and AI orders"
+      ],
+      "sources": [
+        "https://www.rediff.com/business/report/stock-markets-decline-sensex-and-nifty-fall-on-crude-oil-prices/20261221.htm",
+        "https://www.reuters.com/world/india/rupee-likely-weaken-return-oil-risks-trading-activity-set-thin-2026-12-21/",
+        "https://www.brecorder.com/news/40454591/india-bonds-tread-water-oil-rally-keeps-traders-wary",
+        "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+        "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
+        "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
+        "https://www.reuters.com/markets/asia/bank-japans-rate-hike-push-faces-political-test-2027-2026-12-21/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://upstox.com/fii-dii-data/?f=rrB5",
+        "https://www.moneycontrol.com/news/business/markets/first-tick-top-global-cues-to-watch-in-today-s-trade-59-14106036.html",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/financial_lf.htm",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-fpi-inflows-to-gold-rates-five-key-factors-that-may-drive-sensex-nifty-50-on-december-21-12492009/amp/1",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
+        "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+        "https://economictimes.indiatimes.com/markets/stocks/news/sensex-falls-over-300-points-nifty-below-25600-as-oil-jumps-back-above-90-what-lies-ahead/articleshow/136909898.cms"
+      ],
+      "limitations": [
+        "News articles/ranked/scans/pulse 9 Dec 13:18:10.979237 UTC; 1322 articles, 15/15 feeds then; stale lexical index excluded. Editorial/flows 11 Nov; last audit 9 Dec; next due 23 Dec.",
+        "Sector 21 Dec 07:38:07.335564 UTC; Polymarket/history 07:38:07.401295 UTC; stock scanner 07:38:12.332164 UTC; all Indian bars 18 Dec; watch universe 12 Nov, 22 names. Evening refresh unconfirmed. Dashboard web retrieval failed.",
+        "No primary 21 Dec cash, NSDL sector rows, country TIC, current global fund flows, issuer CDS, new executed stakes or primary corporate earnings retrieved. No new flow records added."
+      ]
+    },
+    {
       "id": "2026-12-21-am",
       "asOf": "2026-12-21",
       "createdAt": "2026-12-21T01:59:08Z",
