@@ -3,6 +3,342 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-22-pm",
+      "asOf": "2026-12-22",
+      "createdAt": "2026-12-22T13:52:12.592Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; structural regime insufficient evidence",
+      "marketSession": "PM — Tuesday completed Indian session; evening source refresh not confirmed",
+      "coverageWindow": {
+        "start": "2026-12-08",
+        "end": "2026-12-22"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "House clears chip controls as Indian equities and rupee weaken; fiscal supply risk adds funding pressure",
+      "executiveSummary": "Nifty closes at 25465.20, INR 92.79, Brent $91.70 intraday. House passage materially advances chip restrictions but signature pending. Additional Indian spending request adds bond supply risk. Current cash flows and fresh sector bars unavailable. https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/ https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/ https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519 https://www.brecorder.com/news/40454775/",
+      "regime": {
+        "label": "Domestic price weakness; structural regime insufficient evidence",
+        "change": "Second down session and broader FX pressure; chip bill advances from Senate to House; Asian weakness contrasts with prior US rebound.",
+        "confidence": "Moderate on reported prices and legislative progression; low on structural flows",
+        "marketConfirmation": "10/16 sectors down; Nifty -0.38%, INR 92.79",
+        "contradictions": "European shares rise while Asian chips weaken; oil oversupply risk; Indian bond yield eased intraday",
+        "missingSignals": "22 Dec cash, sector bars, primary NSDL, credit spreads, earnings revisions, country TIC"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty / Sensex",
+          "value": "25465.20 / 82831.56",
+          "period": "22 Dec close",
+          "dataClass": "Reported price",
+          "source": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+        },
+        {
+          "name": "INR / Brent",
+          "value": "92.79 close / USD91.70 intraday",
+          "period": "22 Dec",
+          "dataClass": "Reported price",
+          "source": "https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/"
+        },
+        {
+          "name": "Additional net spending sought",
+          "value": "INR1.1 trillion",
+          "period": "22 Dec reporting",
+          "dataClass": "Fiscal proposal",
+          "source": "https://www.brecorder.com/news/40454775/"
+        },
+        {
+          "name": "22 Dec FII/DII buy/sell/net",
+          "value": "Unavailable",
+          "period": "22 Dec",
+          "dataClass": "Not retrieved",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=osdF"
+        },
+        {
+          "name": "FII combined buy/sell/net",
+          "value": "13769.35 / 23199.02 / -9429.67 INR crore",
+          "period": "21 Dec",
+          "dataClass": "Provisional exchange cash",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=osdF"
+        },
+        {
+          "name": "DII combined buy/sell/net",
+          "value": "21493.93 / 13839.29 / +7654.64 INR crore",
+          "period": "21 Dec",
+          "dataClass": "Provisional exchange cash",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=osdF"
+        },
+        {
+          "name": "NSDL sector total",
+          "value": "22000 vs 72197 INR crore",
+          "period": "1–15 Dec vs 16–30 Nov",
+          "dataClass": "Secondary sector transactions",
+          "source": "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html"
+        },
+        {
+          "name": "Financials / IT / power",
+          "value": "+24332 / +6500 / -18414 INR crore",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary sector transactions",
+          "source": "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html"
+        },
+        {
+          "name": "AMFI debt / silver ETF / gold ETF",
+          "value": "-28667 / +9278 / +9077 INR crore",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Equity MF subscriptions",
+          "value": "6929 INR crore",
+          "period": "November",
+          "dataClass": "Prior reported figure; AMFI report retrieved",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC aggregate/private/official",
+          "value": "+19.1 / +38.6 / -19.5 USD bn",
+          "period": "October",
+          "dataClass": "Prior aggregate figures; release retrieved",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CAD leveraged long/short/net",
+          "value": "48310 / 105478 / -57168 contracts",
+          "period": "16 Dec",
+          "dataClass": "Primary futures; CAD100000 each",
+          "source": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+        },
+        {
+          "name": "AMFI equity subscriptions",
+          "value": "6929 vs 32994 INR crore",
+          "period": "Nov vs Oct",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-22-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Equities",
+          "geography": "India",
+          "title": "Second session of losses broadens domestic stress",
+          "whatHappened": "22 Dec Nifty 25465.20 (-0.38%), Sensex 82831.56 (-0.54%), 10 of 16 sectors down; small caps -1.2%, mid caps -0.6%.",
+          "whyItMatters": [
+            "Weak breadth reduces confidence in a narrow index recovery.",
+            "Financial weakness can raise equity funding costs and reduce risk appetite."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "Banks, NBFCs",
+          "proxies": "Brokers, realty",
+          "whatCouldChange": "Check repeated breadth and cash flows; broad recovery invalidates persistence.",
+          "caution": "Profit taking and holiday liquidity can exaggerate moves.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+          ],
+          "evidenceType": "Reuters reporting; primary release not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Trade and AI",
+          "geography": "US/China/Asia",
+          "title": "House clears chip controls",
+          "whatHappened": "22 Dec Reuters reports House vote 331-0 after Senate approval; presidential signature pending. Korea Kospi -2.2%, Taiwan -2.1% intraday.",
+          "whyItMatters": [
+            "Restrictions on overseas computing access could reduce addressable chip revenue.",
+            "Allied equipment controls could raise procurement and compliance costs for data centres."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "Semiconductors, IT",
+          "proxies": "Cooling, electrical equipment, cloud integrators",
+          "whatCouldChange": "Check signature, implementing rules and actual orders; exemptions or delays weaken thesis.",
+          "caution": "Not enacted; price changes not flows.",
+          "sources": [
+            "https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519",
+            "https://www.devdiscourse.com/article/international/4024336-global-markets-asian-shares-weaken-as-us-chip-curb-sours-ai-mood"
+          ],
+          "evidenceType": "Reuters reporting; primary release not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Oil and FX",
+          "geography": "India/Middle East",
+          "title": "Rupee and oil pressure intensifies",
+          "whatHappened": "22 Dec INR 92.79 per USD versus 92.37; Brent futures $91.70 intraday, +1.2%.",
+          "whyItMatters": [
+            "Higher import costs pressure fuel users and working capital.",
+            "Dollar demand and imported inflation constrain monetary relief."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "Airlines, refiners",
+          "proxies": "Tyres, paints, chemicals, fertilisers",
+          "whatCouldChange": "Check physical shipments, settlement and FX; lower landed costs invalidate shock.",
+          "caution": "Supply glut remains counterevidence; no measured production loss.",
+          "sources": [
+            "https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/",
+            "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+          ],
+          "evidenceType": "Reuters reporting; primary release not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Rates and fiscal",
+          "geography": "India/US",
+          "title": "Additional spending request adds bond supply risk",
+          "whatHappened": "22 Dec Reuters reports INR1.1 trillion additional net spending sought; 2036 yield 7.2605% at 10:30 IST vs 7.2722% Monday close; US 10y 5.01% reported.",
+          "whyItMatters": [
+            "Extra borrowing could increase term premium and mark-to-market losses.",
+            "Higher marginal financing costs could compress NBFC and property earnings."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "Banks, NBFCs",
+          "proxies": "Realty, infrastructure",
+          "whatCouldChange": "Check parliamentary approval, auction cutoffs, closing yields and RBI liquidity; lower supply or yields weaken thesis.",
+          "caution": "Request not enacted; intraday yields not close.",
+          "sources": [
+            "https://www.brecorder.com/news/40454775/"
+          ],
+          "evidenceType": "Reuters reporting; primary release not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-pm-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "Corporate credit",
+          "geography": "India",
+          "title": "IIFL Finance tax notice creates issuer-specific risk",
+          "whatHappened": "22 Dec Reuters reports INR92.92bn show-cause penalty notice and 3.1% share decline.",
+          "whyItMatters": [
+            "Potential contingent liability could reduce capital buffers if crystallized.",
+            "Funding spreads and lender confidence could deteriorate if liability becomes payable."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "IIFL Finance",
+          "proxies": "Other NBFCs only if funding contagion observed",
+          "whatCouldChange": "Check original filing, legal response, provisioning and actual funding spreads; dismissal invalidates liability thesis.",
+          "caution": "Notice is not final penalty or CDS event; original filing not retrieved.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+          ],
+          "evidenceType": "Reuters reporting; primary release not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-pm-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Trade",
+          "geography": "Canada/US",
+          "title": "Canadian trade diversification uneven",
+          "whatHappened": "22 Dec Reuters reports Jan-Oct 2026 tariff-hit exports to US down CAD19.29bn vs same 2024 period, other destinations up CAD3.78bn; non-US gold/oil/canola sales up CAD47.8bn.",
+          "whyItMatters": [
+            "Manufacturers face switching costs and integrated supply chains.",
+            "Commodity gains partly reflect prices and cannot establish volume-led diversification."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "Auto parts, steel, lumber",
+          "proxies": "Logistics, commodity processors",
+          "whatCouldChange": "Check volumes and actual tariff schedules; sustained alternative manufacturing orders weaken thesis.",
+          "caution": "Canada data not Indian flows or proof of India trade agreement gains.",
+          "sources": [
+            "https://www.reuters.com/markets/us/canada-diversifies-trade-tariff-free-sectors-while-manufacturers-struggle-2026-12-22/"
+          ],
+          "evidenceType": "Reuters reporting; primary release not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-pm-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Corporate transactions",
+          "geography": "India",
+          "title": "Crop protection acquisition and grid orders",
+          "whatHappened": "22 Dec Ventura reports Crystal Crop completed FMC India acquisition at revised INR1447 crore consideration and Skipper INR1520 crore transmission orders.",
+          "whyItMatters": [
+            "Acquisition adds brands and manufacturing capacity but integration and payment terms matter.",
+            "Grid orders support backlog but revenue conversion and receivables determine cash generation."
+          ],
+          "smartMoney": "Not measured for this event; 22 Dec cash unavailable.",
+          "direct": "Agrochemicals, transmission equipment",
+          "proxies": "Packaging, towers, cables",
+          "whatCouldChange": "Check original filings, closing adjustments, margins and collections; cancellation or delays weaken thesis.",
+          "caution": "Secondary report only; commercial transaction not institutional equity flow.",
+          "sources": [
+            "https://www.investmentguruindia.com/newsdetail/daily-market-update-report-22nd-december-2026-by-ventura-securities-ltd432024"
+          ],
+          "evidenceType": "Secondary broker report; primary filings unavailable"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 22 Dec 07:45:15.442552 UTC refresh still uses 21 Dec bars. Pharma rank1 week +1.97%, month +10.01%, 3m +15.57%, relative +6.40pp, acceleration -0.89pp; healthcare rank4 from 2, week +1.95%, month +8.91%, relative +4.14pp, acceleration -3.72pp. No new rank change versus AM; check earnings and occupancy.",
+        "IT rank3 from 7 on prior session, week -3.52%, month +4.53%, 3m +13.56%, relative +4.39pp, acceleration +6.89pp. House vote adds downside policy risk; check bookings and implementation. Secondary NSDL 1–15 Dec +6500 crore vs +3949; no current flow attribution.",
+        "Power: historical secondary NSDL -18414 crore; grid orders counterexample, check execution and receivables.",
+        "Fuel users: oil and FX worsen, check hedges and landed costs; upstream benefit conditional.",
+        "Polymarket 22 Dec 07:45:15.527039 UTC vs 21 Dec 21:47:43.943407 UTC: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 84.5c unchanged, volume USD86864.80 liquidity USD1190190.81 https://polymarket.com/event/fed-decision-in-january-20260729233815502 ; June 2027 equivalent exact question YES 33.5c vs 31.5c (+2pp), volume USD19417.29 liquidity USD160533.09 https://polymarket.com/event/fed-decision-in-june-2027 . Meeting-specific quotes not objective probabilities or equity flows; compare actual yields. No directly matched chip-law contract verified."
+      ],
+      "cooling": [
+        "Private banks rank2, week -2.11%, month -0.97%, relative +5.42pp, acceleration -18.86pp; check deposit costs.",
+        "PSU banks rank8, week -4.49%, month -7.27%, relative +1.06pp, acceleration -26.93pp; check governance and provisions.",
+        "Realty relative -0.36pp; fiscal supply risk adds funding pressure; check spreads.",
+        "Metals relative -20.91pp; Canada evidence underscores trade switching costs, not direct India exposure."
+      ],
+      "risks": [
+        "Persistent foreign selling",
+        "Brent and freight escalation",
+        "INR depreciation",
+        "US inflation and yields",
+        "Chip bill signature and retaliation",
+        "Fiscal borrowing and NBFC funding",
+        "Thin holiday liquidity"
+      ],
+      "whatChanged": [
+        "22 Dec close confirms second session decline and INR weakness.",
+        "House passage advances chip legislation beyond prior Senate stage.",
+        "Additional spending request and intraday bond data add fiscal transmission.",
+        "June Fed YES +2pp versus AM snapshot; January unchanged.",
+        "No new completed sector or company bars; MRF reappears on stale 18 Dec bar, not a new signal. Fortis unchanged."
+      ],
+      "tomorrowChecklist": [
+        "Retrieve 22 Dec NSE gross buy/sell/net and final NSDL/CDSL",
+        "Check primary NSDL sector rows and country TIC",
+        "Verify completed 22 Dec sector/company bars and news pipeline recovery",
+        "Check US inflation and chip signature",
+        "Check oil settlement, INR, bond auction and RBI liquidity",
+        "Verify IIFL notice and corporate filings",
+        "23 Dec fortnightly audit"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+        "https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/",
+        "https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519",
+        "https://www.brecorder.com/news/40454775/",
+        "https://www.reuters.com/markets/us/canada-diversifies-trade-tariff-free-sectors-while-manufacturers-struggle-2026-12-22/",
+        "https://www.devdiscourse.com/article/international/4024336-global-markets-asian-shares-weaken-as-us-chip-curb-sours-ai-mood",
+        "https://www.investmentguruindia.com/newsdetail/daily-market-update-report-22nd-december-2026-by-ventura-securities-ltd432024",
+        "https://www.reuters.com/world/india/indias-rbi-consults-banks-rebuilding-fx-reserves-without-hurting-rupee-sources-2026-12-22/",
+        "https://www.nseindia.in/reports/fii-dii?os=osdF",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/financial_lf.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse last 9 Dec 13:18:10.979237 UTC; 15 feeds then, no current archive coverage. Editorial and flows dated 11 Nov; latest audit 9 Dec. Mechanical tone excluded.",
+        "Sector and Polymarket latest refresh 22 Dec 07:45 UTC; scanner 07:45:21.158832 UTC, 22/22 ready but bars no later than 21 Dec. Evening refresh unconfirmed. Fortis existing conflict, MRF stale 18 Dec reclaim; no new confirmed event.",
+        "Primary NSE table still 21 Dec: combined FII buy 13769.35 sell 23199.02 net -9429.67; DII buy 21493.93 sell 13839.29 net +7654.64; NSE-only different scope. No new flow appended.",
+        "Primary NSDL inaccessible; historical secondary figures not current flow. Country TIC, global fund flows, executed institutional stakes, issuer CDS, election updates and primary corporate filings unverified. CFTC 16 Dec CAD leveraged 48310 long 105478 short, net -57168 contracts of CAD100000; lagged positioning.",
+        "Live signals dashboard inaccessible. No new audit due until 23 Dec."
+      ]
+    },
+    {
       "id": "2026-12-22-am",
       "asOf": "2026-12-22",
       "createdAt": "2026-12-22T01:59:52Z",
