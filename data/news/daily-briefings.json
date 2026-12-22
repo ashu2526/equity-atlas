@@ -3,6 +3,311 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-22-am",
+      "asOf": "2026-12-22",
+      "createdAt": "2026-12-22T01:59:52Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; structural regime insufficient evidence",
+      "marketSession": "AM — Tuesday pre-market; prior completed Indian session 21 Dec; overnight refresh available",
+      "coverageWindow": {
+        "start": "2026-12-08",
+        "end": "2026-12-22"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Foreign cash selling reverses buying streak; sector allocations diverge as US equities rebound",
+      "executiveSummary": "21 Dec combined provisional foreign selling INR9429.67 crore and domestic buying INR7654.64 crore now verified from exchange table and corroborated. Secondary NSDL reporting shows slower financial buying, stronger IT buying and power selling in first half December. Fresh completed sector bars show pharma still leads but momentum cools; IT rises to rank 3. US S&P +0.66% overnight contrasts with India weakness. https://www.nseindia.com/reports/fii-dii https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html https://in.marketscreener.com/news/wall-street-and-oil-gain-as-investors-eye-ai-inflation-risks-ce7850d3dd8bf425",
+      "regime": {
+        "label": "Domestic foreign-selling stress; selective relative leadership; structural regime insufficient evidence",
+        "change": "Cash reversal and fresh sector bars replace yesterday's missing observations; global equity rebound contradicts uniform risk-off.",
+        "confidence": "Moderate-high on provisional cash and repository prices; moderate on secondary sector allocations; low on structural regime",
+        "marketConfirmation": "Nifty 25562.55; 3m +9.17%, month -0.92%; pharma relative +6.40pp; IT +4.39pp",
+        "contradictions": "US rebound versus Indian decline; financial sector historical purchases versus cooling prices; oil supply risk versus oversupply.",
+        "missingSignals": "Primary NSDL sector rows, country TIC, current global fund flows, credit spreads/CDS, systematic earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII combined buy/sell/net",
+          "value": "13769.35 / 23199.02 / -9429.67 INR crore",
+          "period": "21 Dec",
+          "dataClass": "Provisional exchange cash",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "DII combined buy/sell/net",
+          "value": "21493.93 / 13839.29 / +7654.64 INR crore",
+          "period": "21 Dec",
+          "dataClass": "Provisional exchange cash",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "NSE-only FII / DII net",
+          "value": "-9274.33 / +7794.25 INR crore",
+          "period": "21 Dec",
+          "dataClass": "Provisional NSE-only cash",
+          "source": "https://www.nseindia.com/reports/fii-dii"
+        },
+        {
+          "name": "NSDL sector total",
+          "value": "22000 vs 72197 INR crore",
+          "period": "1–15 Dec vs 16–30 Nov",
+          "dataClass": "Secondary sector transactions",
+          "source": "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html"
+        },
+        {
+          "name": "Financials / IT / power",
+          "value": "+24332 / +6500 / -18414 INR crore",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary sector transactions",
+          "source": "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html"
+        },
+        {
+          "name": "Consumer services / healthcare / autos",
+          "value": "+8587 / +3281 / +1709 INR crore",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary sector transactions",
+          "source": "https://pivoq.in/market/fii-dii"
+        },
+        {
+          "name": "AMFI debt / silver ETF / gold ETF",
+          "value": "-28667 / +9278 / +9077 INR crore",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "Equity MF subscriptions",
+          "value": "6929 INR crore",
+          "period": "November",
+          "dataClass": "Prior reported figure; AMFI report retrieved",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC aggregate/private/official",
+          "value": "+19.1 / +38.6 / -19.5 USD bn",
+          "period": "October",
+          "dataClass": "Prior aggregate figures; release retrieved",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CAD leveraged long/short/net",
+          "value": "48310 / 105478 / -57168 contracts",
+          "period": "16 Dec",
+          "dataClass": "Primary futures; CAD100000 each",
+          "source": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+        },
+        {
+          "name": "Country TIC / current global fund flows / executed institutional stakes",
+          "value": "Unavailable",
+          "period": "Latest",
+          "dataClass": "Not verified",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-22-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Cash flows",
+          "geography": "India",
+          "title": "Foreign cash selling reverses five-session buying streak",
+          "whatHappened": "21 Dec combined exchange provisional FII net -9429.67 crore; DII +7654.64 crore; Nifty -0.65%. Previously missing.",
+          "whyItMatters": [
+            "Foreign supply can pressure liquid large caps and market liquidity.",
+            "Domestic absorption offsets much but not all net foreign selling; sustained reversal could raise equity risk premium."
+          ],
+          "smartMoney": "Direct aggregate cash transactions measured; sector attribution unavailable.",
+          "direct": "Large caps, banks",
+          "proxies": "Brokers, NBFCs",
+          "whatCouldChange": "Repeat selling and breadth deterioration confirm; renewed foreign buying and broad recovery invalidate persistence.",
+          "caution": "Provisional, not final NSDL or sector flows.",
+          "sources": [
+            "https://www.nseindia.com/reports/fii-dii",
+            "https://upstox.com/fii-dii-data/?f=rrB5"
+          ],
+          "evidenceType": "Exchange table and corroborating secondary data"
+        },
+        {
+          "id": "2026-12-22-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Sector flows",
+          "geography": "India",
+          "title": "Fortnightly foreign allocations diverge",
+          "whatHappened": "21 Dec reporting of 1–15 Dec NSDL data: total +22000 crore vs +72197 previous fortnight; financials +24332, IT +6500, power -18414.",
+          "whyItMatters": [
+            "Financial buying slowed from +40216 despite continued positive allocation; bank price momentum has cooled.",
+            "IT buying rose from +3949; power selling contrasts with individual infrastructure orders."
+          ],
+          "smartMoney": "Secondary NSDL-attributed sector transactions, not primary verified.",
+          "direct": "Financials, IT, power",
+          "proxies": "NBFCs, cables, utilities",
+          "whatCouldChange": "Primary NSDL report and next fortnight; reversal of allocations invalidates persistence.",
+          "caution": "Period ends 15 Dec, cannot explain 21 Dec selling; holdings not transactions.",
+          "sources": [
+            "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html",
+            "https://tietiy.in/fii-dii-data/sectors/",
+            "https://compoundingai.in/fpi-sector-flows/2026-12-01-to-2026-12-15"
+          ],
+          "evidenceType": "Corroborated secondary reporting"
+        },
+        {
+          "id": "2026-12-22-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Global equities and rates",
+          "geography": "US/India",
+          "title": "Wall Street advances despite chip-control risk",
+          "whatHappened": "21 Dec US close reported 22 Dec 03:05 IST: S&P +0.66%, Nasdaq +0.52%, Dow +0.45%; Nvidia +0.2%, AMD -1.5%.",
+          "whyItMatters": [
+            "Global equity rebound contrasts with Indian weakness, limiting global risk-off inference.",
+            "Chip policy and upcoming inflation data can alter technology revenue and discount rates."
+          ],
+          "smartMoney": "Not measured.",
+          "direct": "US technology, Indian IT",
+          "proxies": "Data centres, electrical equipment",
+          "whatCouldChange": "House final vote, PCE, yields and Indian IT orders; broad reversal weakens relief thesis.",
+          "caution": "House consideration not enactment; price gains not capital flows.",
+          "sources": [
+            "https://in.marketscreener.com/news/wall-street-and-oil-gain-as-investors-eye-ai-inflation-risks-ce7850d3dd8bf425"
+          ],
+          "evidenceType": "Reuters attributed prices"
+        },
+        {
+          "id": "2026-12-22-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Oil and FX",
+          "geography": "Middle East/India",
+          "title": "Oil settles higher despite oversupply concerns",
+          "whatHappened": "21 Dec oil settlement higher; Reuters cites supply-route uncertainty; INR 92.37 at Indian close.",
+          "whyItMatters": [
+            "Higher landed fuel costs can compress margins and raise working capital.",
+            "Import dollar demand can worsen FX pressure and inflation, limiting rate relief."
+          ],
+          "smartMoney": "Not measured; FX dealer commentary is not executed equity flow.",
+          "direct": "Airlines, refiners",
+          "proxies": "Paints, tyres, chemicals, fertilisers",
+          "whatCouldChange": "Physical shipments, freight and sustained oil prices; normalization invalidates cost shock.",
+          "caution": "No measured production loss; oversupply is counterevidence.",
+          "sources": [
+            "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+            "https://uk.marketscreener.com/news/rupee-likely-weaken-on-return-of-oil-risks-trading-activity-set-thin-ce7850d2de8cf023"
+          ],
+          "evidenceType": "Reuters reporting"
+        },
+        {
+          "id": "2026-12-22-am-5",
+          "rank": 5,
+          "importance": "medium",
+          "theme": "AI infrastructure",
+          "geography": "US/India",
+          "title": "Black Box discloses incremental hyperscaler order",
+          "whatHappened": "18 Dec filing reproduced by BazaarWatch: additional USD140m Texas order, total engagement USD270m; newly examined, not overnight.",
+          "whyItMatters": [
+            "Contract provides more direct demand evidence than semiconductor price moves.",
+            "Phased delivery and local hiring create execution and working-capital risk; revenue and margin recognition lag."
+          ],
+          "smartMoney": "Not measured; commercial order not equity investment.",
+          "direct": "Data centre integration",
+          "proxies": "Cooling, cables, electrical equipment",
+          "whatCouldChange": "Backlog conversion, margins and cash collection; cancellation or delays weaken thesis.",
+          "caution": "Do not add to 14 Dec separate USD500m announcement without checking overlap.",
+          "sources": [
+            "https://www.bazaarwatch.com/announcement/387349/black-box-ltd-press-release-on-receipt-of-large-customer-order",
+            "https://cdn.blackbox.com/cms/docs/investors/outcome-announcements/press-release-on-receipt-of-large-customer-order-14122026.pdf"
+          ],
+          "evidenceType": "Reproduced company filing; original 18 Dec PDF not independently retrieved"
+        },
+        {
+          "id": "2026-12-22-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Pharma corporate events",
+          "geography": "India/Brazil/US",
+          "title": "Pharma leadership meets company-specific regulatory and divestment risk",
+          "whatHappened": "21 Dec reporting: Lupin definitive agreement to sell Brazilian unit for USD40m; Dr Reddy receives US FDA complete response letter for proposed abatacept biosimilar.",
+          "whyItMatters": [
+            "Divestment may release capital but removes future local earnings; closing and proceeds uncertain.",
+            "Regulatory delay may defer launch revenue and increase remediation costs; sector price leadership masks issuer-specific risks."
+          ],
+          "smartMoney": "Not measured.",
+          "direct": "Pharma",
+          "proxies": "Contract manufacturing, suppliers",
+          "whatCouldChange": "Closing approvals and FDA remediation disclosures; successful resubmission weakens delay thesis.",
+          "caution": "Secondary reporting; no primary filing retrieved; not a sector-wide earnings downgrade.",
+          "sources": [
+            "https://hdfcsky.com/news/stocks-to-watch-today-monday-december-21-2026-lupin-dr-reddys-laboratories-railtel-interglobe-aviation-zen-technologies"
+          ],
+          "evidenceType": "Secondary corporate reporting"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: sector refresh 21 Dec 21:47:43.825543 UTC; completed 21 Dec bars. Pharma rank1 week +1.97%, month +10.01%, 3m +15.57%, relative +6.40pp vs +8.46pp, acceleration -0.89pp vs +2.30pp; check FDA and earnings. Healthcare rank4 from 2, week +1.95%, month +8.91%, 3m +13.31%, relative +4.14pp, acceleration -3.72pp; check occupancy.",
+        "IT rank3 from 7, week -3.52%, month +4.53%, 3m +13.56%, relative +4.39pp vs +3.10pp, acceleration +6.89pp. Secondary fortnightly IT buying +6500 vs +3949; check orders and chip legislation.",
+        "Power and infrastructure: reported power selling -18414; infrastructure relative -6.84pp; individual order wins not sector buying. Check execution and receivables.",
+        "Oil & gas relative -9.62pp, month -5.05%; refiners mixed export duty and crude exposure; airlines/tyres/paints check hedges.",
+        "Polymarket 21 Dec 21:47:43.943407 UTC vs 21 Dec 07:38:07.401295 UTC: January 2027 Fed +25bp YES 84.5c unchanged, volume $66501.22 liquidity $1004529.12; June 2027 Fed +25bp YES 31.5c vs 25.5c (+6pp), volume $22133.09 liquidity $195859.59. Meeting-specific not cumulative. https://polymarket.com/event/fed-decision-in-january-20260729233815502 https://polymarket.com/event/fed-decision-in-june-2027",
+        "Russia mobilization by Dec31 YES 2.55c vs 1.50c, volume $386396.24 liquidity $43333.01; ceasefire 3.4c vs 3.1c, volume $74816.36 liquidity $113311.33; expiry mismatch persists. Near-expiry repricing not peace or institutional flow. https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+      ],
+      "cooling": [
+        "Private banks rank2 from 3, week -2.11%, month -0.97%, 3m +14.59%, relative +5.42pp, acceleration -18.86pp; financial allocation positive but slower; check NIM.",
+        "PSU banks rank8 from 4, week -4.49%, month -7.27%, 3m +10.23%, relative +1.06pp vs +4.92pp, acceleration -26.93pp; check provisions and funding.",
+        "Realty relative -0.36pp, acceleration -17.91pp; check borrowing costs.",
+        "Metals relative -20.91pp, month -6.69%; check demand and tariffs."
+      ],
+      "risks": [
+        "Repeat foreign selling",
+        "Oil and freight escalation",
+        "INR depreciation",
+        "US inflation and yields",
+        "Chip-control enactment",
+        "Bank funding pressure",
+        "Thin holiday liquidity"
+      ],
+      "whatChanged": [
+        "21 Dec provisional cash now available; 18 Dec date conflict better resolved by Upstox and Anand Rathi matching 17 vs 18 Dec figures.",
+        "Fresh sector bars show IT rank3, PSU banks rank8, pharma/healthcare cooling.",
+        "Secondary NSDL fortnightly figures now corroborated, primary unavailable.",
+        "US equity close positive; Black Box order and pharma disclosures newly examined.",
+        "Stock scanner 21 Dec 21:47:47.368179 UTC, 22/22 ready, only Fortis existing short/long conflict: close 893.75 vs 200DMA 886, volume ratio 0.49, slope -0.401%; no new confirmed breakout. Medanta/MRF flags no longer present; no inference of fresh sell signal."
+      ],
+      "tomorrowChecklist": [
+        "Check 22 Dec cash and breadth",
+        "Retrieve primary NSDL and CDSL final flows",
+        "Check PCE release 23 Dec and yields",
+        "Verify House chip bill status",
+        "Monitor physical oil shipments and INR",
+        "Verify Black Box and pharma original filings",
+        "Check news pipeline and exchange-confirmed technical bars"
+      ],
+      "sources": [
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://upstox.com/fii-dii-data/?f=rrB5",
+        "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html",
+        "https://tietiy.in/fii-dii-data/sectors/",
+        "https://in.marketscreener.com/news/wall-street-and-oil-gain-as-investors-eye-ai-inflation-risks-ce7850d3dd8bf425",
+        "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+        "https://uk.marketscreener.com/news/rupee-likely-weaken-on-return-of-oil-risks-trading-activity-set-thin-ce7850d2de8cf023",
+        "https://www.bazaarwatch.com/announcement/387349/black-box-ltd-press-release-on-receipt-of-large-customer-order",
+        "https://hdfcsky.com/news/stocks-to-watch-today-monday-december-21-2026-lupin-dr-reddys-laboratories-railtel-interglobe-aviation-zen-technologies",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/financial_lf.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json"
+      ],
+      "limitations": [
+        "News archive, ranked feed, scans and pulse stale since 9 Dec 13:18:10.979237 UTC; 1322 articles, 15/15 feeds last scan. Editorial and flows dated 11 Nov; prior audit 9 Dec; next due 23 Dec.",
+        "Overnight signals refresh 22 Dec 03:17 IST; 07:00 refresh not confirmed. Live signals dashboard inaccessible.",
+        "No new verified election, issuer CDS, executed institutional stake or enacted chip legislation; country TIC and current global fund flows unavailable. No unverified flow entries appended.",
+        "Corporate stories are newly examined older disclosures; no new technical signal; exchange verification of third-party OHLCV outstanding."
+      ]
+    },
+    {
       "id": "2026-12-21-pm",
       "asOf": "2026-12-21",
       "createdAt": "2026-12-21T13:53:29Z",
