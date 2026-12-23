@@ -3,6 +3,340 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-23-am",
+      "asOf": "2026-12-23",
+      "createdAt": "2026-12-23T01:52:23.858Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; structural regime insufficient evidence",
+      "marketSession": "AM — prior full Indian session 22 Dec; overnight US close; 07:00 source completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-09",
+        "end": "2026-12-23"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Oil shock and Nvidia downgrade deepen overnight risk; foreign selling slows as pharma and IT lead relatively",
+      "executiveSummary": "Overnight Brent $93.90 and US semiconductor selloff add pressure to India's already weak close. Nvidia AA- downgrade is a verified credit rating event, not CDS default. Secondary cash data show foreign selling persists but slows, domestic buying offsets it. Fresh sector bars show pharma leads and IT rises to rank 2 despite negative weekly return. https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/ https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945 https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/ https://www.equitypandit.com/fii-dii-data/ https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+      "regime": {
+        "label": "Energy and funding stress with selective defensive price leadership; structural regime insufficient evidence",
+        "change": "Overnight oil escalation and credit downgrade; fresh cash and sector data",
+        "confidence": "Moderate-high on primary rating and survey, moderate on reported prices and cash, low on structural rotation",
+        "marketConfirmation": "Nifty -0.38%, Nasdaq -1.08%, Brent +over 3%; sector benchmark month -1.30%",
+        "contradictions": "Domestic buying offsets foreign sales; US yields little changed; pharma and IT relative gains; oil surplus possibility",
+        "missingSignals": "Primary NSE/NSDL cash and sector rows, country TIC, issuer spreads/CDS, earnings revisions, current global flows"
+      },
+      "keyNumbers": [
+        {
+          "name": "Brent / WTI",
+          "value": "93.90 / 84.34 USD/bbl",
+          "period": "22 Dec settlement",
+          "dataClass": "Reported prices",
+          "source": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+        },
+        {
+          "name": "Nvidia rating",
+          "value": "AA to AA-; negative outlook",
+          "period": "22 Dec",
+          "dataClass": "Primary rating action",
+          "source": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
+        },
+        {
+          "name": "FII buy/sell/net",
+          "value": "11542.58 / 14076.89 / -2534.31 INR crore",
+          "period": "22 Dec",
+          "dataClass": "Secondary provisional combined cash",
+          "source": "https://www.equitypandit.com/fii-dii-data/"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "15436.64 / 12105.20 / +3331.44 INR crore",
+          "period": "22 Dec",
+          "dataClass": "Secondary provisional combined cash",
+          "source": "https://www.equitypandit.com/fii-dii-data/"
+        },
+        {
+          "name": "NSDL sector financials / IT / power",
+          "value": "Prior reported +24332 / +6500 / -18414 INR crore; primary unavailable",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary historical sector transactions",
+          "source": "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html"
+        },
+        {
+          "name": "NSDL AUC financials / IT / consumer services",
+          "value": "23.89 / 4.27 / 3.31 lakh crore INR",
+          "period": "30 Nov",
+          "dataClass": "Holdings, not transactions",
+          "source": "https://www.financialexpress.com/market/where-is-foreign-money-flowing-fiis-favour-financials-it-and-consumer-services-4416777/"
+        },
+        {
+          "name": "AMFI equity / debt",
+          "value": "6929 / -28667 INR crore; October equity 32994",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC aggregate/private/official",
+          "value": "19.1 / 38.6 / -19.5 USD bn",
+          "period": "October",
+          "dataClass": "Primary aggregate securities and banking flows",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CFTC CAD noncommercial long/short/net",
+          "value": "37153 / 163242 / -126089 contracts of CAD100000",
+          "period": "16 Dec",
+          "dataClass": "Primary futures positioning",
+          "source": "https://www.cftc.gov/dea/futures/deacmesf.htm?source=post_page---------------------------"
+        },
+        {
+          "name": "Country TIC / executed stakes / current global funds",
+          "value": "Unavailable",
+          "period": "Latest",
+          "dataClass": "Not verified",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "US confidence",
+          "value": "92.2 vs 102.4 revised",
+          "period": "December",
+          "dataClass": "Primary survey",
+          "source": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-23-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Energy / geopolitics",
+          "geography": "Middle East / India",
+          "title": "Oil shock intensifies after Indian close",
+          "whatHappened": "22 Dec Brent settled $93.90, WTI $84.34, up over 3% following reported attacks on Saudi energy facilities and tanker incidents.",
+          "whyItMatters": [
+            "Higher landed crude and freight can compress airline, paint and tyre margins.",
+            "Import bill and inflation pressure can constrain RBI easing and weaken INR."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, OMCs, upstream producers",
+          "proxies": "Chemicals, fertilisers, logistics, insurers",
+          "whatCouldChange": "Verify physical supply losses, freight and sustained crude; normalization invalidates shock.",
+          "caution": "Reported incidents do not establish sustained supply loss; expected surplus offsets risk.",
+          "sources": [
+            "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+          ],
+          "evidenceType": "Reuters reported prices and events"
+        },
+        {
+          "id": "2026-12-23-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Credit / AI",
+          "geography": "US / China",
+          "title": "Nvidia issuer downgrade adds credit dimension",
+          "whatHappened": "22 Dec S&P lowered long-term issuer rating AA to AA-, negative outlook; short-term A-1+ unchanged.",
+          "whyItMatters": [
+            "Governance and export compliance risk may raise financing and counterparty scrutiny.",
+            "Debt-funded AI supply chains could face higher hurdle rates, affecting orders for power and cooling."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Semiconductors, AI infrastructure",
+          "proxies": "Indian IT, electrical equipment, data centres",
+          "whatCouldChange": "Monitor bond spreads, actual capex and compliance remediation; stable spreads and orders weaken contagion thesis.",
+          "caution": "Still investment grade; no default, CDS event or issuer CDS quote verified.",
+          "sources": [
+            "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945",
+            "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+          ],
+          "evidenceType": "Primary rating agency"
+        },
+        {
+          "id": "2026-12-23-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Equity cash",
+          "geography": "India",
+          "title": "Foreign selling persists but slows",
+          "whatHappened": "22 Dec secondary exchange-attributed combined cash FII -2534.31 crore, DII +3331.44 crore; prior FII -9429.67.",
+          "whyItMatters": [
+            "Two-session foreign net supply totals 11963.98 crore, reversing preceding five-session purchases of 10393.43 crore.",
+            "Domestic net buying exceeded foreign selling on 22 Dec but index still fell; other participants and liquidity matter."
+          ],
+          "smartMoney": "Aggregate cash only; no sector attribution",
+          "direct": "Banks, liquid large caps",
+          "proxies": "Brokers, NBFCs",
+          "whatCouldChange": "Primary exchange reconciliation and repeated breadth recovery.",
+          "caution": "NSE numerical row not retrieved; other providers report differing scope; not structural outflow.",
+          "sources": [
+            "https://www.equitypandit.com/fii-dii-data/",
+            "https://www.financialexpress.com/market/fiis-sell-rs-2534-crore-on-december-22-diis-infuse-rs-3331-crore-4417078/",
+            "https://www.nseindia.com/reports/fii-dii",
+            "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/"
+          ],
+          "evidenceType": "Multiple secondary sources"
+        },
+        {
+          "id": "2026-12-23-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Trade / AI",
+          "geography": "US / China / Asia",
+          "title": "US chip selloff confirms policy risk",
+          "whatHappened": "22 Dec US close Nasdaq -1.08%, S&P -0.42%, semiconductor index -4.6%; Nvidia -4.6%, AMD -5.8%. House bill already reported yesterday; signature unconfirmed.",
+          "whyItMatters": [
+            "Export controls can restrict addressable Chinese demand and add tracking costs.",
+            "Allied equipment restrictions could delay procurement and change supplier mix."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Chipmakers and equipment",
+          "proxies": "Indian IT, data-centre integrators, cooling",
+          "whatCouldChange": "Signature, final rules, orders and margins; exemptions or stable bookings weaken thesis.",
+          "caution": "Holiday liquidity and concentration can amplify price moves; Intel reported purchase commitments are not realized sales.",
+          "sources": [
+            "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+          ],
+          "evidenceType": "Reuters close and reporting"
+        },
+        {
+          "id": "2026-12-23-am-5",
+          "rank": 5,
+          "importance": "medium-high",
+          "theme": "Growth / rates",
+          "geography": "US / India",
+          "title": "Consumer confidence drops ahead of inflation release",
+          "whatHappened": "22 Dec Conference Board December index 92.2 vs revised 102.4; expectations 73.8, survey Dec 1–16.",
+          "whyItMatters": [
+            "Weaker household demand could slow US discretionary spending and Indian export orders.",
+            "Oil inflation versus weaker demand creates opposing rate pressures; yields little changed in US session."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Consumer discretionary, exporters",
+          "proxies": "Indian IT services, textiles, NBFCs",
+          "whatCouldChange": "PCE, actual consumption and payrolls; rebound in spending invalidates survey extrapolation.",
+          "caution": "Survey is not realized GDP; prior month revised.",
+          "sources": [
+            "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+            "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html"
+          ],
+          "evidenceType": "Primary survey and Reuters rates"
+        },
+        {
+          "id": "2026-12-23-am-6",
+          "rank": 6,
+          "importance": "medium-high",
+          "theme": "Regulation",
+          "geography": "India",
+          "title": "SEBI board moves on FPI disclosure relief",
+          "whatHappened": "22 Dec board decision release published; secondary report says additional granular ownership disclosures approved for removal, implementing notification pending.",
+          "whyItMatters": [
+            "Lower compliance friction may improve market access for global funds.",
+            "Reduced disclosure could increase need for targeted enforcement and governance risk pricing."
+          ],
+          "smartMoney": "No measured incremental flows from rule change",
+          "direct": "Custodians, exchanges, asset managers",
+          "proxies": "Brokers, liquid large caps",
+          "whatCouldChange": "Read final notification and observe registrations and cash flows.",
+          "caution": "Board approval is not effective implementation or guaranteed inflow; detailed primary text not extracted.",
+          "sources": [
+            "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+            "https://smifs.com/uploads/SMIFS_Research_Daily_Dossier_22_12_2026_790ac6656c.pdf"
+          ],
+          "evidenceType": "Primary release existence; detail secondary"
+        },
+        {
+          "id": "2026-12-23-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Funding",
+          "geography": "India",
+          "title": "Liquidity deficit reported to deepen",
+          "whatHappened": "22 Dec dossier reports 21 Dec banking liquidity deficit INR3.4 trillion, attributed to Bloomberg Economics; prior 18 Dec reported 3.04 trillion.",
+          "whyItMatters": [
+            "Tax outflows can temporarily drain bank reserves and raise overnight funding costs.",
+            "Persistent deficit can pressure deposit competition, NIM and NBFC refinancing."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFCs",
+          "proxies": "Realty, infrastructure",
+          "whatCouldChange": "RBI daily liquidity and auction results; tax reversal or injections invalidate persistence.",
+          "caution": "Secondary estimate; primary RBI amount not verified; not an issuer credit event.",
+          "sources": [
+            "https://smifs.com/uploads/SMIFS_Research_Daily_Dossier_22_12_2026_790ac6656c.pdf"
+          ],
+          "evidenceType": "Secondary reporting"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 22 Dec completed bars; refresh 22 Dec 19:59:06.011418 UTC. Nifty 3m +9.16%, week -1.68%, month -1.30%, acceleration -15.46pp. Pharma rank1, relative +7.75pp vs +6.40, week +1.49%, month +10.83%, 3m +16.91%, acceleration -1.24pp; verify US pricing and FDA outcomes.",
+        "IT rank2 from 3, relative +5.50pp vs +4.39, week -3.23%, month +4.63%, 3m +14.66%, acceleration +6.73pp; chip controls and weak US demand counterevidence; check bookings.",
+        "Healthcare rank3 from 4, relative +5.37pp vs +4.14, week +1.56%, month +9.59%, acceleration -3.98pp; occupancy and EBITDA; Fortis close 881 below 200DMA 885.69 vs prior 893.75 above 886; volume 0.54x, 20d +8.9%, 120d -7.17%, no volume-confirmed breakout. Existing flag, new low-volume trend loss, verify exchange and reclaim; https://ashu2526.github.io/equity-atlas/company-signals.html",
+        "Private banks rank4 from 2, relative +5.27pp, month -1.42%, acceleration -20.24pp; deposit costs and NIM; historical FPI purchases not current.",
+        "PSU banks rank8, relative +1.63pp, week -4.46%, month -7.26%, acceleration -29.69pp; provisions and liquidity.",
+        "Realty relative -1.85pp, acceleration -21.24pp; mortgage costs and bookings.",
+        "Oil & gas relative -9.16pp; upstream benefit versus downstream input cost; verify refining spreads.",
+        "Metals relative -21.26pp; physical demand and tariff risk; no measured flow.",
+        "Infrastructure relative -7.02pp; order conversion and financing; no new verified order.",
+        "Polymarket 22 Dec 19:59:06.079439 UTC vs 07:45:15.527039 UTC: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 84.5c unchanged, volume $99,883.52, liquidity $1,032,162.04; June same question 33.5c unchanged, volume $13,339.35, liquidity $201,374. Meeting-specific betting quotes, not objective probabilities or equity flows. Ceasefire contract omitted from change analysis: missing immediately prior matching ID and inconsistent expiry. https://polymarket.com/event/fed-decision-in-january-20260729233815502 https://polymarket.com/event/fed-decision-in-june-2027"
+      ],
+      "cooling": [
+        "Bank momentum and aggregate benchmark monthly acceleration deteriorate; pharma momentum cooling despite relative lead.",
+        "Foreign selling magnitude cools but remains negative; November fund subscriptions slowed."
+      ],
+      "risks": [
+        "Brent and freight escalation",
+        "US PCE upside surprise",
+        "Chip bill signature or retaliation",
+        "Nvidia credit spread widening",
+        "INR depreciation and RBI liquidity deficit",
+        "Persistent foreign selling",
+        "Bank credit deterioration"
+      ],
+      "whatChanged": [
+        "Oil settlement materially above prior intraday $91.70",
+        "Nvidia primary downgrade newly verified",
+        "22 Dec cash now available via secondary sources",
+        "Fresh sector bars and Fortis low-volume 200DMA loss",
+        "SEBI board decision and US confidence release"
+      ],
+      "tomorrowChecklist": [
+        "Retrieve primary NSE 22 and 23 Dec cash and reconcile scope",
+        "Obtain NSDL sector transactions and country TIC tables",
+        "Check PCE and actual yields",
+        "Check physical oil shipments and insurance",
+        "Read SEBI implementing notification and chip bill signature",
+        "Verify Fortis exchange bars and company fundamentals",
+        "Restore stale news pipeline and check 07:00 refresh"
+      ],
+      "sources": [
+        "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+        "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+        "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945",
+        "https://www.equitypandit.com/fii-dii-data/",
+        "https://www.financialexpress.com/market/fiis-sell-rs-2534-crore-on-december-22-diis-infuse-rs-3331-crore-4417078/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+        "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+        "https://smifs.com/uploads/SMIFS_Research_Daily_Dossier_22_12_2026_790ac6656c.pdf",
+        "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+        "https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm?source=post_page---------------------------",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://polymarket.com/event/fed-decision-in-june-2027",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+        "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+        "https://www.financialexpress.com/market/where-is-foreign-money-flowing-fiis-favour-financials-it-and-consumer-services-4416777/"
+      ],
+      "limitations": "News articles/ranked/scans/pulse all stale 9 Dec 13:18:10.979237 UTC; flows/editorial dated 11 Nov. Signals 22 Dec 19:59 UTC, stock 19:59:11.519389 UTC; 07:00 refresh not confirmed. Live signals dashboard inaccessible. NSE primary page retrieved but numerical row missing; SMIFS narrower/different numbers and ET differing series not reconciled. NSDL primary inaccessible; country TIC and executed stakes unverified; no new election or issuer CDS event verified. No flows.json changes. No invented data."
+    },
+    {
       "id": "2026-12-22-pm",
       "asOf": "2026-12-22",
       "createdAt": "2026-12-22T13:52:12.592Z",
