@@ -7,6 +7,226 @@
   },
   "reviews": [
     {
+      "id": "2026-12-23-fortnight",
+      "asOf": "2026-12-23",
+      "range": {
+        "start": "2026-12-09",
+        "end": "2026-12-23"
+      },
+      "kind": "fortnightly_ai_regime_audit",
+      "reviewer": "ChatGPT scheduled research",
+      "status": "Partial — insufficient evidence for structural regime",
+      "headline": "Defensive price leadership replaces bank leadership as oil, AI credit and foreign selling risks return",
+      "regime": {
+        "assessment": "Energy and funding stress with selective defensive price leadership; structural regime insufficient evidence",
+        "confidence": "Moderate-high on primary rating and survey, moderate on reported prices and cash, low on structural rotation",
+        "confidenceReason": "Prior formal 9 Dec audit and intervening dated briefs compared with 22 Dec completed sector bars, primary rating/survey and secondary cash data.",
+        "verifiedFactors": [
+          "Nifty 9 Dec close 25963.35 to 22 Dec 25465.20, -1.92%; current 3m +9.16% and monthly acceleration -15.46pp.",
+          "9 Dec audit IT +6.24pp relative, pharma +3.01pp, PSU banks +5.19pp; current pharma +7.75pp, IT +5.50pp, PSU banks +1.63pp. Defensive leadership strengthened while bank momentum cooled.",
+          "Secondary daily FII net 9–22 Dec sum 6382.79 crore (10 sessions); DII +14658.07 crore. Last two sessions FII -11963.98 crore vs preceding five +10393.43 crore. Daily cash series distinct from depository allocations.",
+          "AMFI November equity subscriptions +6929 crore vs October +32994; debt -28667. TIC October aggregate +19.1bn USD includes private +38.6 and official -19.5; not India-specific.",
+          "9 Dec audit Fed December hike quote 97.95c is different contract from current January 84.5c; no direct change comparison. Prior reports describe Fed hike 10 Dec, ECB and BOJ tightening 18 Dec, trade signatures 15/17 Dec; those historical claims not independently reverified today.",
+          "22 Dec primary Nvidia downgrade AA to AA- and Conference Board confidence 92.2; oil settlement 93.90 adds inflation risk."
+        ],
+        "missingFactors": [
+          "Primary NSE cash rows and NSDL sector transactions not retrieved; country TIC and global fund flows unverified.",
+          "News pipeline frozen at 9 Dec; historical daily briefs not exhaustive; no systematic earnings revisions or issuer CDS spreads.",
+          "No verified new institutional stake or election event; trade implementation not reverified."
+        ]
+      },
+      "sectors": [
+        {
+          "sector": "Pharma",
+          "stance": "Relative 3m 3.01pp to 7.75pp; rank 1; week 1.49%, month 10.83%, acceleration -1.24pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "FDA and US pricing",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "IT",
+          "stance": "Relative 3m 6.24pp to 5.5pp; rank 2; week -3.23%, month 4.63%, acceleration 6.73pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Bookings and export rules",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Healthcare",
+          "stance": "Relative 3m 1.36pp to 5.37pp; rank 3; week 1.56%, month 9.59%, acceleration -3.98pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Occupancy and EBITDA",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Private Banks",
+          "stance": "Relative 3m 5.76pp to 5.27pp; rank 4; week -2.01%, month -1.42%, acceleration -20.24pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Deposit costs and NIM",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "PSU Banks",
+          "stance": "Relative 3m 5.19pp to 1.63pp; rank 8; week -4.46%, month -7.26%, acceleration -29.69pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Provisions and funding",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Realty",
+          "stance": "Relative 3m -2.79pp to -1.85pp; rank 9; week -3.13%, month -1.54%, acceleration -21.24pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Mortgage costs and bookings",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Infrastructure",
+          "stance": "Relative 3m -6.3pp to -7.02pp; rank 13; week -1.69%, month -4.91%, acceleration -18.18pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Order conversion and collections",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Oil & Gas",
+          "stance": "Relative 3m -6.5pp to -9.16pp; rank 15; week -1.07%, month -5.03%, acceleration -16.19pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Landed crude and refining spreads",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        },
+        {
+          "sector": "Metals",
+          "stance": "Relative 3m -18.52pp to -21.26pp; rank 19; week -1.91%, month -6.95%, acceleration -13.86pp",
+          "strength": "Conditional price evidence",
+          "why": "Relative return is not institutional flow; earnings confirmation needed",
+          "proxy": "See AM briefing sector watch",
+          "trigger": "Physical demand and inventories",
+          "risk": "Relative reversal or absent fundamental confirmation",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json"
+          ]
+        }
+      ],
+      "topRisks": [
+        {
+          "risk": "Brent and freight escalation",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        },
+        {
+          "risk": "US PCE upside surprise",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        },
+        {
+          "risk": "Chip bill signature or retaliation",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        },
+        {
+          "risk": "Nvidia credit spread widening",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        },
+        {
+          "risk": "INR depreciation and RBI liquidity deficit",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        },
+        {
+          "risk": "Persistent foreign selling",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        },
+        {
+          "risk": "Bank credit deterioration",
+          "signal": "Monitor",
+          "transmission": "See AM briefing",
+          "watch": "Primary confirmation"
+        }
+      ],
+      "sincePrevious": "Compared with 9 Dec audit, pharma replaces IT as rank 1; healthcare strengthens, bank leadership deteriorates. Foreign cash recovery was interrupted by two selling sessions. Historical reported first-half December financial and IT allocations do not identify current sellers. Overnight oil and issuer downgrade reinforce conditional risk, not broad structural risk-off.",
+      "whatToVerifyNext": [
+        "Retrieve primary NSE 22 and 23 Dec cash and reconcile scope",
+        "Obtain NSDL sector transactions and country TIC tables",
+        "Check PCE and actual yields",
+        "Check physical oil shipments and insurance",
+        "Read SEBI implementing notification and chip bill signature",
+        "Verify Fortis exchange bars and company fundamentals",
+        "Restore stale news pipeline and check 07:00 refresh"
+      ],
+      "sources": [
+        "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+        "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+        "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945",
+        "https://www.equitypandit.com/fii-dii-data/",
+        "https://www.financialexpress.com/market/fiis-sell-rs-2534-crore-on-december-22-diis-infuse-rs-3331-crore-4417078/",
+        "https://www.nseindia.com/reports/fii-dii",
+        "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+        "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+        "https://smifs.com/uploads/SMIFS_Research_Daily_Dossier_22_12_2026_790ac6656c.pdf",
+        "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+        "https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm?source=post_page---------------------------",
+        "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+        "https://www.moneycontrol.com/news/business/markets/fpis-invest-rs-22-000-crore-in-december-s-first-half-pull-rs-18-414-crore-from-power-stocks-14106491.html",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://polymarket.com/event/fed-decision-in-june-2027",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+        "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+        "https://www.financialexpress.com/market/where-is-foreign-money-flowing-fiis-favour-financials-it-and-consumer-services-4416777/"
+      ],
+      "limitations": "News articles/ranked/scans/pulse all stale 9 Dec 13:18:10.979237 UTC; flows/editorial dated 11 Nov. Signals 22 Dec 19:59 UTC, stock 19:59:11.519389 UTC; 07:00 refresh not confirmed. Live signals dashboard inaccessible. NSE primary page retrieved but numerical row missing; SMIFS narrower/different numbers and ET differing series not reconciled. NSDL primary inaccessible; country TIC and executed stakes unverified; no new election or issuer CDS event verified. No flows.json changes. No invented data."
+    },
+    {
       "id": "2026-12-09-fortnight",
       "asOf": "2026-12-09",
       "range": {
