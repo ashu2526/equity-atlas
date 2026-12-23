@@ -3,6 +3,339 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-23-pm",
+      "asOf": "2026-12-23",
+      "createdAt": "2026-12-23T13:52:48.173Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; structural regime insufficient evidence",
+      "marketSession": "PM — 23 Dec Indian close and US early data; evening pipeline completion unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-09",
+        "end": "2026-12-23"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Oil relief lifts Indian breadth, but sticky US inflation, weak rupee and rare-earth retaliation risk limit confirmation",
+      "executiveSummary": "Compared with AM, crude reversed and Indian breadth recovered, but IT fell and INR weakened. US PCE headline exceeded consensus after India close; China reportedly considers rare-earth retaliation. Prior cash figures now primary verified; current cash provisional secondary only. https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/ https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/ https://www.reuters.com/world/india/oil-surge-poised-test-bullish-bets-indian-rupee-2026-12-23/ https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/ https://www.nseindia.in/reports/fii-dii?os=osdF",
+      "regime": {
+        "label": "Partial relief within energy and funding stress; structural regime insufficient evidence",
+        "change": "Oil reversal and breadth recovery, offset by FX and inflation; China retaliation risk newly reported",
+        "confidence": "Moderate on reported prices and primary prior cash; low on sustained rotation",
+        "marketConfirmation": "Nifty +0.24%, 13/16 sectors up, IT -1.3%, Brent intraday -3.4%",
+        "contradictions": "INR weaker, sticky US inflation, no fresh sector bars",
+        "missingSignals": "Current primary cash, NSDL primary sector rows, country TIC, issuer spreads, earnings revisions, current global funds"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty / Sensex",
+          "value": "25526 / 82965.33",
+          "period": "23 Dec close",
+          "dataClass": "Reported prices",
+          "source": "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+        },
+        {
+          "name": "Brent",
+          "value": "90.80 USD/bbl",
+          "period": "23 Dec intraday",
+          "dataClass": "Reported price",
+          "source": "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+        },
+        {
+          "name": "USD/INR",
+          "value": "92.845",
+          "period": "23 Dec close",
+          "dataClass": "Reported FX",
+          "source": "https://www.reuters.com/world/india/oil-surge-poised-test-bullish-bets-indian-rupee-2026-12-23/"
+        },
+        {
+          "name": "PCE headline/core",
+          "value": "3.8% / 3.4% YoY",
+          "period": "November",
+          "dataClass": "Secondary release reporting",
+          "source": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+        },
+        {
+          "name": "FII buy/sell/net",
+          "value": "11542.58 / 14076.89 / -2534.31 INR crore",
+          "period": "22 Dec",
+          "dataClass": "Primary provisional combined",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=osdF"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "15436.64 / 12105.20 / +3331.44 INR crore",
+          "period": "22 Dec",
+          "dataClass": "Primary provisional combined",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=osdF"
+        },
+        {
+          "name": "FII / DII current",
+          "value": "10368/10354/+14; 12905/12745/+160 INR crore",
+          "period": "23 Dec",
+          "dataClass": "Secondary rounded, unconfirmed",
+          "source": "https://strota.in/fii-dii-data"
+        },
+        {
+          "name": "NSDL sector net",
+          "value": "Financials +24332; IT +6500; healthcare +3281; power -18414; total +22001 INR crore",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary NSDL reproduction; primary unavailable",
+          "source": "https://dalalos.in/fii-dii/fpi-sector-investment"
+        },
+        {
+          "name": "AMFI equity/debt",
+          "value": "Prior verified +6929/-28667 INR crore; debt rechecked; equity figure carried forward",
+          "period": "November",
+          "dataClass": "Fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC aggregate/private/official",
+          "value": "Prior verified +19.1/+38.6/-19.5 USD bn",
+          "period": "October",
+          "dataClass": "Lagged aggregate; country rows unavailable",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CFTC palm oil noncommercial",
+          "value": "1320 long / 2969 short / -1649 contracts of 25 tonnes",
+          "period": "16 Dec",
+          "dataClass": "Primary futures positions",
+          "source": "https://www.cftc.gov/dea/futures/deacmesf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-23-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Energy / geopolitics",
+          "geography": "Middle East / India",
+          "title": "Oil reverses overnight spike",
+          "whatHappened": "23 Dec Trump said no immediate action on Iran planned; Brent fell around 3.4% to $90.80 during Indian market reporting, not settlement.",
+          "whyItMatters": [
+            "Lower landed fuel costs if sustained support airline and paint margins.",
+            "Reduced import bill may ease inflation and external financing pressure."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, OMCs, upstream",
+          "proxies": "Tyres, chemicals, freight",
+          "whatCouldChange": "Physical shipping and insurance normalization; renewed attacks invalidate relief.",
+          "caution": "Statement not ceasefire or verified supply restoration.",
+          "sources": [
+            "https://in.marketscreener.com/news/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-ce7959dada8af221",
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-23-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Inflation / growth",
+          "geography": "US / global",
+          "title": "US inflation remains sticky after India close",
+          "whatHappened": "23 Dec 8:30 ET release reported headline PCE 3.8% YoY vs 3.7% forecast, 0.1% MoM; core 3.4% YoY; Q3 GDP 4.3% annualized; claims 181,000.",
+          "whyItMatters": [
+            "Persistent inflation can sustain higher discount rates and USD demand.",
+            "Resilient growth supports export demand but may delay easing."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, duration-sensitive equities",
+          "proxies": "Indian IT, NBFCs, realty",
+          "whatCouldChange": "Treasury yields, USD and subsequent spending; sustained disinflation weakens thesis.",
+          "caution": "Primary BEA new release not retrieved; Reuters/AP corroborate. No completed US session.",
+          "sources": [
+            "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+            "https://apnews.com/article/0024a851f47057354a90936febbffbc7"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-23-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Trade / AI",
+          "geography": "China / US / India",
+          "title": "China weighs rare-earth retaliation",
+          "whatHappened": "23 Dec Reuters sources say China considers wider rare-earth curbs including potential ban; no decision; US chip bill signature unconfirmed.",
+          "whyItMatters": [
+            "Magnet shortages could raise EV, motor and electronics input costs.",
+            "Equipment restrictions may delay AI capex and alter sourcing incentives."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "EVs, semiconductors, magnets",
+          "proxies": "Indian auto components, electrical equipment, recycling",
+          "whatCouldChange": "Actual licensing rules, lead times and order cancellations; exemptions invalidate broad disruption.",
+          "caution": "Proposal not enacted; substitution requires capacity; no new CDS event.",
+          "sources": [
+            "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-23-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Equity breadth",
+          "geography": "India",
+          "title": "Broad relief rally but IT weak",
+          "whatHappened": "23 Dec Nifty 25526 +0.24%, Sensex 82965.33 +0.16%, 13/16 sectors rose, small caps +1.2%, IT -1.3%.",
+          "whyItMatters": [
+            "Oil-sensitive domestic risk premium eased intraday.",
+            "IT weakness challenges morning relative acceleration and may reflect overseas chip risk."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Realty, auto, IT",
+          "proxies": "Brokers, consumer finance",
+          "whatCouldChange": "Completed sector bars and earnings revisions; renewed broad losses invalidate relief.",
+          "caution": "One session, thin holiday liquidity; not institutional sector buying.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/",
+            "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-23-pm-5",
+          "rank": 5,
+          "importance": "high",
+          "theme": "FX / funding",
+          "geography": "India",
+          "title": "Rupee fails to confirm equity relief",
+          "whatHappened": "23 Dec INR closed 92.845 per USD vs 92.79, touched 93; morning 2036 yield 7.2757% vs prior 7.2821%; liquidity deficit reported above INR3.5 trillion.",
+          "whyItMatters": [
+            "Imported costs remain elevated despite oil reversal.",
+            "Tight reserves can raise funding costs and constrain credit growth."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFCs, importers",
+          "proxies": "Realty, exporters",
+          "whatCouldChange": "RBI liquidity and closing yields, FX swaps; sustained INR recovery and injections invalidate stress.",
+          "caution": "State bank dollar sales reported, not verified RBI intervention; yield intraday only.",
+          "sources": [
+            "https://www.reuters.com/world/india/oil-surge-poised-test-bullish-bets-indian-rupee-2026-12-23/",
+            "https://www.brecorder.com/news/amp/40454954"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-23-pm-6",
+          "rank": 6,
+          "importance": "medium-high",
+          "theme": "Capital flows",
+          "geography": "India",
+          "title": "Primary exchange confirms prior selling; current row pending",
+          "whatHappened": "22 Dec NSE combined FII net -2534.31 crore, DII +3331.44; NSE-only -2388.77/+3175.61. 23 Dec secondary rounded +14/+160 not primary confirmed.",
+          "whyItMatters": [
+            "Scope reconciliation strengthens confidence in prior cash reversal.",
+            "Near-flat secondary current flow if confirmed would indicate selling abated, not structural inflow."
+          ],
+          "smartMoney": "Aggregate provisional cash only; current secondary unverified",
+          "direct": "Liquid equities",
+          "proxies": "Brokers, asset managers",
+          "whatCouldChange": "23 Dec official row and subsequent sessions; renewed selling invalidates stabilization.",
+          "caution": "Conflicting secondary data; no sector attribution.",
+          "sources": [
+            "https://www.nseindia.in/reports/fii-dii?os=osdF",
+            "https://strota.in/fii-dii-data"
+          ],
+          "evidenceType": "Primary prior-day exchange table; current secondary"
+        },
+        {
+          "id": "2026-12-23-pm-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Corporate orders",
+          "geography": "India / global",
+          "title": "Shalimar subsidiaries disclose export and concrete orders",
+          "whatHappened": "22 Dec exchange filing: EUR10.62m tiles across >20 countries by March 2027; INR50.30 crore concrete contract through Dec 2028; shares +3.7% reported 23 Dec.",
+          "whyItMatters": [
+            "Export orders improve near-term utilization visibility.",
+            "Concrete contract supports multi-year project activity; gas and working capital affect margins."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Tiles, ready-mix concrete",
+          "proxies": "Cement, logistics, industrial gas",
+          "whatCouldChange": "Shipments, margins, collections; delays or cancellations invalidate.",
+          "caution": "Orders not recognized revenue or institutional stake; company-specific.",
+          "sources": [
+            "https://nsearchives.nseindia.in/corporate/SHALPAINTS_22122026162103_BSENSEReg30.pdf#page=4",
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/"
+          ],
+          "evidenceType": "Primary exchange filing and reported price"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: repository refresh 23 Dec 07:36:46.962371 UTC, bars still 22 Dec. Pharma rank1 relative +7.75pp, week +1.49%, month +10.83%, 3m +16.91%, acceleration -1.24pp; IT rank2 relative +5.50pp, week -3.23%, month +4.63%, 3m +14.66%, acceleration +6.73pp. No rank change since AM; IT -1.3% today is counterevidence, not new 3m calculation. https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "Healthcare rank3 +5.37pp relative, week +1.56%, month +9.59%, acceleration -3.98pp; occupancy and EBITDA confirmation.",
+        "Private banks rank4 +5.27pp relative, month -1.42%, acceleration -20.24pp; deposit costs and NIM; historical NSDL financials buying is lagged.",
+        "PSU banks rank8 +1.63pp relative, week -4.46%, month -7.26%, acceleration -29.69pp; liquidity and provisions.",
+        "Realty and auto: daily relief, sustained mortgage and input cost improvement unproven.",
+        "Airlines/paints/tyres: crude reversal reduces incremental pressure if sustained; monitor landed cost and hedges.",
+        "Electrical equipment and EV components: rare-earth licensing and magnet lead times; no new capex evidence.",
+        "Polymarket snapshot 23 Dec 07:36:47.028507 UTC vs 22 Dec 19:59:06.079439 UTC: US x Iran effective ceasefire continues through December 25, 2026? YES 91.5c vs 84.5c (+7pp), volume $259044.97, liquidity $15968.37; expiry metadata 1 Feb 2027 differs from question date, verify resolution rules; snapshot predates afternoon oil move, not causal proof. https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+        "Fed January 2027 25bp hike YES 84.5c unchanged, volume $76618.84 liquidity $1367751.66; snapshot predates PCE; https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "Company scanner 23 Dec 07:36:53.954504 UTC, 22/22 ready, bars 22 Dec, Fortis existing countertrend flag only; revised 200DMA 886.53 versus AM 885.69 on same bar, not a new event; no new confirmed breakout."
+      ],
+      "cooling": [
+        "Bank momentum remains weak on prior completed bars",
+        "IT daily underperformance challenges prior acceleration",
+        "Oil shock eased intraday but not resolved"
+      ],
+      "risks": [
+        "Renewed shipping disruption",
+        "US yields and USD rise after PCE",
+        "Rare-earth export restrictions enacted",
+        "INR weakness and RBI liquidity deficit",
+        "Foreign cash selling resumes",
+        "Holiday liquidity distorts breadth"
+      ],
+      "whatChanged": [
+        "Oil reversed from AM $93.90 settlement to $90.80 intraday",
+        "Indian breadth recovered while IT fell",
+        "US inflation release now reported",
+        "China retaliation proposal newly reported",
+        "Prior NSE cash scope reconciled; current row unconfirmed",
+        "Polymarket ceasefire quote rose in actual stored snapshots; sector bars unchanged"
+      ],
+      "tomorrowChecklist": [
+        "Retrieve primary BEA release and US close",
+        "Verify 23 Dec NSE cash rows and NSDL primary allocations",
+        "Check physical oil shipments and insurance",
+        "Check rare-earth rules and chip bill signature",
+        "Refresh completed sector/company bars and verify Fortis source discrepancy",
+        "Check RBI liquidity and FX",
+        "Investigate stale RSS pipeline"
+      ],
+      "sources": [
+        "https://in.marketscreener.com/news/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-ce7959dada8af221",
+        "https://www.reuters.com/world/india/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-2026-12-23/",
+        "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+        "https://www.reuters.com/world/india/oil-surge-poised-test-bullish-bets-indian-rupee-2026-12-23/",
+        "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+        "https://www.nseindia.in/reports/fii-dii?os=osdF",
+        "https://strota.in/fii-dii-data",
+        "https://dalalos.in/fii-dii/fpi-sector-investment",
+        "https://nsearchives.nseindia.in/corporate/SHALPAINTS_22122026162103_BSENSEReg30.pdf#page=4",
+        "https://www.brecorder.com/news/amp/40454954",
+        "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm",
+        "https://apnews.com/article/0024a851f47057354a90936febbffbc7",
+        "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+      ],
+      "limitations": [
+        "News archive/ranked/scans/pulse frozen 9 Dec 13:18:10.979237 UTC; editorial and flows dated 11 Nov. 23 Dec fortnight audit already exists; not duplicated.",
+        "Evening pipeline not confirmed; latest sector/company bars 22 Dec; dashboard retrieval failed.",
+        "Primary BEA new release, current NSE row, NSDL primary, country TIC, global fund flows, new institutional stakes, earnings revisions, elections and CDS events not verified. No new flow file observations appended.",
+        "Secondary current cash conflicts with a low-quality page showing prior-day figures and inconsistent index; do not treat as verified. Polymarket prices not objective probabilities or equity flows."
+      ]
+    },
+    {
       "id": "2026-12-23-am",
       "asOf": "2026-12-23",
       "createdAt": "2026-12-23T01:52:23.858Z",
