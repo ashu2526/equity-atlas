@@ -3,6 +3,340 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-24-am",
+      "asOf": "2026-12-24",
+      "createdAt": "2026-12-24T01:57:30Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; structural regime insufficient evidence",
+      "marketSession": "AM — overnight US close and 23 Dec Indian close; 07:00 pipeline unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-10",
+        "end": "2026-12-24"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "US–China tariff truce extension and chip rebound ease immediate stress; Fed hike pricing rises and bank momentum remains weak",
+      "executiveSummary": "New since PM: US trade truce extension announced, US equities closed higher, BEA primary release confirms inflation, NSDL financial sector row recovered, fresh 23 Dec sector and company bars. Structural risk-on not established. https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/ https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/ https://bea.gov/news/2026/personal-income-and-outlays-november-2026 https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+      "regime": {
+        "label": "Selective relief with persistent funding stress; structural regime insufficient evidence",
+        "change": "Trade cliff recedes and chip prices rebound; rates pricing tightens",
+        "confidence": "Moderate on observed prices and primary releases; low on durable rotation",
+        "marketConfirmation": "S&P +0.82%, Nasdaq +1.14%, oil down about 3.5%; Nifty 25526; pharma relative +7.70pp",
+        "contradictions": "US 10y near 5.02%, strong USD, weak bank monthly acceleration, no primary current cash",
+        "missingSignals": "Primary current cash, country TIC, executed stakes, earnings revisions, issuer credit spreads, new election or enacted chip policy"
+      },
+      "keyNumbers": [
+        {
+          "name": "US close S&P/Nasdaq/Dow",
+          "value": "+0.82/+1.14/+0.65%",
+          "period": "23 Dec",
+          "dataClass": "Reported prices",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+        },
+        {
+          "name": "US 10y",
+          "value": "5.02%",
+          "period": "23 Dec",
+          "dataClass": "Reported yield",
+          "source": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2"
+        },
+        {
+          "name": "PCE headline/core",
+          "value": "3.8/3.4% YoY",
+          "period": "November",
+          "dataClass": "Primary release",
+          "source": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "name": "FII buy/sell/net",
+          "value": "10367.89/10353.56/+14.33 INR crore",
+          "period": "23 Dec",
+          "dataClass": "Secondary cash",
+          "source": "https://upstox.com/fii-dii-data/"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "12905.22/12744.72/+160.50 INR crore",
+          "period": "23 Dec",
+          "dataClass": "Secondary cash",
+          "source": "https://upstox.com/fii-dii-data/"
+        },
+        {
+          "name": "Financial services FPI equity",
+          "value": "24332 INR crore vs 40216 previous fortnight",
+          "period": "1–15 Dec",
+          "dataClass": "Primary sector net investment",
+          "source": "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
+        },
+        {
+          "name": "NSDL other sector equity",
+          "value": "IT +6500; healthcare +3281; power -18414; total +22001 INR crore",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary reproduction; financial row independently verified",
+          "source": "https://dalalos.in/fii-dii/fpi-sector-investment"
+        },
+        {
+          "name": "AMFI equity/debt",
+          "value": "6929/-28667 INR crore",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "US mutual funds equity/debt/hybrid",
+          "value": "-1386/+109/-76 USD bn",
+          "period": "Jan–Oct 2026",
+          "dataClass": "AMFI/ICI fund flows excluding ETFs",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC total/private/official",
+          "value": "19.1/38.6/-19.5 USD bn",
+          "period": "October",
+          "dataClass": "Primary aggregate cross-border transactions",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "Palm oil noncommercial long/short/net",
+          "value": "1220/3089/-1869 contracts of 25 metric tons",
+          "period": "21 Dec",
+          "dataClass": "Primary futures positioning",
+          "source": "https://www.cftc.gov/dea/futures/deacmesf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-24-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "US/China/India",
+          "title": "Six-month tariff truce extension",
+          "whatHappened": "23 Dec US administration announced extension through 10 July 2027; Beijing confirmation and implementing text not retrieved.",
+          "whyItMatters": [
+            "Reduces immediate tariff cliff and inventory uncertainty.",
+            "May sustain Chinese competition for Indian exporters while reducing component costs."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Electronics, textiles, auto",
+          "proxies": "Logistics, magnets, industrial motors",
+          "whatCouldChange": "Official implementation, licensing and shipment lead times",
+          "caution": "Chip controls outside pact; signature and retaliation unresolved.",
+          "sources": [
+            "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+            "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-24-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "US/global",
+          "title": "Primary inflation release confirms sticky annual prices",
+          "whatHappened": "23 Dec BEA November headline/core PCE 3.8/3.4% YoY; 0.1/0.2% MoM; real spending +0.3%, income +0.3% nominal. US 10y reported 5.02%.",
+          "whyItMatters": [
+            "Monthly disinflation does not remove annual inflation pressure.",
+            "Real spending recovery supports export demand but high yields constrain duration valuations."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, NBFCs, IT",
+          "proxies": "Realty, housing materials",
+          "whatCouldChange": "Next inflation, Treasury yields, dollar and bookings",
+          "caution": "One monthly print; no verified issuer CDS quote.",
+          "sources": [
+            "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+            "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2"
+          ],
+          "evidenceType": "Primary release"
+        },
+        {
+          "id": "2026-12-24-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "AI/credit",
+          "geography": "US/India",
+          "title": "Chip shares rebound despite credit risk",
+          "whatHappened": "23 Dec Nasdaq +1.14%, Nvidia +4.4% reported after prior selloff and downgrade.",
+          "whyItMatters": [
+            "Rebound reduces immediate equity risk premium.",
+            "Export restrictions and financing scrutiny still threaten capex and supplier orders."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Semiconductors, IT",
+          "proxies": "Cooling, electrical equipment, data centres",
+          "whatCouldChange": "Signed legislation, bond spreads, capex guidance",
+          "caution": "Price rebound is not reversal of rating action or evidence of capex acceleration.",
+          "sources": [
+            "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-24-am-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Energy/FX",
+          "geography": "Middle East/India",
+          "title": "Oil relief persists into US close",
+          "whatHappened": "23 Dec Brent fell about 3.5% following reduced immediate military escalation expectations; dollar near multi-month highs.",
+          "whyItMatters": [
+            "Sustained lower crude reduces import costs and inflation pressure.",
+            "Strong USD can offset local-currency fuel savings and raise foreign funding costs."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, paints, upstream",
+          "proxies": "Tyres, chemicals, freight",
+          "whatCouldChange": "Physical shipping, insurance, INR and landed fuel",
+          "caution": "No verified physical normalization; holiday liquidity can exaggerate moves.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+            "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2"
+          ],
+          "evidenceType": "Contemporaneous reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-24-am-5",
+          "rank": 5,
+          "importance": "high",
+          "theme": "Flows",
+          "geography": "India",
+          "title": "Foreign cash selling pauses in secondary data; primary sector allocation recovered",
+          "whatHappened": "23 Dec cash FII +14.33 crore DII +160.50 crore corroborated by two secondary tables; primary current row unavailable. NSDL 1–15 Dec financials +24332 crore primary verified.",
+          "whyItMatters": [
+            "Near-flat cash after two large selling sessions reduces immediate pressure but is not accumulation.",
+            "Lagged financial buying contrasts with cooling bank momentum and cannot explain current daily prices."
+          ],
+          "smartMoney": "Aggregate cash secondary; lagged NSDL financial equity primary",
+          "direct": "Financials, liquid equities",
+          "proxies": "Brokers, NBFCs",
+          "whatCouldChange": "Primary daily row and next fortnight",
+          "caution": "Different scope and observation windows; no sector inference from daily cash.",
+          "sources": [
+            "https://upstox.com/fii-dii-data/",
+            "https://www.equitypandit.com/fii-dii-data/",
+            "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
+          ],
+          "evidenceType": "Primary sector row; secondary cash"
+        },
+        {
+          "id": "2026-12-24-am-6",
+          "rank": 6,
+          "importance": "medium",
+          "theme": "Fund products",
+          "geography": "India",
+          "title": "Capital markets ETF opens",
+          "whatHappened": "24 Dec HDFC BSE Capital Markets ETF NFO opens through 4 Jan 2027 per issuer.",
+          "whyItMatters": [
+            "New product can create demand for benchmark constituents only if subscriptions materialize.",
+            "AMC fee and exchange activity effects depend on actual assets and turnover."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "AMCs, exchanges",
+          "proxies": "Brokers, depositories, ratings",
+          "whatCouldChange": "NFO proceeds and portfolio disclosure",
+          "caution": "Launch is not executed institutional buying or evidence of net subscriptions.",
+          "sources": [
+            "https://www.hdfcfund.com/explore/nfo/hdfc-bse-capital-markets-etf/direct"
+          ],
+          "evidenceType": "Primary release"
+        },
+        {
+          "id": "2026-12-24-am-7",
+          "rank": 7,
+          "importance": "medium",
+          "theme": "Technical",
+          "geography": "India",
+          "title": "Fortis reclaims 200-day average",
+          "whatHappened": "23 Dec close 906 vs 881 on 22 Dec; 200DMA 885.56; volume ratio 0.90; 20d +9.69%, 120d -7.07%.",
+          "whyItMatters": [
+            "Reclaim challenges yesterday's loss of long average.",
+            "Positive CMF 0.149 and OBV proxy 0.441 coexist with falling long average, so durable trend unproven."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Hospitals",
+          "proxies": "Healthcare suppliers",
+          "whatCouldChange": "Several closes above 200DMA, occupancy and EBITDA; exchange bars",
+          "caution": "No fresh 20/55 breakout (prior high 917.6); below-average volume; third-party bars.",
+          "sources": [
+            "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json"
+          ],
+          "evidenceType": "Repository price-volume observation"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 23 Dec completed bars; generated 23 Dec 19:40:24.186998 UTC. Nifty 3m +8.87%, week -0.55%, month +0.70%, acceleration -11.47pp. https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "Pharma rank 1 relative +7.70pp vs +7.75, week +2.73%, month +11.88%, 3m +16.57%, acceleration +0.20pp vs -1.24; pricing and FDA checks.",
+        "Private banks rank 2 from 4, relative +5.48pp, week -1.02%, month +2.05%, 3m +14.35%, acceleration -12.97pp; funding costs and NIM, lagged NSDL buying not current.",
+        "IT rank 3 from 2, relative +5.31pp, week -1.81%, month +1.58%, 3m +14.18%, acceleration +2.03pp vs +6.73; bookings and export rules.",
+        "Healthcare rank 4 from 3, relative +5.00pp, week +2.25%, month +10.19%, 3m +13.87%, acceleration -3.10; occupancy and EBITDA.",
+        "PSU banks rank 8 relative +1.68pp, month -3.26%, acceleration -21.71; deposit costs and provisions.",
+        "Auto relative -4.36pp vs -5.38; crude relief and magnet supply conditional; check sales and inventory.",
+        "Metals relative -22.92pp vs -21.26; China physical demand and inventories.",
+        "Airlines/paints: conditional landed oil cost relief; USD and hedges offset.",
+        "Capital markets: ETF subscriptions unmeasured; monitor NFO proceeds.",
+        "Polymarket exact question: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 87.5c vs 84.5c (+3pp), snapshot 23 Dec 19:40:24.270601 UTC vs 07:36:47.028507 UTC, matched ID 3215013; 24h volume $298584.16, liquidity $1093112.48. https://polymarket.com/event/fed-decision-in-january-20260729233815502 Betting price not objective probability or equity flow; higher funding costs for NBFC/realty conditional; monthly PCE slowdown counterevidence. Other relevant contract changes unmeasured.",
+        "Company scanner 23 Dec 19:40:29.181488 UTC, 22/22 ready; Fortis reclaim only, not fresh breakout; 200DMA slope -0.431%, volume 0.90x; see company-signals.html."
+      ],
+      "cooling": [
+        "IT acceleration slows",
+        "Bank monthly momentum remains negative despite rank recovery",
+        "Metals relative weakness deepens"
+      ],
+      "risks": [
+        "Chip bill enactment or rare-earth retaliation",
+        "Renewed Hormuz disruptions",
+        "US yields and USD rise",
+        "INR weakness offsets oil relief",
+        "Foreign cash selling resumes",
+        "Holiday liquidity false positives",
+        "Fortis reclaim fails"
+      ],
+      "whatChanged": [
+        "Trade truce extension announced after PM",
+        "Completed US rebound and oil decline",
+        "Primary BEA and NSDL financial row recovered",
+        "New 23 Dec sector bars; private banks rank 4 to 2, IT 2 to 3",
+        "Fed January 25bp hike quote +3pp",
+        "Fortis reclaims long average on below-average volume"
+      ],
+      "tomorrowChecklist": [
+        "Check Chinese confirmation and legal implementation",
+        "Verify primary NSE 23/24 Dec cash rows",
+        "Check full NSDL rows and country TIC transactions",
+        "Track physical oil shipments, FX and yields",
+        "Verify exchange Fortis bars and earnings",
+        "Check ETF subscriptions after NFO",
+        "Repair stale news pipeline and confirm fresh snapshots"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+        "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+        "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+        "https://upstox.com/fii-dii-data/",
+        "https://www.equitypandit.com/fii-dii-data/",
+        "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+        "https://www.hdfcfund.com/explore/nfo/hdfc-bse-capital-markets-etf/direct",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json",
+        "https://dalalos.in/fii-dii/fpi-sector-investment",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+      ],
+      "limitations": [
+        "News archive/ranked feed/scans/pulse frozen 9 Dec 13:18:10.979237 UTC; 1322 articles; stale lexical score excluded. Editorial and flows dated 11 Nov. Prior 23 Dec fortnight audit preserved; no new audit due.",
+        "Latest signals generated 24 Dec 01:10 IST; 07:00 refresh unconfirmed. Dashboard web fetch failed; repository JSON available.",
+        "No primary current cash row; no country TIC transactions, fresh global fund flows, executed institutional stake, new election, issuer CDS event or systematic earnings revisions established. No new flow file entries; no invented figures.",
+        "CFTC 21 Dec palm oil net short 1869 vs 1649 on 16 Dec; positioning not cash flow. TIC October long-term US securities net sales $29.1bn despite aggregate inflow; next release Jan 19. AMFI November equity subscriptions down from 32994 crore October; AUM changes not flow."
+      ]
+    },
+    {
       "id": "2026-12-23-pm",
       "asOf": "2026-12-23",
       "createdAt": "2026-12-23T13:52:48.173Z",
