@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T07:34:27.689559+00:00",
+  "generatedAt": "2026-12-27T18:32:59.179845+00:00",
   "asOf": "2026-12-24",
   "market": "India (NSE NIFTY sector price-return indices)",
   "status": "ready",
@@ -5945,9 +5945,13 @@
   "missingIndices": [],
   "sourceDiagnostics": {
     "nseDailyFiles": 79,
-    "nseAttemptedThisRun": 1,
-    "nseFailedThisRun": 1,
+    "nseAttemptedThisRun": 2,
+    "nseFailedThisRun": 2,
     "nseErrorExamples": [
+      [
+        "2026-12-28",
+        "HTTP Error 404: Not Found"
+      ],
       [
         "2026-12-25",
         "HTTP Error 404: Not Found"
