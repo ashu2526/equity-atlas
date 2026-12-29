@@ -3,6 +3,314 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-29-pm",
+      "asOf": "2026-12-29",
+      "createdAt": "2026-12-29T13:53:29.159Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — 29 Dec Indian close; 19:00 signal refresh not observed",
+      "coverageWindow": {
+        "start": "2026-12-15",
+        "end": "2026-12-29"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Hormuz oil risk and higher US yields reverse Indian equity relief; private banks lead lagged rotation but momentum cools",
+      "executiveSummary": "29 Dec broad Indian selling reverses Monday recovery; oil and yields rise, while electronics guidance and bank cyber risks warrant company-specific scrutiny. Structural regime insufficient evidence. https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/ https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/ https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "regime": {
+        "label": "Broad daily weakness; structural regime insufficient evidence",
+        "change": "Prior relief reverses; oil and yield pressure increases",
+        "confidence": "Moderate on reported prices; low on structural flows",
+        "marketConfirmation": "Nifty -0.46%; 14/16 sectors down; US 10y 5.10%",
+        "contradictions": "Asian technology recovery; lagged pharma acceleration; Fed hike betting quote eased",
+        "missingSignals": "Current primary cash, 29 Dec sector/company bars, country flows, primary corporate filings, issuer CDS, enacted policy"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty",
+          "value": "25274.85 (-0.46%)",
+          "period": "29 Dec",
+          "dataClass": "Reported close",
+          "source": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/"
+        },
+        {
+          "name": "Sensex",
+          "value": "82181.98 (-0.41%)",
+          "period": "29 Dec",
+          "dataClass": "Reported close",
+          "source": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/"
+        },
+        {
+          "name": "Brent",
+          "value": "90.95 USD/bbl",
+          "period": "29 Dec 0901 GMT",
+          "dataClass": "Intraday price",
+          "source": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+        },
+        {
+          "name": "US 10y",
+          "value": "5.10%",
+          "period": "29 Dec",
+          "dataClass": "Reported yield",
+          "source": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+        },
+        {
+          "name": "FII/DII net",
+          "value": "+1297.94/-441.85 INR crore",
+          "period": "28 Dec",
+          "dataClass": "Secondary cash; gross unavailable",
+          "source": "https://www.investmentguruindia.com/newsdetail/daily-market-update-report-29th-december-2026-by-ventura-securities-ltd465523"
+        },
+        {
+          "name": "NSDL financial equity",
+          "value": "+24332 INR crore",
+          "period": "1–15 Dec",
+          "dataClass": "Prior verified primary sector investment; lagged",
+          "source": "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
+        },
+        {
+          "name": "AMFI equity/debt",
+          "value": "+6929/-28667 INR crore",
+          "period": "November",
+          "dataClass": "Fund subscriptions; equity prior verified",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC aggregate",
+          "value": "+19.1 USD bn",
+          "period": "October",
+          "dataClass": "Prior verified aggregate transactions; country split unavailable",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CFTC palm oil long/short/net",
+          "value": "1220/3089/-1869 contracts (25 tonnes)",
+          "period": "21 Dec",
+          "dataClass": "Primary futures positioning",
+          "source": "https://www.cftc.gov/dea/futures/deacmesf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-29-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Energy/geopolitics",
+          "geography": "Gulf/India",
+          "title": "Hormuz shipping risk rises",
+          "whatHappened": "29 Dec Reuters reported renewed tanker attacks near Oman and Brent $90.95 at 0901 GMT.",
+          "whyItMatters": [
+            "Higher landed oil costs threaten margins and external balance.",
+            "Freight and insurance costs may rise even without sustained physical supply loss."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, refiners, upstream",
+          "proxies": "Paints, tyres, chemicals, fertilisers",
+          "whatCouldChange": "Physical cargo throughput, freight, INR",
+          "caution": "Intraday quote not settlement; normalization invalidates risk premium.",
+          "sources": [
+            "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+            "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-29-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Equities",
+          "geography": "India",
+          "title": "Monday recovery reverses",
+          "whatHappened": "29 Dec Nifty 25274.85 (-0.46%), Sensex 82181.98 (-0.41%); 14 of 16 sectors fell per Reuters.",
+          "whyItMatters": [
+            "Broad weakness challenges prior relief.",
+            "Expiry and holiday liquidity can exaggerate price moves."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks, realty",
+          "proxies": "NBFCs, brokers",
+          "whatCouldChange": "Post-expiry breadth and cash transactions",
+          "caution": "Price declines do not establish foreign selling.",
+          "sources": [
+            "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-29-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "US/global",
+          "title": "Treasury yields rise",
+          "whatHappened": "29 Dec US 10-year yield reported 5.10%, highest since 4 Dec.",
+          "whyItMatters": [
+            "Higher discount rates pressure long-duration assets.",
+            "USD funding costs may constrain leveraged borrowers."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, NBFCs, realty",
+          "proxies": "Housing materials, capital goods",
+          "whatCouldChange": "Fed minutes, yields, INR, credit spreads",
+          "caution": "No issuer CDS quotes; yields may reverse.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-29-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "AI/trade",
+          "geography": "US/China/India",
+          "title": "Chip restrictions and AI concerns persist",
+          "whatHappened": "29 Dec US futures weakened amid proposed advanced-chip restrictions; Asian tech recovered.",
+          "whyItMatters": [
+            "Licensing constraints could reduce addressable semiconductor sales.",
+            "Capex delays could affect cooling, electrical and data-centre suppliers."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "IT, electronics",
+          "proxies": "Power equipment, cooling",
+          "whatCouldChange": "Enacted text and capex guidance",
+          "caution": "Proposal not enacted law; Asian rebound contradicts uniform weakness.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-29-pm-5",
+          "rank": 5,
+          "importance": "medium-high",
+          "theme": "Cyber",
+          "geography": "India",
+          "title": "Bandhan Bank reports cyber incident",
+          "whatHappened": "29 Dec Reuters reported Bandhan fell 3.6% following incident disclosure.",
+          "whyItMatters": [
+            "Remediation could raise operating costs.",
+            "Repeated incidents increase scrutiny of lender controls."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Banks",
+          "proxies": "Cybersecurity services",
+          "whatCouldChange": "Official quantified losses and restoration",
+          "caution": "Price move does not quantify financial damage.",
+          "sources": [
+            "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-29-pm-6",
+          "rank": 6,
+          "importance": "medium-high",
+          "theme": "Corporate earnings",
+          "geography": "India",
+          "title": "Cyient DLM outlook cut contrasts with defence orders",
+          "whatHappened": "29 Dec Reuters reported Cyient DLM down 16.1% after FY27 outlook cut; Premier Explosives up 8.2% on orders.",
+          "whyItMatters": [
+            "Guidance reduction challenges electronics growth assumptions.",
+            "Defence orders may support utilization but cash conversion matters."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Electronics, defence",
+          "proxies": "Precision engineering",
+          "whatCouldChange": "Original filings, margins, delivery milestones",
+          "caution": "Primary filings not retrieved; price reaction not institutional flow.",
+          "sources": [
+            "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-29-pm-7",
+          "rank": 7,
+          "importance": "medium-high",
+          "theme": "Geopolitics",
+          "geography": "US/Cuba/Europe",
+          "title": "Cuba escalation has limited observed global price impact",
+          "whatHappened": "29 Dec Reuters reported European equities broadly flat after US strike on Cuba.",
+          "whyItMatters": [
+            "Limited direct oil exposure constrains immediate supply effect.",
+            "Escalation could still raise shipping and insurance premiums."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Shipping, travel",
+          "proxies": "Insurance, logistics",
+          "whatCouldChange": "Retaliation, sanctions and shipping data",
+          "caution": "No verified new sanctions or election result.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: snapshot 29 Dec 08:39:33.124885 UTC, bars 28 Dec; benchmark 3m +11.46%, week -0.67%, month -0.85%, acceleration -12.49pp. https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "Private banks rank 1 from 2 on 23 Dec; relative +7.32pp, 3m +18.78%, week +0.27%, month +1.67%, acceleration -12.67pp; check NIM and funding, lagged NSDL financial buying not current.",
+        "Pharma rank 2 from 1; relative +6.36pp, 3m +17.82%, week +0.97%, month +8.83%, acceleration +0.36pp; check FDA and margins.",
+        "Healthcare rank 4, relative +4.46pp, week +0.73%, month +7.92%, 3m +15.92%, acceleration -1.77pp; occupancy and EBITDA.",
+        "PSU banks rank 5 from 8, relative +3.94pp, week +1.08%, month -2.42%, 3m +15.40%, acceleration -16.61pp; today's selloff contradicts lagged rank.",
+        "IT rank 8 from 3, relative +2.02pp, week -2.66%, month -2.71%, 3m +13.48%, acceleration -5.51pp; bookings and licensing.",
+        "Realty relative -2.86pp, acceleration -20.61pp; mortgage costs and bookings.",
+        "Metals relative -22.89pp, month -4.15%; physical demand and inventory.",
+        "Airlines/paints: oil cost risk, verify hedges and INR; defence: delivery and cash conversion.",
+        "Polymarket exact question: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 85.5c vs 88.5c (-3pp), matched ID 3215013, 29 Dec 08:39:33.203047 UTC vs 28 Dec 23:29:22.864508 UTC; volume24h $671053.66, liquidity $885585.32. https://polymarket.com/event/fed-decision-in-january-20260729233815502 Betting price not objective probability or institutional flow; rising Treasury yields counterevidence.",
+        "Company scanner 29 Dec 08:39:38.556957 UTC, 28 Dec bars, 22/22 ready, zero flagged. No new material alert established; 29 Dec bars absent."
+      ],
+      "cooling": [
+        "Bank monthly acceleration negative despite rank gains",
+        "IT rank and momentum deteriorate",
+        "Realty monthly acceleration negative"
+      ],
+      "risks": [
+        "Hormuz physical disruption",
+        "Oil and INR import inflation",
+        "US yields and credit costs",
+        "Chip restrictions",
+        "Cyber losses",
+        "Expiry false positives",
+        "Foreign cash reversal"
+      ],
+      "whatChanged": [
+        "Monday equity recovery reversed",
+        "Oil renewed rise and US 10y 5.10%",
+        "Bandhan incident and Cyient DLM outlook cut",
+        "Private banks overtake pharma in lagged ranking; IT falls to eighth",
+        "Matched Fed hike quote falls 3pp"
+      ],
+      "tomorrowChecklist": [
+        "Retrieve primary NSE gross/net 29 Dec",
+        "Verify corporate filings and credit events",
+        "Check physical oil shipments and INR",
+        "Refresh 29 Dec sector and company bars",
+        "Check Fed minutes and matched prediction snapshots",
+        "Verify NSDL/AMFI/TIC/CFTC updates and country flows",
+        "Repair news archive"
+      ],
+      "sources": [
+        "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
+        "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+        "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm",
+        "https://www.investmentguruindia.com/newsdetail/daily-market-update-report-29th-december-2026-by-ventura-securities-ltd465523",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://www.nseindia.com/reports/fii-dii"
+      ],
+      "limitations": [
+        "News articles/ranked/scans/pulse frozen 9 Dec 13:18:10.979237 UTC; 1322 articles, 541 window headlines; stale lexical tone excluded. Flows/editorial dated 11 Nov; last fortnight audit 23 Dec, next due 6 Jan.",
+        "19:00 signal refresh not observed; latest signals generated 29 Dec 08:39 UTC; sector and company bars 28 Dec. Dashboard web fetch failed.",
+        "Primary NSE page retrieved but current numeric row unavailable; no gross transactions, country TIC, new executed stakes, issuer CDS, fresh election or enacted chip policy verified. AMFI/TIC and NSDL historical figures not new observations. No flow file changes.",
+        "Corporate filings not independently retrieved; no systematic earnings revisions. Prior published report 24 Dec AM; intervening chat reports not committed."
+      ]
+    },
+    {
       "id": "2026-12-24-am",
       "asOf": "2026-12-24",
       "createdAt": "2026-12-24T01:57:30Z",
