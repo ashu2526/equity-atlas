@@ -3,6 +3,324 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2026-12-30-pm",
+      "asOf": "2026-12-30",
+      "createdAt": "2026-12-30T13:53:26Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_evening_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence for structural regime",
+      "marketSession": "PM — 30 Dec Indian close; 19:00 pipeline completion not observed",
+      "coverageWindow": {
+        "start": "2026-12-16",
+        "end": "2026-12-30"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "Indian equities fall despite cheaper oil; lender cyber risk and defensive sector leadership strengthen",
+      "executiveSummary": "30 Dec Nifty -0.78%, 15/16 sectors down despite Brent near $87; Jio vendor incident confirmed in exchange filing with no material impact reported. Prior 29 Dec FII buying now reconciled to NSE provisional combined turnover; current session primary row unavailable. https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/ https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf https://www.nseindia.in/reports/fii-dii?os=io.....",
+      "regime": {
+        "label": "Broad daily weakness; structural regime insufficient evidence",
+        "change": "Oil reverses lower but equity breadth deteriorates from 14/16 to 15/16 declining sectors",
+        "confidence": "Moderate on prices; low on structural regime",
+        "marketConfirmation": "Nifty -0.78%, financials -1.5%, smallcaps -1.94%",
+        "contradictions": "Oil eases; global shares edge higher; 29 Dec FII net buying",
+        "missingSignals": "30 Dec primary cash, sector/company bars, country flows, issuer CDS, earnings revisions"
+      },
+      "keyNumbers": [
+        {
+          "name": "Nifty",
+          "value": "25078.65 (-0.78%)",
+          "period": "30 Dec",
+          "dataClass": "Reported close",
+          "source": "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/"
+        },
+        {
+          "name": "Sensex",
+          "value": "81546.42 (-0.77%)",
+          "period": "30 Dec",
+          "dataClass": "Reported close",
+          "source": "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/"
+        },
+        {
+          "name": "Brent",
+          "value": "~87 USD/bbl",
+          "period": "30 Dec",
+          "dataClass": "Intraday price",
+          "source": "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/"
+        },
+        {
+          "name": "USD/INR",
+          "value": "93.675",
+          "period": "30 Dec",
+          "dataClass": "Reported FX",
+          "source": "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/"
+        },
+        {
+          "name": "FII combined buy/sell/net",
+          "value": "13090.16 / 8359.14 / +4731.02 INR crore",
+          "period": "29 Dec",
+          "dataClass": "Primary provisional NSE+BSE+MSEI cash",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=io....."
+        },
+        {
+          "name": "DII combined buy/sell/net",
+          "value": "14085.27 / 16179.36 / -2094.09 INR crore",
+          "period": "29 Dec",
+          "dataClass": "Primary provisional combined cash",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=io....."
+        },
+        {
+          "name": "FII NSE-only buy/sell/net",
+          "value": "12541.36 / 7970.86 / +4570.50 INR crore",
+          "period": "29 Dec",
+          "dataClass": "Primary provisional NSE-only",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=io....."
+        },
+        {
+          "name": "DII NSE-only buy/sell/net",
+          "value": "12520.91 / 14573.84 / -2052.93 INR crore",
+          "period": "29 Dec",
+          "dataClass": "Primary provisional NSE-only",
+          "source": "https://www.nseindia.in/reports/fii-dii?os=io....."
+        },
+        {
+          "name": "30 Dec FII/DII",
+          "value": "-369 / +2479 INR crore; gross rounded 13379/13748 and 43577/41097",
+          "period": "30 Dec",
+          "dataClass": "Secondary only; rounding discrepancy DII; scope not reconciled",
+          "source": "https://schema.aurevian.group/markets/fii-dii-data"
+        },
+        {
+          "name": "Financial FPI equity",
+          "value": "+24332 INR crore vs +40216 prior fortnight",
+          "period": "1–15 Dec",
+          "dataClass": "Primary NSDL sector investment",
+          "source": "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
+        },
+        {
+          "name": "AMFI equity/debt",
+          "value": "+6929 / -28667 INR crore",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "TIC aggregate/private/official",
+          "value": "+19.1 / +38.6 / -19.5 USD bn",
+          "period": "October",
+          "dataClass": "Primary aggregate cross-border flows; country unavailable",
+          "source": "https://home.treasury.gov/news/press-releases/sb0712"
+        },
+        {
+          "name": "CFTC palm oil long/short/net",
+          "value": "1220 / 3089 / -1869 contracts (25 tonnes)",
+          "period": "21 Dec",
+          "dataClass": "Primary futures positioning",
+          "source": "https://www.cftc.gov/dea/futures/deacmesf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2026-12-30-pm-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Equities",
+          "geography": "India",
+          "title": "Oil relief fails to sustain equity rebound",
+          "whatHappened": "30 Dec Nifty closed 25078.65 (-0.78%), Sensex 81546.42 (-0.77%); 15/16 sectors fell, smallcaps -1.94%.",
+          "whyItMatters": [
+            "Weak breadth challenges stabilization; smaller companies face greater liquidity sensitivity.",
+            "Lower equity prices raise implied financing costs and weaken wealth effects."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Banks, smallcaps",
+          "proxies": "Brokers, consumer discretionary",
+          "whatCouldChange": "Normal-volume breadth and cash flows",
+          "caution": "Year-end thin trading; sustained breadth recovery invalidates.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/",
+            "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-30-pm-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Cyber",
+          "geography": "India",
+          "title": "Jio Payments Bank confirms vendor incident",
+          "whatHappened": "30 Dec exchange clarification: incident detected 19 Dec, system shut within 32 minutes; company reports no material impact.",
+          "whyItMatters": [
+            "Vendor controls and remediation costs warrant scrutiny.",
+            "Repeated lender incidents may increase compliance expenditure and demand for security services."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Payments, banks",
+          "proxies": "Cybersecurity vendors",
+          "whatCouldChange": "Quantified losses, regulatory findings and service metrics",
+          "caution": "Company says no material impact; do not extrapolate losses.",
+          "sources": [
+            "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf",
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/"
+          ],
+          "evidenceType": "Primary exchange clarification plus secondary reporting"
+        },
+        {
+          "id": "2026-12-30-pm-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Energy/FX",
+          "geography": "Global/India",
+          "title": "Crude falls but rupee weakens",
+          "whatHappened": "30 Dec Reuters reported Brent near $87 after inventory build; INR 93.675/USD.",
+          "whyItMatters": [
+            "Lower crude could reduce landed input costs.",
+            "Weaker INR offsets part of import relief and may sustain inflation pressure."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Airlines, refiners",
+          "proxies": "Paints, tyres, chemicals",
+          "whatCouldChange": "Settlements, physical shipping, landed prices",
+          "caution": "Inventory build not proof of Hormuz normalization.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/",
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-30-pm-4",
+          "rank": 4,
+          "importance": "high",
+          "theme": "Rates",
+          "geography": "US/global",
+          "title": "Fed minutes pending; dollar remains strong",
+          "whatHappened": "30 Dec dollar near 22-month high per Reuters; Fed calendar schedules minutes at 2pm ET (31 Dec 00:30 IST).",
+          "whyItMatters": [
+            "Higher dollar funding costs constrain leveraged borrowers.",
+            "Discount-rate sensitivity affects long-duration equities and housing demand."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "NBFCs, realty, IT",
+          "proxies": "Autos, cement",
+          "whatCouldChange": "Minutes, yields, spreads and FX",
+          "caution": "Minutes not yet released; no issuer CDS quote verified.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+            "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-30-pm-5",
+          "rank": 5,
+          "importance": "medium-high",
+          "theme": "Corporate",
+          "geography": "India",
+          "title": "Dixon proposed joint venture cancelled",
+          "whatHappened": "30 Dec Reuters reports Dixon fell 5.9% after cancellation of proposed JV.",
+          "whyItMatters": [
+            "Potential capacity or technology access assumptions require revision.",
+            "Avoided capex may offset lost growth optionality."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "Electronics",
+          "proxies": "Components, automation",
+          "whatCouldChange": "Original filing, revised capex and customer guidance",
+          "caution": "Primary filing not retrieved; cancellation not quantified earnings loss.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        },
+        {
+          "id": "2026-12-30-pm-6",
+          "rank": 6,
+          "importance": "medium-high",
+          "theme": "AI/trade/geopolitics",
+          "geography": "US/China/Cuba",
+          "title": "Google code theft adds to AI and policy uncertainty",
+          "whatHappened": "30 Dec Reuters reports theft of code from two Gemini models; chip restrictions and Cuba scrutiny persist.",
+          "whyItMatters": [
+            "Security expenditure may rise and IP protection costs increase.",
+            "Trade restrictions could constrain technology supply; AI capex transmission remains unproven."
+          ],
+          "smartMoney": "Not measured for this event",
+          "direct": "IT, electronics",
+          "proxies": "Cooling, power equipment, cyber services",
+          "whatCouldChange": "Company disclosure, enacted export rules, capex orders",
+          "caution": "No new enacted restriction or physical disruption verified; global stocks edged higher.",
+          "sources": [
+            "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+          ],
+          "evidenceType": "Contemporaneous secondary reporting; conditional transmission"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 29 Dec bars generated 30 Dec 08:15:47.622759 UTC; Nifty 3m +11.26%, week -0.75%, month -1.30%, acceleration -12.38pp. https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "Private banks rank 1 unchanged, relative +7.06pp vs +7.32; week +0.21%, month +1.15%, 3m +18.32%, acceleration -13.19pp; NIM and deposit costs; NSDL financial flows lagged and cooling.",
+        "Pharma rank 2 unchanged, relative +6.44pp vs +6.36; week +0.76%, month +9.41%, 3m +17.70%, acceleration +2.59pp; FDA and margins.",
+        "Healthcare rank 3 from 4, relative +4.92pp, week +0.48%, month +8.32%, 3m +16.18%, acceleration +0.33pp; occupancy and margins.",
+        "IT rank 6 from 8, relative +3.49pp, week -3.11%, month -3.07%, 3m +14.75%, acceleration -3.53pp; bookings and licensing.",
+        "PSU banks rank 8 from 5, relative +3.18pp, week -0.43%, month -3.87%, 3m +14.44%, acceleration -19.13pp; credit costs.",
+        "Realty relative -1.40pp, acceleration -22.29pp; mortgage rates and bookings.",
+        "Metals relative -23.93pp, month -4.75%, acceleration -5.54pp; physical demand and inventories.",
+        "Airlines/paints: cheaper oil countered by weaker INR; check landed fuel and hedges.",
+        "Polymarket exact question: Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 87.5c unchanged vs 29 Dec 20:55:15.026472 UTC, current 30 Dec 08:15:47.698789 UTC; volume24h $510119.82 liquidity $1086942.09. https://polymarket.com/event/fed-decision-in-january-20260729233815502 Betting not objective probability or equity flow; Fed minutes pending.",
+        "Company scanner 30 Dec 08:15:50.242998 UTC; 22 ready, zero flagged; bars 28–29 Dec, no 30 Dec bars. No new technical signal asserted."
+      ],
+      "cooling": [
+        "Bank and PSU bank acceleration deteriorates",
+        "Metals relative underperformance deepens",
+        "IT weekly weakness despite rank improvement"
+      ],
+      "risks": [
+        "Cyber remediation and regulatory costs",
+        "Hormuz disruption despite oil pullback",
+        "Rupee depreciation",
+        "Fed minutes and credit spreads",
+        "Year-end liquidity distortions",
+        "Chip export restrictions",
+        "Corporate project cancellations"
+      ],
+      "whatChanged": [
+        "Nifty decline deepens despite oil relief",
+        "Jio vendor incident primary filing verified",
+        "29 Dec NSE gross/net reconciled; 30 Dec only secondary",
+        "Healthcare accelerates; PSU bank rank falls",
+        "Fed hike quote unchanged from morning matched snapshot"
+      ],
+      "tomorrowChecklist": [
+        "Read Fed minutes",
+        "Retrieve 30 Dec primary NSE gross/net",
+        "Refresh sector and company bars",
+        "Check Jio follow-up and Dixon filing",
+        "Verify oil shipping and FX",
+        "Check NSDL/AMFI/TIC/CFTC updates",
+        "Repair stale news pipeline"
+      ],
+      "sources": [
+        "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/",
+        "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+        "https://www.nseindia.in/reports/fii-dii?os=io.....",
+        "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_30122026113239_JFSL.pdf",
+        "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm",
+        "https://schema.aurevian.group/markets/fii-dii-data",
+        "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+      ],
+      "limitations": [
+        "All 13 repository files retrieved; articles/ranked/scans/pulse frozen 9 Dec 13:18:10.979237 UTC; flows/editorial 11 Nov; latest audit 23 Dec, next due 6 Jan. Historical comparison limited to published 29 Dec PM and prior audit; missing intervening published reports.",
+        "Latest signal generation 30 Dec 08:15 UTC; 30 Dec index file returned 404; evening refresh not observed. Dashboard web fetch failed.",
+        "30 Dec primary cash unavailable; secondary rounded figures not inserted into flows. No country TIC, new verified stake transaction, issuer CDS, election result or enacted chip restriction established. No systematic earnings revisions. Dixon primary filing unavailable."
+      ]
+    },
+    {
       "id": "2026-12-29-pm",
       "asOf": "2026-12-29",
       "createdAt": "2026-12-29T13:53:29.159Z",
