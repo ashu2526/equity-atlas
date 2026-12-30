@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T08:15:47.622759+00:00",
-  "asOf": "2026-12-29",
+  "generatedAt": "2026-12-30T23:21:23.986512+00:00",
+  "asOf": "2026-12-30",
   "market": "India (NSE NIFTY sector price-return indices)",
   "status": "ready",
   "sourcePriority": [
@@ -10,14 +10,14 @@
   ],
   "benchmarkIndex": "NIFTY 50",
   "benchmark": {
-    "latestDate": "2026-12-29",
-    "latestClose": 25274.85,
+    "latestDate": "2026-12-30",
+    "latestClose": 25078.65,
     "daysObserved": 79,
-    "r7d": -0.75,
-    "r1m": -1.3,
-    "rPrev1m": 11.08,
-    "r3m": 11.26,
-    "momentumAccelerationPp": -12.38
+    "r7d": -1.75,
+    "r1m": -4.1,
+    "rPrev1m": 13.44,
+    "r3m": 10.87,
+    "momentumAccelerationPp": -17.54
   },
   "benchmarkPath": [
     {
@@ -287,315 +287,30 @@
     {
       "date": "2026-12-29",
       "close": 25274.85
+    },
+    {
+      "date": "2026-12-30",
+      "close": 25078.65
     }
   ],
   "sectors": [
-    {
-      "index": "NIFTY PRIVATE BANK",
-      "sector": "Private Banks",
-      "yahooTicker": "^NIFTYPVTBANK",
-      "priceSource": "NSE India official daily index snapshot",
-      "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 7.06,
-      "relative1mPp": 2.45,
-      "rotationState": "Leading, momentum cooling",
-      "latestDate": "2026-12-29",
-      "latestClose": 31287.65,
-      "daysObserved": 79,
-      "r7d": 0.21,
-      "r1m": 1.15,
-      "rPrev1m": 14.34,
-      "r3m": 18.32,
-      "momentumAccelerationPp": -13.19,
-      "path": [
-        {
-          "date": "2026-09-21",
-          "close": 27370.1
-        },
-        {
-          "date": "2026-09-22",
-          "close": 27286.0
-        },
-        {
-          "date": "2026-09-23",
-          "close": 27363.35
-        },
-        {
-          "date": "2026-09-24",
-          "close": 26763.95
-        },
-        {
-          "date": "2026-09-25",
-          "close": 26883.2
-        },
-        {
-          "date": "2026-09-28",
-          "close": 26476.4
-        },
-        {
-          "date": "2026-09-29",
-          "close": 26443.15
-        },
-        {
-          "date": "2026-09-30",
-          "close": 26695.6
-        },
-        {
-          "date": "2026-10-01",
-          "close": 26697.25
-        },
-        {
-          "date": "2026-10-05",
-          "close": 26718.15
-        },
-        {
-          "date": "2026-10-06",
-          "close": 27093.75
-        },
-        {
-          "date": "2026-10-07",
-          "close": 27115.9
-        },
-        {
-          "date": "2026-10-08",
-          "close": 26869.1
-        },
-        {
-          "date": "2026-10-09",
-          "close": 27222.55
-        },
-        {
-          "date": "2026-10-12",
-          "close": 27122.9
-        },
-        {
-          "date": "2026-10-13",
-          "close": 27324.35
-        },
-        {
-          "date": "2026-10-14",
-          "close": 27166.8
-        },
-        {
-          "date": "2026-10-15",
-          "close": 27679.3
-        },
-        {
-          "date": "2026-10-16",
-          "close": 27700.55
-        },
-        {
-          "date": "2026-10-19",
-          "close": 27189.1
-        },
-        {
-          "date": "2026-10-21",
-          "close": 26904.35
-        },
-        {
-          "date": "2026-10-22",
-          "close": 26866.05
-        },
-        {
-          "date": "2026-10-23",
-          "close": 26656.3
-        },
-        {
-          "date": "2026-10-26",
-          "close": 26825.3
-        },
-        {
-          "date": "2026-10-27",
-          "close": 26628.45
-        },
-        {
-          "date": "2026-10-28",
-          "close": 26722.1
-        },
-        {
-          "date": "2026-10-29",
-          "close": 27052.6
-        },
-        {
-          "date": "2026-10-30",
-          "close": 27053.5
-        },
-        {
-          "date": "2026-11-02",
-          "close": 27015.9
-        },
-        {
-          "date": "2026-11-03",
-          "close": 27551.1
-        },
-        {
-          "date": "2026-11-04",
-          "close": 27632.3
-        },
-        {
-          "date": "2026-11-05",
-          "close": 28582.8
-        },
-        {
-          "date": "2026-11-06",
-          "close": 29503.4
-        },
-        {
-          "date": "2026-11-09",
-          "close": 29608.15
-        },
-        {
-          "date": "2026-11-11",
-          "close": 29946.2
-        },
-        {
-          "date": "2026-11-12",
-          "close": 30206.05
-        },
-        {
-          "date": "2026-11-13",
-          "close": 29977.95
-        },
-        {
-          "date": "2026-11-16",
-          "close": 30242.85
-        },
-        {
-          "date": "2026-11-17",
-          "close": 30512.15
-        },
-        {
-          "date": "2026-11-18",
-          "close": 30323.95
-        },
-        {
-          "date": "2026-11-19",
-          "close": 30746.95
-        },
-        {
-          "date": "2026-11-20",
-          "close": 31671.75
-        },
-        {
-          "date": "2026-11-23",
-          "close": 30659.85
-        },
-        {
-          "date": "2026-11-25",
-          "close": 31337.95
-        },
-        {
-          "date": "2026-11-26",
-          "close": 31283.75
-        },
-        {
-          "date": "2026-11-27",
-          "close": 30932.1
-        },
-        {
-          "date": "2026-11-30",
-          "close": 31765.6
-        },
-        {
-          "date": "2026-12-01",
-          "close": 31653.6
-        },
-        {
-          "date": "2026-12-02",
-          "close": 31517.3
-        },
-        {
-          "date": "2026-12-03",
-          "close": 31393.3
-        },
-        {
-          "date": "2026-12-04",
-          "close": 31846.1
-        },
-        {
-          "date": "2026-12-07",
-          "close": 31809.1
-        },
-        {
-          "date": "2026-12-08",
-          "close": 31731.2
-        },
-        {
-          "date": "2026-12-09",
-          "close": 31702.9
-        },
-        {
-          "date": "2026-12-10",
-          "close": 31461.35
-        },
-        {
-          "date": "2026-12-11",
-          "close": 31932.85
-        },
-        {
-          "date": "2026-12-14",
-          "close": 32039.75
-        },
-        {
-          "date": "2026-12-15",
-          "close": 31861.75
-        },
-        {
-          "date": "2026-12-16",
-          "close": 31611.05
-        },
-        {
-          "date": "2026-12-17",
-          "close": 31747.9
-        },
-        {
-          "date": "2026-12-18",
-          "close": 31602.5
-        },
-        {
-          "date": "2026-12-21",
-          "close": 31364.65
-        },
-        {
-          "date": "2026-12-22",
-          "close": 31222.15
-        },
-        {
-          "date": "2026-12-23",
-          "close": 31289.4
-        },
-        {
-          "date": "2026-12-24",
-          "close": 31260.45
-        },
-        {
-          "date": "2026-12-28",
-          "close": 31448.8
-        },
-        {
-          "date": "2026-12-29",
-          "close": 31287.65
-        }
-      ],
-      "researchRank": 1
-    },
     {
       "index": "NIFTY PHARMA",
       "sector": "Pharma",
       "yahooTicker": "^CNXPHARMA",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 6.44,
-      "relative1mPp": 10.71,
-      "rotationState": "Leading & accelerating",
-      "latestDate": "2026-12-29",
-      "latestClose": 31700.55,
+      "relative3mPp": 8.74,
+      "relative1mPp": 10.52,
+      "rotationState": "Leading, momentum cooling",
+      "latestDate": "2026-12-30",
+      "latestClose": 31622.25,
       "daysObserved": 79,
-      "r7d": 0.76,
-      "r1m": 9.41,
-      "rPrev1m": 6.82,
-      "r3m": 17.7,
-      "momentumAccelerationPp": 2.59,
+      "r7d": -0.09,
+      "r1m": 6.42,
+      "rPrev1m": 9.54,
+      "r3m": 19.61,
+      "momentumAccelerationPp": -3.12,
       "path": [
         {
           "date": "2026-09-21",
@@ -864,9 +579,13 @@
         {
           "date": "2026-12-29",
           "close": 31700.55
+        },
+        {
+          "date": "2026-12-30",
+          "close": 31622.25
         }
       ],
-      "researchRank": 2
+      "researchRank": 1
     },
     {
       "index": "NIFTY HEALTHCARE INDEX",
@@ -874,17 +593,17 @@
       "yahooTicker": "^NIFTYHEALTH",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 4.92,
-      "relative1mPp": 9.62,
-      "rotationState": "Leading & accelerating",
-      "latestDate": "2026-12-29",
-      "latestClose": 19242.0,
+      "relative3mPp": 7.96,
+      "relative1mPp": 9.91,
+      "rotationState": "Leading, momentum cooling",
+      "latestDate": "2026-12-30",
+      "latestClose": 19176.8,
       "daysObserved": 79,
-      "r7d": 0.48,
-      "r1m": 8.32,
-      "rPrev1m": 7.99,
-      "r3m": 16.18,
-      "momentumAccelerationPp": 0.33,
+      "r7d": -0.17,
+      "r1m": 5.81,
+      "rPrev1m": 10.17,
+      "r3m": 18.83,
+      "momentumAccelerationPp": -4.36,
       "path": [
         {
           "date": "2026-09-21",
@@ -1153,298 +872,306 @@
         {
           "date": "2026-12-29",
           "close": 19242.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 19176.8
         }
       ],
-      "researchRank": 3
+      "researchRank": 2
     },
     {
-      "index": "NIFTY BANK",
-      "sector": "Banking",
-      "yahooTicker": "^NSEBANK",
+      "index": "NIFTY PRIVATE BANK",
+      "sector": "Private Banks",
+      "yahooTicker": "^NIFTYPVTBANK",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 4.57,
-      "relative1mPp": 1.0,
+      "relative3mPp": 5.31,
+      "relative1mPp": 1.74,
       "rotationState": "Leading, momentum cooling",
-      "latestDate": "2026-12-29",
-      "latestClose": 62849.75,
+      "latestDate": "2026-12-30",
+      "latestClose": 31015.15,
       "daysObserved": 79,
-      "r7d": 0.18,
-      "r1m": -0.3,
-      "rPrev1m": 15.28,
-      "r3m": 15.83,
-      "momentumAccelerationPp": -15.58,
+      "r7d": -0.88,
+      "r1m": -2.36,
+      "rPrev1m": 17.42,
+      "r3m": 16.18,
+      "momentumAccelerationPp": -19.78,
       "path": [
         {
           "date": "2026-09-21",
-          "close": 56470.65
+          "close": 27370.1
         },
         {
           "date": "2026-09-22",
-          "close": 56215.55
+          "close": 27286.0
         },
         {
           "date": "2026-09-23",
-          "close": 56548.9
+          "close": 27363.35
         },
         {
           "date": "2026-09-24",
-          "close": 55438.5
+          "close": 26763.95
         },
         {
           "date": "2026-09-25",
-          "close": 55580.4
+          "close": 26883.2
         },
         {
           "date": "2026-09-28",
-          "close": 54471.65
+          "close": 26476.4
         },
         {
           "date": "2026-09-29",
-          "close": 54259.95
+          "close": 26443.15
         },
         {
           "date": "2026-09-30",
-          "close": 54633.05
+          "close": 26695.6
         },
         {
           "date": "2026-10-01",
-          "close": 54450.75
+          "close": 26697.25
         },
         {
           "date": "2026-10-05",
-          "close": 54714.1
+          "close": 26718.15
         },
         {
           "date": "2026-10-06",
-          "close": 55128.4
+          "close": 27093.75
         },
         {
           "date": "2026-10-07",
-          "close": 55055.55
+          "close": 27115.9
         },
         {
           "date": "2026-10-08",
-          "close": 54515.05
+          "close": 26869.1
         },
         {
           "date": "2026-10-09",
-          "close": 55256.65
+          "close": 27222.55
         },
         {
           "date": "2026-10-12",
-          "close": 54918.0
+          "close": 27122.9
         },
         {
           "date": "2026-10-13",
-          "close": 55481.05
+          "close": 27324.35
         },
         {
           "date": "2026-10-14",
-          "close": 55316.0
+          "close": 27166.8
         },
         {
           "date": "2026-10-15",
-          "close": 55810.5
+          "close": 27679.3
         },
         {
           "date": "2026-10-16",
-          "close": 55844.0
+          "close": 27700.55
         },
         {
           "date": "2026-10-19",
-          "close": 55488.1
+          "close": 27189.1
         },
         {
           "date": "2026-10-21",
-          "close": 54976.9
+          "close": 26904.35
         },
         {
           "date": "2026-10-22",
-          "close": 54925.7
+          "close": 26866.05
         },
         {
           "date": "2026-10-23",
-          "close": 54287.35
+          "close": 26656.3
         },
         {
           "date": "2026-10-26",
-          "close": 54366.7
+          "close": 26825.3
         },
         {
           "date": "2026-10-27",
-          "close": 53974.9
+          "close": 26628.45
         },
         {
           "date": "2026-10-28",
-          "close": 54267.4
+          "close": 26722.1
         },
         {
           "date": "2026-10-29",
-          "close": 54909.65
+          "close": 27052.6
         },
         {
           "date": "2026-10-30",
-          "close": 54686.95
+          "close": 27053.5
         },
         {
           "date": "2026-11-02",
-          "close": 55002.2
+          "close": 27015.9
         },
         {
           "date": "2026-11-03",
-          "close": 55540.05
+          "close": 27551.1
         },
         {
           "date": "2026-11-04",
-          "close": 55913.6
+          "close": 27632.3
         },
         {
           "date": "2026-11-05",
-          "close": 57773.65
+          "close": 28582.8
         },
         {
           "date": "2026-11-06",
-          "close": 59086.0
+          "close": 29503.4
         },
         {
           "date": "2026-11-09",
-          "close": 59741.25
+          "close": 29608.15
         },
         {
           "date": "2026-11-11",
-          "close": 60792.4
+          "close": 29946.2
         },
         {
           "date": "2026-11-12",
-          "close": 61518.5
+          "close": 30206.05
         },
         {
           "date": "2026-11-13",
-          "close": 61034.1
+          "close": 29977.95
         },
         {
           "date": "2026-11-16",
-          "close": 61575.9
+          "close": 30242.85
         },
         {
           "date": "2026-11-17",
-          "close": 62273.25
+          "close": 30512.15
         },
         {
           "date": "2026-11-18",
-          "close": 62038.65
+          "close": 30323.95
         },
         {
           "date": "2026-11-19",
-          "close": 63063.0
+          "close": 30746.95
         },
         {
           "date": "2026-11-20",
-          "close": 64635.2
+          "close": 31671.75
         },
         {
           "date": "2026-11-23",
-          "close": 62585.35
+          "close": 30659.85
         },
         {
           "date": "2026-11-25",
-          "close": 63703.25
+          "close": 31337.95
         },
         {
           "date": "2026-11-26",
-          "close": 63535.3
+          "close": 31283.75
         },
         {
           "date": "2026-11-27",
-          "close": 63040.9
+          "close": 30932.1
         },
         {
           "date": "2026-11-30",
-          "close": 64787.15
+          "close": 31765.6
         },
         {
           "date": "2026-12-01",
-          "close": 64168.05
+          "close": 31653.6
         },
         {
           "date": "2026-12-02",
-          "close": 63785.55
+          "close": 31517.3
         },
         {
           "date": "2026-12-03",
-          "close": 63275.7
+          "close": 31393.3
         },
         {
           "date": "2026-12-04",
-          "close": 64118.75
+          "close": 31846.1
         },
         {
           "date": "2026-12-07",
-          "close": 64265.6
+          "close": 31809.1
         },
         {
           "date": "2026-12-08",
-          "close": 64155.65
+          "close": 31731.2
         },
         {
           "date": "2026-12-09",
-          "close": 64295.95
+          "close": 31702.9
         },
         {
           "date": "2026-12-10",
-          "close": 63869.55
+          "close": 31461.35
         },
         {
           "date": "2026-12-11",
-          "close": 64552.9
+          "close": 31932.85
         },
         {
           "date": "2026-12-14",
-          "close": 64391.65
+          "close": 32039.75
         },
         {
           "date": "2026-12-15",
-          "close": 64081.75
+          "close": 31861.75
         },
         {
           "date": "2026-12-16",
-          "close": 63250.95
+          "close": 31611.05
         },
         {
           "date": "2026-12-17",
-          "close": 63579.75
+          "close": 31747.9
         },
         {
           "date": "2026-12-18",
-          "close": 63909.6
+          "close": 31602.5
         },
         {
           "date": "2026-12-21",
-          "close": 62906.95
+          "close": 31364.65
         },
         {
           "date": "2026-12-22",
-          "close": 62739.0
+          "close": 31222.15
         },
         {
           "date": "2026-12-23",
-          "close": 62990.5
+          "close": 31289.4
         },
         {
           "date": "2026-12-24",
-          "close": 62977.1
+          "close": 31260.45
         },
         {
           "date": "2026-12-28",
-          "close": 63391.75
+          "close": 31448.8
         },
         {
           "date": "2026-12-29",
-          "close": 62849.75
+          "close": 31287.65
+        },
+        {
+          "date": "2026-12-30",
+          "close": 31015.15
         }
       ],
-      "researchRank": 4
+      "researchRank": 3
     },
     {
       "index": "NIFTY MIDSMALL HEALTHCARE",
@@ -1452,17 +1179,17 @@
       "yahooTicker": null,
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 3.94,
-      "relative1mPp": 9.58,
-      "rotationState": "Leading & accelerating",
-      "latestDate": "2026-12-29",
-      "latestClose": 59819.65,
+      "relative3mPp": 5.01,
+      "relative1mPp": 9.43,
+      "rotationState": "Leading, momentum cooling",
+      "latestDate": "2026-12-30",
+      "latestClose": 59074.8,
       "daysObserved": 79,
-      "r7d": 0.67,
-      "r1m": 8.28,
-      "rPrev1m": 6.41,
-      "r3m": 15.2,
-      "momentumAccelerationPp": 1.87,
+      "r7d": -1.43,
+      "r1m": 5.33,
+      "rPrev1m": 8.03,
+      "r3m": 15.88,
+      "momentumAccelerationPp": -2.7,
       "path": [
         {
           "date": "2026-09-21",
@@ -1731,6 +1458,303 @@
         {
           "date": "2026-12-29",
           "close": 59819.65
+        },
+        {
+          "date": "2026-12-30",
+          "close": 59074.8
+        }
+      ],
+      "researchRank": 4
+    },
+    {
+      "index": "NIFTY BANK",
+      "sector": "Banking",
+      "yahooTicker": "^NSEBANK",
+      "priceSource": "NSE India official daily index snapshot",
+      "sourceUrl": "https://www.nseindia.com/all-reports",
+      "relative3mPp": 3.81,
+      "relative1mPp": 0.81,
+      "rotationState": "Leading, momentum cooling",
+      "latestDate": "2026-12-30",
+      "latestClose": 62653.45,
+      "daysObserved": 79,
+      "r7d": -0.54,
+      "r1m": -3.29,
+      "rPrev1m": 18.47,
+      "r3m": 14.68,
+      "momentumAccelerationPp": -21.76,
+      "path": [
+        {
+          "date": "2026-09-21",
+          "close": 56470.65
+        },
+        {
+          "date": "2026-09-22",
+          "close": 56215.55
+        },
+        {
+          "date": "2026-09-23",
+          "close": 56548.9
+        },
+        {
+          "date": "2026-09-24",
+          "close": 55438.5
+        },
+        {
+          "date": "2026-09-25",
+          "close": 55580.4
+        },
+        {
+          "date": "2026-09-28",
+          "close": 54471.65
+        },
+        {
+          "date": "2026-09-29",
+          "close": 54259.95
+        },
+        {
+          "date": "2026-09-30",
+          "close": 54633.05
+        },
+        {
+          "date": "2026-10-01",
+          "close": 54450.75
+        },
+        {
+          "date": "2026-10-05",
+          "close": 54714.1
+        },
+        {
+          "date": "2026-10-06",
+          "close": 55128.4
+        },
+        {
+          "date": "2026-10-07",
+          "close": 55055.55
+        },
+        {
+          "date": "2026-10-08",
+          "close": 54515.05
+        },
+        {
+          "date": "2026-10-09",
+          "close": 55256.65
+        },
+        {
+          "date": "2026-10-12",
+          "close": 54918.0
+        },
+        {
+          "date": "2026-10-13",
+          "close": 55481.05
+        },
+        {
+          "date": "2026-10-14",
+          "close": 55316.0
+        },
+        {
+          "date": "2026-10-15",
+          "close": 55810.5
+        },
+        {
+          "date": "2026-10-16",
+          "close": 55844.0
+        },
+        {
+          "date": "2026-10-19",
+          "close": 55488.1
+        },
+        {
+          "date": "2026-10-21",
+          "close": 54976.9
+        },
+        {
+          "date": "2026-10-22",
+          "close": 54925.7
+        },
+        {
+          "date": "2026-10-23",
+          "close": 54287.35
+        },
+        {
+          "date": "2026-10-26",
+          "close": 54366.7
+        },
+        {
+          "date": "2026-10-27",
+          "close": 53974.9
+        },
+        {
+          "date": "2026-10-28",
+          "close": 54267.4
+        },
+        {
+          "date": "2026-10-29",
+          "close": 54909.65
+        },
+        {
+          "date": "2026-10-30",
+          "close": 54686.95
+        },
+        {
+          "date": "2026-11-02",
+          "close": 55002.2
+        },
+        {
+          "date": "2026-11-03",
+          "close": 55540.05
+        },
+        {
+          "date": "2026-11-04",
+          "close": 55913.6
+        },
+        {
+          "date": "2026-11-05",
+          "close": 57773.65
+        },
+        {
+          "date": "2026-11-06",
+          "close": 59086.0
+        },
+        {
+          "date": "2026-11-09",
+          "close": 59741.25
+        },
+        {
+          "date": "2026-11-11",
+          "close": 60792.4
+        },
+        {
+          "date": "2026-11-12",
+          "close": 61518.5
+        },
+        {
+          "date": "2026-11-13",
+          "close": 61034.1
+        },
+        {
+          "date": "2026-11-16",
+          "close": 61575.9
+        },
+        {
+          "date": "2026-11-17",
+          "close": 62273.25
+        },
+        {
+          "date": "2026-11-18",
+          "close": 62038.65
+        },
+        {
+          "date": "2026-11-19",
+          "close": 63063.0
+        },
+        {
+          "date": "2026-11-20",
+          "close": 64635.2
+        },
+        {
+          "date": "2026-11-23",
+          "close": 62585.35
+        },
+        {
+          "date": "2026-11-25",
+          "close": 63703.25
+        },
+        {
+          "date": "2026-11-26",
+          "close": 63535.3
+        },
+        {
+          "date": "2026-11-27",
+          "close": 63040.9
+        },
+        {
+          "date": "2026-11-30",
+          "close": 64787.15
+        },
+        {
+          "date": "2026-12-01",
+          "close": 64168.05
+        },
+        {
+          "date": "2026-12-02",
+          "close": 63785.55
+        },
+        {
+          "date": "2026-12-03",
+          "close": 63275.7
+        },
+        {
+          "date": "2026-12-04",
+          "close": 64118.75
+        },
+        {
+          "date": "2026-12-07",
+          "close": 64265.6
+        },
+        {
+          "date": "2026-12-08",
+          "close": 64155.65
+        },
+        {
+          "date": "2026-12-09",
+          "close": 64295.95
+        },
+        {
+          "date": "2026-12-10",
+          "close": 63869.55
+        },
+        {
+          "date": "2026-12-11",
+          "close": 64552.9
+        },
+        {
+          "date": "2026-12-14",
+          "close": 64391.65
+        },
+        {
+          "date": "2026-12-15",
+          "close": 64081.75
+        },
+        {
+          "date": "2026-12-16",
+          "close": 63250.95
+        },
+        {
+          "date": "2026-12-17",
+          "close": 63579.75
+        },
+        {
+          "date": "2026-12-18",
+          "close": 63909.6
+        },
+        {
+          "date": "2026-12-21",
+          "close": 62906.95
+        },
+        {
+          "date": "2026-12-22",
+          "close": 62739.0
+        },
+        {
+          "date": "2026-12-23",
+          "close": 62990.5
+        },
+        {
+          "date": "2026-12-24",
+          "close": 62977.1
+        },
+        {
+          "date": "2026-12-28",
+          "close": 63391.75
+        },
+        {
+          "date": "2026-12-29",
+          "close": 62849.75
+        },
+        {
+          "date": "2026-12-30",
+          "close": 62653.45
         }
       ],
       "researchRank": 5
@@ -1741,17 +1765,17 @@
       "yahooTicker": "^CNXIT",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 3.49,
-      "relative1mPp": -1.77,
+      "relative3mPp": 3.73,
+      "relative1mPp": -0.97,
       "rotationState": "Leading, momentum cooling",
-      "latestDate": "2026-12-29",
-      "latestClose": 31752.1,
+      "latestDate": "2026-12-30",
+      "latestClose": 31749.55,
       "daysObserved": 79,
-      "r7d": -3.11,
-      "r1m": -3.07,
-      "rPrev1m": 0.46,
-      "r3m": 14.75,
-      "momentumAccelerationPp": -3.53,
+      "r7d": -1.87,
+      "r1m": -5.07,
+      "rPrev1m": 2.57,
+      "r3m": 14.6,
+      "momentumAccelerationPp": -7.64,
       "path": [
         {
           "date": "2026-09-21",
@@ -2020,298 +2044,13 @@
         {
           "date": "2026-12-29",
           "close": 31752.1
+        },
+        {
+          "date": "2026-12-30",
+          "close": 31749.55
         }
       ],
       "researchRank": 6
-    },
-    {
-      "index": "NIFTY FINANCIAL SERVICES",
-      "sector": "Financial Services",
-      "yahooTicker": "^CNXFINANCE",
-      "priceSource": "NSE India official daily index snapshot",
-      "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 3.43,
-      "relative1mPp": 1.06,
-      "rotationState": "Leading, momentum cooling",
-      "latestDate": "2026-12-29",
-      "latestClose": 28269.6,
-      "daysObserved": 79,
-      "r7d": 0.07,
-      "r1m": -0.24,
-      "rPrev1m": 14.67,
-      "r3m": 14.69,
-      "momentumAccelerationPp": -14.91,
-      "path": [
-        {
-          "date": "2026-09-21",
-          "close": 25524.7
-        },
-        {
-          "date": "2026-09-22",
-          "close": 25417.95
-        },
-        {
-          "date": "2026-09-23",
-          "close": 25564.85
-        },
-        {
-          "date": "2026-09-24",
-          "close": 24954.15
-        },
-        {
-          "date": "2026-09-25",
-          "close": 25094.85
-        },
-        {
-          "date": "2026-09-28",
-          "close": 24671.65
-        },
-        {
-          "date": "2026-09-29",
-          "close": 24648.5
-        },
-        {
-          "date": "2026-09-30",
-          "close": 24649.5
-        },
-        {
-          "date": "2026-10-01",
-          "close": 24556.1
-        },
-        {
-          "date": "2026-10-05",
-          "close": 24656.4
-        },
-        {
-          "date": "2026-10-06",
-          "close": 24946.05
-        },
-        {
-          "date": "2026-10-07",
-          "close": 24916.4
-        },
-        {
-          "date": "2026-10-08",
-          "close": 24640.45
-        },
-        {
-          "date": "2026-10-09",
-          "close": 24968.5
-        },
-        {
-          "date": "2026-10-12",
-          "close": 24866.35
-        },
-        {
-          "date": "2026-10-13",
-          "close": 25228.55
-        },
-        {
-          "date": "2026-10-14",
-          "close": 24948.7
-        },
-        {
-          "date": "2026-10-15",
-          "close": 25364.2
-        },
-        {
-          "date": "2026-10-16",
-          "close": 25387.1
-        },
-        {
-          "date": "2026-10-19",
-          "close": 24987.1
-        },
-        {
-          "date": "2026-10-21",
-          "close": 24691.45
-        },
-        {
-          "date": "2026-10-22",
-          "close": 24657.7
-        },
-        {
-          "date": "2026-10-23",
-          "close": 24403.0
-        },
-        {
-          "date": "2026-10-26",
-          "close": 24454.35
-        },
-        {
-          "date": "2026-10-27",
-          "close": 24303.75
-        },
-        {
-          "date": "2026-10-28",
-          "close": 24418.25
-        },
-        {
-          "date": "2026-10-29",
-          "close": 24704.55
-        },
-        {
-          "date": "2026-10-30",
-          "close": 24712.2
-        },
-        {
-          "date": "2026-11-02",
-          "close": 24899.05
-        },
-        {
-          "date": "2026-11-03",
-          "close": 25357.9
-        },
-        {
-          "date": "2026-11-04",
-          "close": 25580.6
-        },
-        {
-          "date": "2026-11-05",
-          "close": 26600.45
-        },
-        {
-          "date": "2026-11-06",
-          "close": 27283.95
-        },
-        {
-          "date": "2026-11-09",
-          "close": 27384.9
-        },
-        {
-          "date": "2026-11-11",
-          "close": 27663.4
-        },
-        {
-          "date": "2026-11-12",
-          "close": 28057.15
-        },
-        {
-          "date": "2026-11-13",
-          "close": 27855.5
-        },
-        {
-          "date": "2026-11-16",
-          "close": 28015.4
-        },
-        {
-          "date": "2026-11-17",
-          "close": 28195.0
-        },
-        {
-          "date": "2026-11-18",
-          "close": 27992.25
-        },
-        {
-          "date": "2026-11-19",
-          "close": 28299.65
-        },
-        {
-          "date": "2026-11-20",
-          "close": 28871.2
-        },
-        {
-          "date": "2026-11-23",
-          "close": 28153.5
-        },
-        {
-          "date": "2026-11-25",
-          "close": 28764.95
-        },
-        {
-          "date": "2026-11-26",
-          "close": 28718.9
-        },
-        {
-          "date": "2026-11-27",
-          "close": 28337.15
-        },
-        {
-          "date": "2026-11-30",
-          "close": 29041.55
-        },
-        {
-          "date": "2026-12-01",
-          "close": 28823.7
-        },
-        {
-          "date": "2026-12-02",
-          "close": 28635.3
-        },
-        {
-          "date": "2026-12-03",
-          "close": 28613.0
-        },
-        {
-          "date": "2026-12-04",
-          "close": 28733.4
-        },
-        {
-          "date": "2026-12-07",
-          "close": 28805.4
-        },
-        {
-          "date": "2026-12-08",
-          "close": 28775.4
-        },
-        {
-          "date": "2026-12-09",
-          "close": 28776.95
-        },
-        {
-          "date": "2026-12-10",
-          "close": 28524.75
-        },
-        {
-          "date": "2026-12-11",
-          "close": 28920.05
-        },
-        {
-          "date": "2026-12-14",
-          "close": 28977.75
-        },
-        {
-          "date": "2026-12-15",
-          "close": 28859.9
-        },
-        {
-          "date": "2026-12-16",
-          "close": 28568.75
-        },
-        {
-          "date": "2026-12-17",
-          "close": 28552.8
-        },
-        {
-          "date": "2026-12-18",
-          "close": 28707.2
-        },
-        {
-          "date": "2026-12-21",
-          "close": 28439.7
-        },
-        {
-          "date": "2026-12-22",
-          "close": 28250.8
-        },
-        {
-          "date": "2026-12-23",
-          "close": 28378.75
-        },
-        {
-          "date": "2026-12-24",
-          "close": 28273.35
-        },
-        {
-          "date": "2026-12-28",
-          "close": 28386.05
-        },
-        {
-          "date": "2026-12-29",
-          "close": 28269.6
-        }
-      ],
-      "researchRank": 7
     },
     {
       "index": "NIFTY PSU BANK",
@@ -2319,17 +2058,17 @@
       "yahooTicker": "^CNXPSUBANK",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": 3.18,
-      "relative1mPp": -2.57,
+      "relative3mPp": 2.87,
+      "relative1mPp": -2.36,
       "rotationState": "Leading, momentum cooling",
-      "latestDate": "2026-12-29",
-      "latestClose": 9124.3,
+      "latestDate": "2026-12-30",
+      "latestClose": 9117.85,
       "daysObserved": 79,
-      "r7d": -0.43,
-      "r1m": -3.87,
-      "rPrev1m": 15.26,
-      "r3m": 14.44,
-      "momentumAccelerationPp": -19.13,
+      "r7d": -1.41,
+      "r1m": -6.46,
+      "rPrev1m": 18.37,
+      "r3m": 13.74,
+      "momentumAccelerationPp": -24.83,
       "path": [
         {
           "date": "2026-09-21",
@@ -2598,6 +2337,303 @@
         {
           "date": "2026-12-29",
           "close": 9124.3
+        },
+        {
+          "date": "2026-12-30",
+          "close": 9117.85
+        }
+      ],
+      "researchRank": 7
+    },
+    {
+      "index": "NIFTY FINANCIAL SERVICES",
+      "sector": "Financial Services",
+      "yahooTicker": "^CNXFINANCE",
+      "priceSource": "NSE India official daily index snapshot",
+      "sourceUrl": "https://www.nseindia.com/all-reports",
+      "relative3mPp": 2.14,
+      "relative1mPp": 0.02,
+      "rotationState": "Leading, momentum cooling",
+      "latestDate": "2026-12-30",
+      "latestClose": 27855.5,
+      "daysObserved": 79,
+      "r7d": -1.84,
+      "r1m": -4.08,
+      "rPrev1m": 17.52,
+      "r3m": 13.01,
+      "momentumAccelerationPp": -21.6,
+      "path": [
+        {
+          "date": "2026-09-21",
+          "close": 25524.7
+        },
+        {
+          "date": "2026-09-22",
+          "close": 25417.95
+        },
+        {
+          "date": "2026-09-23",
+          "close": 25564.85
+        },
+        {
+          "date": "2026-09-24",
+          "close": 24954.15
+        },
+        {
+          "date": "2026-09-25",
+          "close": 25094.85
+        },
+        {
+          "date": "2026-09-28",
+          "close": 24671.65
+        },
+        {
+          "date": "2026-09-29",
+          "close": 24648.5
+        },
+        {
+          "date": "2026-09-30",
+          "close": 24649.5
+        },
+        {
+          "date": "2026-10-01",
+          "close": 24556.1
+        },
+        {
+          "date": "2026-10-05",
+          "close": 24656.4
+        },
+        {
+          "date": "2026-10-06",
+          "close": 24946.05
+        },
+        {
+          "date": "2026-10-07",
+          "close": 24916.4
+        },
+        {
+          "date": "2026-10-08",
+          "close": 24640.45
+        },
+        {
+          "date": "2026-10-09",
+          "close": 24968.5
+        },
+        {
+          "date": "2026-10-12",
+          "close": 24866.35
+        },
+        {
+          "date": "2026-10-13",
+          "close": 25228.55
+        },
+        {
+          "date": "2026-10-14",
+          "close": 24948.7
+        },
+        {
+          "date": "2026-10-15",
+          "close": 25364.2
+        },
+        {
+          "date": "2026-10-16",
+          "close": 25387.1
+        },
+        {
+          "date": "2026-10-19",
+          "close": 24987.1
+        },
+        {
+          "date": "2026-10-21",
+          "close": 24691.45
+        },
+        {
+          "date": "2026-10-22",
+          "close": 24657.7
+        },
+        {
+          "date": "2026-10-23",
+          "close": 24403.0
+        },
+        {
+          "date": "2026-10-26",
+          "close": 24454.35
+        },
+        {
+          "date": "2026-10-27",
+          "close": 24303.75
+        },
+        {
+          "date": "2026-10-28",
+          "close": 24418.25
+        },
+        {
+          "date": "2026-10-29",
+          "close": 24704.55
+        },
+        {
+          "date": "2026-10-30",
+          "close": 24712.2
+        },
+        {
+          "date": "2026-11-02",
+          "close": 24899.05
+        },
+        {
+          "date": "2026-11-03",
+          "close": 25357.9
+        },
+        {
+          "date": "2026-11-04",
+          "close": 25580.6
+        },
+        {
+          "date": "2026-11-05",
+          "close": 26600.45
+        },
+        {
+          "date": "2026-11-06",
+          "close": 27283.95
+        },
+        {
+          "date": "2026-11-09",
+          "close": 27384.9
+        },
+        {
+          "date": "2026-11-11",
+          "close": 27663.4
+        },
+        {
+          "date": "2026-11-12",
+          "close": 28057.15
+        },
+        {
+          "date": "2026-11-13",
+          "close": 27855.5
+        },
+        {
+          "date": "2026-11-16",
+          "close": 28015.4
+        },
+        {
+          "date": "2026-11-17",
+          "close": 28195.0
+        },
+        {
+          "date": "2026-11-18",
+          "close": 27992.25
+        },
+        {
+          "date": "2026-11-19",
+          "close": 28299.65
+        },
+        {
+          "date": "2026-11-20",
+          "close": 28871.2
+        },
+        {
+          "date": "2026-11-23",
+          "close": 28153.5
+        },
+        {
+          "date": "2026-11-25",
+          "close": 28764.95
+        },
+        {
+          "date": "2026-11-26",
+          "close": 28718.9
+        },
+        {
+          "date": "2026-11-27",
+          "close": 28337.15
+        },
+        {
+          "date": "2026-11-30",
+          "close": 29041.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 28823.7
+        },
+        {
+          "date": "2026-12-02",
+          "close": 28635.3
+        },
+        {
+          "date": "2026-12-03",
+          "close": 28613.0
+        },
+        {
+          "date": "2026-12-04",
+          "close": 28733.4
+        },
+        {
+          "date": "2026-12-07",
+          "close": 28805.4
+        },
+        {
+          "date": "2026-12-08",
+          "close": 28775.4
+        },
+        {
+          "date": "2026-12-09",
+          "close": 28776.95
+        },
+        {
+          "date": "2026-12-10",
+          "close": 28524.75
+        },
+        {
+          "date": "2026-12-11",
+          "close": 28920.05
+        },
+        {
+          "date": "2026-12-14",
+          "close": 28977.75
+        },
+        {
+          "date": "2026-12-15",
+          "close": 28859.9
+        },
+        {
+          "date": "2026-12-16",
+          "close": 28568.75
+        },
+        {
+          "date": "2026-12-17",
+          "close": 28552.8
+        },
+        {
+          "date": "2026-12-18",
+          "close": 28707.2
+        },
+        {
+          "date": "2026-12-21",
+          "close": 28439.7
+        },
+        {
+          "date": "2026-12-22",
+          "close": 28250.8
+        },
+        {
+          "date": "2026-12-23",
+          "close": 28378.75
+        },
+        {
+          "date": "2026-12-24",
+          "close": 28273.35
+        },
+        {
+          "date": "2026-12-28",
+          "close": 28386.05
+        },
+        {
+          "date": "2026-12-29",
+          "close": 28269.6
+        },
+        {
+          "date": "2026-12-30",
+          "close": 27855.5
         }
       ],
       "researchRank": 8
@@ -2608,17 +2644,17 @@
       "yahooTicker": "^CNXREALTY",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -1.4,
-      "relative1mPp": -3.17,
+      "relative3mPp": -2.72,
+      "relative1mPp": -2.87,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 916.1,
+      "latestDate": "2026-12-30",
+      "latestClose": 916.45,
       "daysObserved": 79,
-      "r7d": -0.9,
-      "r1m": -4.47,
-      "rPrev1m": 17.82,
-      "r3m": 9.86,
-      "momentumAccelerationPp": -22.29,
+      "r7d": -1.87,
+      "r1m": -6.97,
+      "rPrev1m": 21.03,
+      "r3m": 8.15,
+      "momentumAccelerationPp": -28.0,
       "path": [
         {
           "date": "2026-09-21",
@@ -2887,6 +2923,10 @@
         {
           "date": "2026-12-29",
           "close": 916.1
+        },
+        {
+          "date": "2026-12-30",
+          "close": 916.45
         }
       ],
       "researchRank": 9
@@ -2897,17 +2937,17 @@
       "yahooTicker": null,
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -3.97,
-      "relative1mPp": 0.1,
+      "relative3mPp": -5.36,
+      "relative1mPp": 1.19,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 9957.3,
+      "latestDate": "2026-12-30",
+      "latestClose": 9921.7,
       "daysObserved": 79,
       "r7d": -2.95,
-      "r1m": -1.2,
-      "rPrev1m": -0.31,
-      "r3m": 7.29,
-      "momentumAccelerationPp": -0.89,
+      "r1m": -2.91,
+      "rPrev1m": 1.09,
+      "r3m": 5.51,
+      "momentumAccelerationPp": -4.0,
       "path": [
         {
           "date": "2026-09-21",
@@ -3176,6 +3216,10 @@
         {
           "date": "2026-12-29",
           "close": 9957.3
+        },
+        {
+          "date": "2026-12-30",
+          "close": 9921.7
         }
       ],
       "researchRank": 10
@@ -3186,17 +3230,17 @@
       "yahooTicker": "^CNXAUTO",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -4.45,
-      "relative1mPp": 0.44,
+      "relative3mPp": -5.43,
+      "relative1mPp": 0.57,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 27956.05,
+      "latestDate": "2026-12-30",
+      "latestClose": 27725.3,
       "daysObserved": 79,
-      "r7d": -0.55,
-      "r1m": -0.86,
-      "rPrev1m": 10.92,
-      "r3m": 6.81,
-      "momentumAccelerationPp": -11.78,
+      "r7d": -2.32,
+      "r1m": -3.53,
+      "rPrev1m": 13.05,
+      "r3m": 5.44,
+      "momentumAccelerationPp": -16.58,
       "path": [
         {
           "date": "2026-09-21",
@@ -3465,6 +3509,10 @@
         {
           "date": "2026-12-29",
           "close": 27956.05
+        },
+        {
+          "date": "2026-12-30",
+          "close": 27725.3
         }
       ],
       "researchRank": 11
@@ -3475,17 +3523,17 @@
       "yahooTicker": "^CNXFMCG",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -5.11,
-      "relative1mPp": -2.09,
+      "relative3mPp": -5.98,
+      "relative1mPp": -1.84,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 47545.2,
+      "latestDate": "2026-12-30",
+      "latestClose": 46683.0,
       "daysObserved": 79,
-      "r7d": -1.54,
-      "r1m": -3.39,
-      "rPrev1m": 12.85,
-      "r3m": 6.15,
-      "momentumAccelerationPp": -16.24,
+      "r7d": -3.92,
+      "r1m": -5.94,
+      "rPrev1m": 13.81,
+      "r3m": 4.89,
+      "momentumAccelerationPp": -19.75,
       "path": [
         {
           "date": "2026-09-21",
@@ -3754,6 +3802,10 @@
         {
           "date": "2026-12-29",
           "close": 47545.2
+        },
+        {
+          "date": "2026-12-30",
+          "close": 46683.0
         }
       ],
       "researchRank": 12
@@ -3764,17 +3816,17 @@
       "yahooTicker": "^CNXINFRA",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -6.8,
-      "relative1mPp": -2.95,
+      "relative3mPp": -6.53,
+      "relative1mPp": -1.79,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 9127.95,
+      "latestDate": "2026-12-30",
+      "latestClose": 9113.15,
       "daysObserved": 79,
-      "r7d": -0.93,
-      "r1m": -4.25,
-      "rPrev1m": 8.34,
-      "r3m": 4.46,
-      "momentumAccelerationPp": -12.59,
+      "r7d": -1.25,
+      "r1m": -5.89,
+      "rPrev1m": 10.05,
+      "r3m": 4.34,
+      "momentumAccelerationPp": -15.94,
       "path": [
         {
           "date": "2026-09-21",
@@ -4043,6 +4095,10 @@
         {
           "date": "2026-12-29",
           "close": 9127.95
+        },
+        {
+          "date": "2026-12-30",
+          "close": 9113.15
         }
       ],
       "researchRank": 13
@@ -4053,17 +4109,17 @@
       "yahooTicker": "^NIFTY_OIL_AND_GAS",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -7.84,
-      "relative1mPp": -3.12,
+      "relative3mPp": -7.64,
+      "relative1mPp": -0.53,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 10929.3,
+      "latestDate": "2026-12-30",
+      "latestClose": 10957.9,
       "daysObserved": 79,
-      "r7d": -0.27,
-      "r1m": -4.42,
-      "rPrev1m": 10.98,
-      "r3m": 3.42,
-      "momentumAccelerationPp": -15.4,
+      "r7d": -0.33,
+      "r1m": -4.63,
+      "rPrev1m": 11.52,
+      "r3m": 3.23,
+      "momentumAccelerationPp": -16.15,
       "path": [
         {
           "date": "2026-09-21",
@@ -4332,298 +4388,13 @@
         {
           "date": "2026-12-29",
           "close": 10929.3
+        },
+        {
+          "date": "2026-12-30",
+          "close": 10957.9
         }
       ],
       "researchRank": 14
-    },
-    {
-      "index": "NIFTY MEDIA",
-      "sector": "Media",
-      "yahooTicker": "^CNXMEDIA",
-      "priceSource": "NSE India official daily index snapshot",
-      "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -10.73,
-      "relative1mPp": -6.19,
-      "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 1549.15,
-      "daysObserved": 79,
-      "r7d": -2.11,
-      "r1m": -7.49,
-      "rPrev1m": 2.65,
-      "r3m": 0.53,
-      "momentumAccelerationPp": -10.14,
-      "path": [
-        {
-          "date": "2026-09-21",
-          "close": 1555.95
-        },
-        {
-          "date": "2026-09-22",
-          "close": 1574.7
-        },
-        {
-          "date": "2026-09-23",
-          "close": 1566.85
-        },
-        {
-          "date": "2026-09-24",
-          "close": 1554.25
-        },
-        {
-          "date": "2026-09-25",
-          "close": 1550.65
-        },
-        {
-          "date": "2026-09-28",
-          "close": 1539.25
-        },
-        {
-          "date": "2026-09-29",
-          "close": 1540.95
-        },
-        {
-          "date": "2026-09-30",
-          "close": 1583.2
-        },
-        {
-          "date": "2026-10-01",
-          "close": 1546.3
-        },
-        {
-          "date": "2026-10-05",
-          "close": 1560.5
-        },
-        {
-          "date": "2026-10-06",
-          "close": 1567.7
-        },
-        {
-          "date": "2026-10-07",
-          "close": 1578.5
-        },
-        {
-          "date": "2026-10-08",
-          "close": 1534.5
-        },
-        {
-          "date": "2026-10-09",
-          "close": 1553.3
-        },
-        {
-          "date": "2026-10-12",
-          "close": 1624.8
-        },
-        {
-          "date": "2026-10-13",
-          "close": 1631.7
-        },
-        {
-          "date": "2026-10-14",
-          "close": 1641.35
-        },
-        {
-          "date": "2026-10-15",
-          "close": 1617.2
-        },
-        {
-          "date": "2026-10-16",
-          "close": 1648.25
-        },
-        {
-          "date": "2026-10-19",
-          "close": 1643.9
-        },
-        {
-          "date": "2026-10-21",
-          "close": 1622.65
-        },
-        {
-          "date": "2026-10-22",
-          "close": 1584.5
-        },
-        {
-          "date": "2026-10-23",
-          "close": 1563.4
-        },
-        {
-          "date": "2026-10-26",
-          "close": 1558.1
-        },
-        {
-          "date": "2026-10-27",
-          "close": 1615.05
-        },
-        {
-          "date": "2026-10-28",
-          "close": 1637.4
-        },
-        {
-          "date": "2026-10-29",
-          "close": 1655.35
-        },
-        {
-          "date": "2026-10-30",
-          "close": 1631.25
-        },
-        {
-          "date": "2026-11-02",
-          "close": 1618.9
-        },
-        {
-          "date": "2026-11-03",
-          "close": 1626.85
-        },
-        {
-          "date": "2026-11-04",
-          "close": 1710.65
-        },
-        {
-          "date": "2026-11-05",
-          "close": 1696.2
-        },
-        {
-          "date": "2026-11-06",
-          "close": 1670.5
-        },
-        {
-          "date": "2026-11-09",
-          "close": 1707.2
-        },
-        {
-          "date": "2026-11-11",
-          "close": 1719.0
-        },
-        {
-          "date": "2026-11-12",
-          "close": 1761.25
-        },
-        {
-          "date": "2026-11-13",
-          "close": 1757.7
-        },
-        {
-          "date": "2026-11-16",
-          "close": 1763.3
-        },
-        {
-          "date": "2026-11-17",
-          "close": 1774.65
-        },
-        {
-          "date": "2026-11-18",
-          "close": 1782.8
-        },
-        {
-          "date": "2026-11-19",
-          "close": 1785.8
-        },
-        {
-          "date": "2026-11-20",
-          "close": 1755.75
-        },
-        {
-          "date": "2026-11-23",
-          "close": 1749.2
-        },
-        {
-          "date": "2026-11-25",
-          "close": 1671.5
-        },
-        {
-          "date": "2026-11-26",
-          "close": 1665.75
-        },
-        {
-          "date": "2026-11-27",
-          "close": 1674.55
-        },
-        {
-          "date": "2026-11-30",
-          "close": 1666.7
-        },
-        {
-          "date": "2026-12-01",
-          "close": 1678.45
-        },
-        {
-          "date": "2026-12-02",
-          "close": 1677.85
-        },
-        {
-          "date": "2026-12-03",
-          "close": 1690.95
-        },
-        {
-          "date": "2026-12-04",
-          "close": 1692.7
-        },
-        {
-          "date": "2026-12-07",
-          "close": 1695.6
-        },
-        {
-          "date": "2026-12-08",
-          "close": 1679.05
-        },
-        {
-          "date": "2026-12-09",
-          "close": 1678.85
-        },
-        {
-          "date": "2026-12-10",
-          "close": 1646.75
-        },
-        {
-          "date": "2026-12-11",
-          "close": 1640.2
-        },
-        {
-          "date": "2026-12-14",
-          "close": 1652.65
-        },
-        {
-          "date": "2026-12-15",
-          "close": 1633.35
-        },
-        {
-          "date": "2026-12-16",
-          "close": 1630.65
-        },
-        {
-          "date": "2026-12-17",
-          "close": 1636.45
-        },
-        {
-          "date": "2026-12-18",
-          "close": 1628.9
-        },
-        {
-          "date": "2026-12-21",
-          "close": 1621.55
-        },
-        {
-          "date": "2026-12-22",
-          "close": 1582.6
-        },
-        {
-          "date": "2026-12-23",
-          "close": 1595.9
-        },
-        {
-          "date": "2026-12-24",
-          "close": 1588.5
-        },
-        {
-          "date": "2026-12-28",
-          "close": 1566.7
-        },
-        {
-          "date": "2026-12-29",
-          "close": 1549.15
-        }
-      ],
-      "researchRank": 15
     },
     {
       "index": "NIFTY CONSUMER DURABLES",
@@ -4631,17 +4402,17 @@
       "yahooTicker": "^NIFTYCONSRDURBL",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -10.81,
-      "relative1mPp": -1.18,
+      "relative3mPp": -10.88,
+      "relative1mPp": 0.01,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 37297.85,
+      "latestDate": "2026-12-30",
+      "latestClose": 36622.95,
       "daysObserved": 79,
-      "r7d": -1.38,
-      "r1m": -2.48,
-      "rPrev1m": 10.78,
-      "r3m": 0.45,
-      "momentumAccelerationPp": -13.26,
+      "r7d": -2.92,
+      "r1m": -4.09,
+      "rPrev1m": 10.6,
+      "r3m": -0.01,
+      "momentumAccelerationPp": -14.69,
       "path": [
         {
           "date": "2026-09-21",
@@ -4910,9 +4681,13 @@
         {
           "date": "2026-12-29",
           "close": 37297.85
+        },
+        {
+          "date": "2026-12-30",
+          "close": 36622.95
         }
       ],
-      "researchRank": 16
+      "researchRank": 15
     },
     {
       "index": "NIFTY ENERGY",
@@ -4920,17 +4695,17 @@
       "yahooTicker": "^CNXENERGY",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -12.49,
-      "relative1mPp": -1.06,
+      "relative3mPp": -13.57,
+      "relative1mPp": -0.88,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 36061.7,
+      "latestDate": "2026-12-30",
+      "latestClose": 35647.0,
       "daysObserved": 79,
-      "r7d": -0.19,
-      "r1m": -2.36,
-      "rPrev1m": 5.66,
-      "r3m": -1.23,
-      "momentumAccelerationPp": -8.02,
+      "r7d": -1.55,
+      "r1m": -4.98,
+      "rPrev1m": 7.31,
+      "r3m": -2.7,
+      "momentumAccelerationPp": -12.29,
       "path": [
         {
           "date": "2026-09-21",
@@ -5199,6 +4974,303 @@
         {
           "date": "2026-12-29",
           "close": 36061.7
+        },
+        {
+          "date": "2026-12-30",
+          "close": 35647.0
+        }
+      ],
+      "researchRank": 16
+    },
+    {
+      "index": "NIFTY MEDIA",
+      "sector": "Media",
+      "yahooTicker": "^CNXMEDIA",
+      "priceSource": "NSE India official daily index snapshot",
+      "sourceUrl": "https://www.nseindia.com/all-reports",
+      "relative3mPp": -13.7,
+      "relative1mPp": -3.6,
+      "rotationState": "Lagging benchmark",
+      "latestDate": "2026-12-30",
+      "latestClose": 1538.4,
+      "daysObserved": 79,
+      "r7d": -3.6,
+      "r1m": -7.7,
+      "rPrev1m": 2.17,
+      "r3m": -2.83,
+      "momentumAccelerationPp": -9.87,
+      "path": [
+        {
+          "date": "2026-09-21",
+          "close": 1555.95
+        },
+        {
+          "date": "2026-09-22",
+          "close": 1574.7
+        },
+        {
+          "date": "2026-09-23",
+          "close": 1566.85
+        },
+        {
+          "date": "2026-09-24",
+          "close": 1554.25
+        },
+        {
+          "date": "2026-09-25",
+          "close": 1550.65
+        },
+        {
+          "date": "2026-09-28",
+          "close": 1539.25
+        },
+        {
+          "date": "2026-09-29",
+          "close": 1540.95
+        },
+        {
+          "date": "2026-09-30",
+          "close": 1583.2
+        },
+        {
+          "date": "2026-10-01",
+          "close": 1546.3
+        },
+        {
+          "date": "2026-10-05",
+          "close": 1560.5
+        },
+        {
+          "date": "2026-10-06",
+          "close": 1567.7
+        },
+        {
+          "date": "2026-10-07",
+          "close": 1578.5
+        },
+        {
+          "date": "2026-10-08",
+          "close": 1534.5
+        },
+        {
+          "date": "2026-10-09",
+          "close": 1553.3
+        },
+        {
+          "date": "2026-10-12",
+          "close": 1624.8
+        },
+        {
+          "date": "2026-10-13",
+          "close": 1631.7
+        },
+        {
+          "date": "2026-10-14",
+          "close": 1641.35
+        },
+        {
+          "date": "2026-10-15",
+          "close": 1617.2
+        },
+        {
+          "date": "2026-10-16",
+          "close": 1648.25
+        },
+        {
+          "date": "2026-10-19",
+          "close": 1643.9
+        },
+        {
+          "date": "2026-10-21",
+          "close": 1622.65
+        },
+        {
+          "date": "2026-10-22",
+          "close": 1584.5
+        },
+        {
+          "date": "2026-10-23",
+          "close": 1563.4
+        },
+        {
+          "date": "2026-10-26",
+          "close": 1558.1
+        },
+        {
+          "date": "2026-10-27",
+          "close": 1615.05
+        },
+        {
+          "date": "2026-10-28",
+          "close": 1637.4
+        },
+        {
+          "date": "2026-10-29",
+          "close": 1655.35
+        },
+        {
+          "date": "2026-10-30",
+          "close": 1631.25
+        },
+        {
+          "date": "2026-11-02",
+          "close": 1618.9
+        },
+        {
+          "date": "2026-11-03",
+          "close": 1626.85
+        },
+        {
+          "date": "2026-11-04",
+          "close": 1710.65
+        },
+        {
+          "date": "2026-11-05",
+          "close": 1696.2
+        },
+        {
+          "date": "2026-11-06",
+          "close": 1670.5
+        },
+        {
+          "date": "2026-11-09",
+          "close": 1707.2
+        },
+        {
+          "date": "2026-11-11",
+          "close": 1719.0
+        },
+        {
+          "date": "2026-11-12",
+          "close": 1761.25
+        },
+        {
+          "date": "2026-11-13",
+          "close": 1757.7
+        },
+        {
+          "date": "2026-11-16",
+          "close": 1763.3
+        },
+        {
+          "date": "2026-11-17",
+          "close": 1774.65
+        },
+        {
+          "date": "2026-11-18",
+          "close": 1782.8
+        },
+        {
+          "date": "2026-11-19",
+          "close": 1785.8
+        },
+        {
+          "date": "2026-11-20",
+          "close": 1755.75
+        },
+        {
+          "date": "2026-11-23",
+          "close": 1749.2
+        },
+        {
+          "date": "2026-11-25",
+          "close": 1671.5
+        },
+        {
+          "date": "2026-11-26",
+          "close": 1665.75
+        },
+        {
+          "date": "2026-11-27",
+          "close": 1674.55
+        },
+        {
+          "date": "2026-11-30",
+          "close": 1666.7
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1678.45
+        },
+        {
+          "date": "2026-12-02",
+          "close": 1677.85
+        },
+        {
+          "date": "2026-12-03",
+          "close": 1690.95
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1692.7
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1695.6
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1679.05
+        },
+        {
+          "date": "2026-12-09",
+          "close": 1678.85
+        },
+        {
+          "date": "2026-12-10",
+          "close": 1646.75
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1640.2
+        },
+        {
+          "date": "2026-12-14",
+          "close": 1652.65
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1633.35
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1630.65
+        },
+        {
+          "date": "2026-12-17",
+          "close": 1636.45
+        },
+        {
+          "date": "2026-12-18",
+          "close": 1628.9
+        },
+        {
+          "date": "2026-12-21",
+          "close": 1621.55
+        },
+        {
+          "date": "2026-12-22",
+          "close": 1582.6
+        },
+        {
+          "date": "2026-12-23",
+          "close": 1595.9
+        },
+        {
+          "date": "2026-12-24",
+          "close": 1588.5
+        },
+        {
+          "date": "2026-12-28",
+          "close": 1566.7
+        },
+        {
+          "date": "2026-12-29",
+          "close": 1549.15
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1538.4
         }
       ],
       "researchRank": 17
@@ -5209,17 +5281,17 @@
       "yahooTicker": "^CNXCOMMODITIES",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -14.93,
-      "relative1mPp": -3.36,
+      "relative3mPp": -14.83,
+      "relative1mPp": -2.09,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 8985.55,
+      "latestDate": "2026-12-30",
+      "latestClose": 8940.95,
       "daysObserved": 79,
-      "r7d": -0.5,
-      "r1m": -4.66,
-      "rPrev1m": 5.11,
-      "r3m": -3.67,
-      "momentumAccelerationPp": -9.77,
+      "r7d": -1.09,
+      "r1m": -6.19,
+      "rPrev1m": 6.3,
+      "r3m": -3.96,
+      "momentumAccelerationPp": -12.49,
       "path": [
         {
           "date": "2026-09-21",
@@ -5488,6 +5560,10 @@
         {
           "date": "2026-12-29",
           "close": 8985.55
+        },
+        {
+          "date": "2026-12-30",
+          "close": 8940.95
         }
       ],
       "researchRank": 18
@@ -5498,17 +5574,17 @@
       "yahooTicker": "^CNXMETAL",
       "priceSource": "NSE India official daily index snapshot",
       "sourceUrl": "https://www.nseindia.com/all-reports",
-      "relative3mPp": -23.93,
-      "relative1mPp": -3.45,
+      "relative3mPp": -24.19,
+      "relative1mPp": -3.66,
       "rotationState": "Lagging benchmark",
-      "latestDate": "2026-12-29",
-      "latestClose": 11313.65,
+      "latestDate": "2026-12-30",
+      "latestClose": 11060.25,
       "daysObserved": 79,
-      "r7d": -0.91,
-      "r1m": -4.75,
-      "rPrev1m": 0.79,
-      "r3m": -12.67,
-      "momentumAccelerationPp": -5.54,
+      "r7d": -3.26,
+      "r1m": -7.76,
+      "rPrev1m": 1.74,
+      "r3m": -13.32,
+      "momentumAccelerationPp": -9.5,
       "path": [
         {
           "date": "2026-09-21",
@@ -5777,6 +5853,10 @@
         {
           "date": "2026-12-29",
           "close": 11313.65
+        },
+        {
+          "date": "2026-12-30",
+          "close": 11060.25
         }
       ],
       "researchRank": 19
@@ -5785,11 +5865,11 @@
   "missingIndices": [],
   "sourceDiagnostics": {
     "nseDailyFiles": 79,
-    "nseAttemptedThisRun": 2,
+    "nseAttemptedThisRun": 3,
     "nseFailedThisRun": 2,
     "nseErrorExamples": [
       [
-        "2026-12-30",
+        "2026-12-31",
         "HTTP Error 404: Not Found"
       ],
       [
