@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T08:17:40.046717+00:00",
-  "asOf": "2026-12-30",
+  "generatedAt": "2026-12-31T20:39:04.187812+00:00",
+  "asOf": "2026-12-31",
   "status": "ready",
   "method": "Deterministic daily OHLCV: 20/50/200 session averages, 20/55-session breakout/breakdown with relative volume, Chaikin Money Flow 20, OBV proxy, 200-session trend reclaims, RSI 14 and observed return windows.",
   "sourceNotice": "Public Yahoo Finance historical chart endpoint, unofficial; market data/licensing/continuity and split adjustment must be checked before live investment use.",
   "coverage": {
     "configuredTickers": 22,
     "ready": 22,
-    "flaggedReadyStocks": 1,
+    "flaggedReadyStocks": 0,
     "partialOrUnavailable": 0
   },
   "stocks": [
@@ -17,35 +17,35 @@
       "name": "Yatharth Hospital",
       "sector": "Hospitals",
       "primaryResearch": true,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 1031.4,
-      "lastVolume": 382692,
+      "lastClose": 1062.5,
+      "lastVolume": 181760,
       "indicators": {
-        "sma20": 1095.52,
-        "sma50": 1051.72,
-        "sma200": 903.38,
-        "rsi14": 34.37,
-        "volumeRatio20": 2.13,
-        "cmf20": -0.114,
-        "obv20Scaled": -0.37,
-        "closeLocation": 0.267,
-        "averageTurnover20Inr": 211516381.56,
-        "return20dPct": -7.08,
-        "return60dPct": -0.22,
-        "return120dPct": 28.2,
-        "distance52wHighPct": -12.89,
-        "ma50SlopeSessionPct": 0.0748,
+        "sma20": 1093.98,
+        "sma50": 1053.55,
+        "sma200": 905.28,
+        "rsi14": 45.59,
+        "volumeRatio20": 0.94,
+        "cmf20": -0.061,
+        "obv20Scaled": -0.275,
+        "closeLocation": 0.866,
+        "averageTurnover20Inr": 216139648.34,
+        "return20dPct": -2.82,
+        "return60dPct": 5.93,
+        "return120dPct": 29.43,
+        "distance52wHighPct": -10.26,
+        "ma50SlopeSessionPct": 0.174,
         "prior20High": 1169.0,
         "prior55High": 1169.0,
         "prior55Low": 891.0,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": 4.736
+        "longAverageSlope20dPct": 4.702
       },
-      "trend": "Mixed",
+      "trend": "Above 50/200 DMA",
       "signals": [],
       "signalCount": 0,
       "dataQuality": {
@@ -56,14 +56,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 812.5,
-          "high": 827.9,
-          "low": 805.6,
-          "close": 820.9,
-          "volume": 199074
-        },
         {
           "date": "2026-07-10",
           "open": 829.4,
@@ -1015,6 +1007,14 @@
           "low": 1015.5,
           "close": 1031.4,
           "volume": 382692
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1032.0,
+          "high": 1068.0,
+          "low": 1027.0,
+          "close": 1062.5,
+          "volume": 181760
         }
       ]
     },
@@ -1023,35 +1023,35 @@
       "name": "Narayana Hrudayalaya",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 1914.2,
-      "lastVolume": 296711,
+      "lastClose": 2003.6,
+      "lastVolume": 281484,
       "indicators": {
-        "sma20": 2023.81,
-        "sma50": 1921.28,
-        "sma200": 1869.2,
-        "rsi14": 30.42,
-        "volumeRatio20": 0.94,
-        "cmf20": 0.244,
-        "obv20Scaled": -0.444,
-        "closeLocation": 0.5,
-        "averageTurnover20Inr": 653318466.74,
-        "return20dPct": -3.49,
-        "return60dPct": 9.92,
-        "return120dPct": -3.25,
-        "distance52wHighPct": -10.34,
-        "ma50SlopeSessionPct": 0.2032,
+        "sma20": 2024.91,
+        "sma50": 1926.53,
+        "sma200": 1870.47,
+        "rsi14": 40.35,
+        "volumeRatio20": 0.86,
+        "cmf20": 0.262,
+        "obv20Scaled": -0.377,
+        "closeLocation": 0.856,
+        "averageTurnover20Inr": 674923958.01,
+        "return20dPct": 1.11,
+        "return60dPct": 16.33,
+        "return120dPct": 0.52,
+        "distance52wHighPct": -6.15,
+        "ma50SlopeSessionPct": 0.2735,
         "prior20High": 2135.0,
         "prior55High": 2135.0,
         "prior55Low": 1622.8,
         "breakoutCountLast15": 1,
-        "longAverageSlope20dPct": 1.126
+        "longAverageSlope20dPct": 1.13
       },
-      "trend": "Mixed",
+      "trend": "Above 50/200 DMA",
       "signals": [],
       "signalCount": 0,
       "dataQuality": {
@@ -1062,14 +1062,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 1979.0,
-          "high": 2014.0,
-          "low": 1968.0,
-          "close": 1993.2,
-          "volume": 192019
-        },
         {
           "date": "2026-07-10",
           "open": 2009.9,
@@ -2021,6 +2013,14 @@
           "low": 1891.5,
           "close": 1914.2,
           "volume": 296711
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1929.0,
+          "high": 2016.4,
+          "low": 1927.6,
+          "close": 2003.6,
+          "volume": 281484
         }
       ]
     },
@@ -2029,33 +2029,33 @@
       "name": "Max Healthcare",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 1102.1,
-      "lastVolume": 2825076,
+      "lastClose": 1115.8,
+      "lastVolume": 1129401,
       "indicators": {
-        "sma20": 1100.07,
-        "sma50": 1007.22,
-        "sma200": 1015.96,
-        "rsi14": 56.09,
-        "volumeRatio20": 1.58,
-        "cmf20": 0.241,
-        "obv20Scaled": 0.132,
-        "closeLocation": 0.408,
-        "averageTurnover20Inr": 1987643616.63,
-        "return20dPct": 6.5,
-        "return60dPct": 17.13,
-        "return120dPct": 1.59,
-        "distance52wHighPct": -5.63,
-        "ma50SlopeSessionPct": 0.5111,
+        "sma20": 1103.45,
+        "sma50": 1012.93,
+        "sma200": 1016.33,
+        "rsi14": 64.09,
+        "volumeRatio20": 0.63,
+        "cmf20": 0.239,
+        "obv20Scaled": 0.13,
+        "closeLocation": 0.981,
+        "averageTurnover20Inr": 1989549782.42,
+        "return20dPct": 6.47,
+        "return60dPct": 21.68,
+        "return120dPct": 1.32,
+        "distance52wHighPct": -4.46,
+        "ma50SlopeSessionPct": 0.5675,
         "prior20High": 1142.9,
         "prior55High": 1142.9,
         "prior55Low": 797.0,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": 0.322
+        "longAverageSlope20dPct": 0.339
       },
       "trend": "Above 20/50/200 DMA",
       "signals": [],
@@ -2068,14 +2068,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 1083.3,
-          "high": 1123.7,
-          "low": 1083.3,
-          "close": 1101.3,
-          "volume": 2525140
-        },
         {
           "date": "2026-07-10",
           "open": 1102.3,
@@ -3027,6 +3019,14 @@
           "low": 1090.2,
           "close": 1102.1,
           "volume": 2825076
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1102.1,
+          "high": 1116.4,
+          "low": 1085.2,
+          "close": 1115.8,
+          "volume": 1129401
         }
       ]
     },
@@ -3035,35 +3035,35 @@
       "name": "Apollo Hospitals",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 9373.5,
-      "lastVolume": 203297,
+      "lastClose": 9618.0,
+      "lastVolume": 187514,
       "indicators": {
-        "sma20": 9435.92,
-        "sma50": 8881.35,
-        "sma200": 8456.68,
-        "rsi14": 50.85,
-        "volumeRatio20": 0.65,
-        "cmf20": -0.015,
-        "obv20Scaled": 0.049,
-        "closeLocation": 0.0,
-        "averageTurnover20Inr": 2847911895.22,
-        "return20dPct": 2.89,
-        "return60dPct": 15.25,
-        "return120dPct": 7.08,
-        "distance52wHighPct": -3.56,
-        "ma50SlopeSessionPct": 0.3352,
+        "sma20": 9461.42,
+        "sma50": 8919.71,
+        "sma200": 8465.76,
+        "rsi14": 67.94,
+        "volumeRatio20": 0.62,
+        "cmf20": -0.0,
+        "obv20Scaled": 0.159,
+        "closeLocation": 1.0,
+        "averageTurnover20Inr": 2726694796.43,
+        "return20dPct": 5.6,
+        "return60dPct": 20.45,
+        "return120dPct": 8.73,
+        "distance52wHighPct": -1.05,
+        "ma50SlopeSessionPct": 0.4319,
         "prior20High": 9720.0,
         "prior55High": 9720.0,
         "prior55Low": 7465.0,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": 2.181
+        "longAverageSlope20dPct": 2.173
       },
-      "trend": "Above 50/200 DMA",
+      "trend": "Above 20/50/200 DMA",
       "signals": [],
       "signalCount": 0,
       "dataQuality": {
@@ -3074,14 +3074,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 8756.5,
-          "high": 8920.5,
-          "low": 8756.5,
-          "close": 8845.5,
-          "volume": 571832
-        },
         {
           "date": "2026-07-10",
           "open": 8849.0,
@@ -4033,6 +4025,14 @@
           "low": 9373.5,
           "close": 9373.5,
           "volume": 203297
+        },
+        {
+          "date": "2026-12-31",
+          "open": 9443.0,
+          "high": 9618.0,
+          "low": 9434.5,
+          "close": 9618.0,
+          "volume": 187514
         }
       ]
     },
@@ -4041,33 +4041,33 @@
       "name": "Rainbow Children's Medicare",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 1300.1,
-      "lastVolume": 214618,
+      "lastClose": 1305.4,
+      "lastVolume": 154483,
       "indicators": {
-        "sma20": 1320.13,
-        "sma50": 1274.66,
-        "sma200": 1339.28,
-        "rsi14": 40.91,
-        "volumeRatio20": 1.15,
-        "cmf20": -0.025,
-        "obv20Scaled": 0.002,
-        "closeLocation": 0.434,
-        "averageTurnover20Inr": 251396515.4,
-        "return20dPct": 3.98,
-        "return60dPct": 1.59,
-        "return120dPct": -9.15,
-        "distance52wHighPct": -19.25,
-        "ma50SlopeSessionPct": 0.0804,
+        "sma20": 1321.8,
+        "sma50": 1276.05,
+        "sma200": 1339.89,
+        "rsi14": 44.07,
+        "volumeRatio20": 0.81,
+        "cmf20": -0.016,
+        "obv20Scaled": 0.02,
+        "closeLocation": 0.807,
+        "averageTurnover20Inr": 256027162.44,
+        "return20dPct": 2.61,
+        "return60dPct": 2.84,
+        "return120dPct": -11.89,
+        "distance52wHighPct": -18.92,
+        "ma50SlopeSessionPct": 0.1089,
         "prior20High": 1379.8,
         "prior55High": 1379.8,
         "prior55Low": 1151.9,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": 0.898
+        "longAverageSlope20dPct": 0.897
       },
       "trend": "Mixed",
       "signals": [],
@@ -4080,14 +4080,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 1439.9,
-          "high": 1511.7,
-          "low": 1426.7,
-          "close": 1481.5,
-          "volume": 202371
-        },
         {
           "date": "2026-07-10",
           "open": 1489.9,
@@ -5039,6 +5031,14 @@
           "low": 1280.2,
           "close": 1300.1,
           "volume": 214618
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1294.8,
+          "high": 1311.0,
+          "low": 1282.0,
+          "close": 1305.4,
+          "volume": 154483
         }
       ]
     },
@@ -5047,33 +5047,33 @@
       "name": "Global Health / Medanta",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 1596.2,
-      "lastVolume": 878203,
+      "lastClose": 1600.4,
+      "lastVolume": 314781,
       "indicators": {
-        "sma20": 1531.35,
-        "sma50": 1438.45,
-        "sma200": 1316.86,
-        "rsi14": 62.16,
-        "volumeRatio20": 2.43,
-        "cmf20": 0.103,
-        "obv20Scaled": 0.044,
-        "closeLocation": 0.258,
-        "averageTurnover20Inr": 609599684.35,
-        "return20dPct": 10.73,
-        "return60dPct": 17.6,
-        "return120dPct": 22.31,
-        "distance52wHighPct": -1.47,
-        "ma50SlopeSessionPct": 0.4977,
-        "prior20High": 1620.0,
-        "prior55High": 1620.0,
+        "sma20": 1539.1,
+        "sma50": 1445.69,
+        "sma200": 1319.33,
+        "rsi14": 65.75,
+        "volumeRatio20": 0.79,
+        "cmf20": 0.083,
+        "obv20Scaled": 0.039,
+        "closeLocation": 0.494,
+        "averageTurnover20Inr": 611415664.54,
+        "return20dPct": 10.72,
+        "return60dPct": 20.1,
+        "return120dPct": 18.7,
+        "distance52wHighPct": -2.73,
+        "ma50SlopeSessionPct": 0.5037,
+        "prior20High": 1645.4,
+        "prior55High": 1645.4,
         "prior55Low": 1165.0,
         "breakoutCountLast15": 1,
-        "longAverageSlope20dPct": 3.056
+        "longAverageSlope20dPct": 3.135
       },
       "trend": "Above 20/50/200 DMA",
       "signals": [],
@@ -5086,14 +5086,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 1323.0,
-          "high": 1356.0,
-          "low": 1316.3,
-          "close": 1348.3,
-          "volume": 226425
-        },
         {
           "date": "2026-07-10",
           "open": 1348.1,
@@ -6045,6 +6037,14 @@
           "low": 1579.1,
           "close": 1596.2,
           "volume": 878203
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1597.0,
+          "high": 1618.7,
+          "low": 1582.5,
+          "close": 1600.4,
+          "volume": 314781
         }
       ]
     },
@@ -6053,48 +6053,37 @@
       "name": "Fortis Healthcare",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 908.55,
-      "lastVolume": 3612688,
+      "lastClose": 910.25,
+      "lastVolume": 477682,
       "indicators": {
-        "sma20": 886.2,
-        "sma50": 822.97,
-        "sma200": 885.82,
-        "rsi14": 59.51,
-        "volumeRatio20": 1.89,
-        "cmf20": 0.056,
-        "obv20Scaled": 0.425,
-        "closeLocation": 0.442,
-        "averageTurnover20Inr": 1820242353.4,
-        "return20dPct": 10.1,
-        "return60dPct": 15.74,
-        "return120dPct": -3.73,
-        "distance52wHighPct": -10.05,
-        "ma50SlopeSessionPct": 0.4199,
-        "prior20High": 931.95,
-        "prior55High": 931.95,
+        "sma20": 891.41,
+        "sma50": 826.41,
+        "sma200": 885.96,
+        "rsi14": 60.83,
+        "volumeRatio20": 0.23,
+        "cmf20": 0.086,
+        "obv20Scaled": 0.432,
+        "closeLocation": 1.0,
+        "averageTurnover20Inr": 1799875601.92,
+        "return20dPct": 12.93,
+        "return60dPct": 19.17,
+        "return120dPct": -4.33,
+        "distance52wHighPct": -9.89,
+        "ma50SlopeSessionPct": 0.4191,
+        "prior20High": 932.0,
+        "prior55High": 932.0,
         "prior55Low": 704.95,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": -0.338
+        "longAverageSlope20dPct": -0.274
       },
       "trend": "Above 20/50/200 DMA",
-      "signals": [
-        {
-          "id": "200d_reclaim_watch",
-          "priority": "watch",
-          "headline": "Possible longer-term upturn: 200-DMA reclaim",
-          "evidence": "Price recovered above 200-session average ₹885.82, with volume 1.89× normal.",
-          "confirmation": "Multiple closes above 200-DMA, rising 50-DMA and positive sector leadership.",
-          "invalidation": "Close drops below 200-DMA or fundamentals remain impaired.",
-          "horizon": "long_term",
-          "type": "mechanical_price_volume_observation_not_a_trade_signal"
-        }
-      ],
-      "signalCount": 1,
+      "signals": [],
+      "signalCount": 0,
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
@@ -6103,14 +6092,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 944.25,
-          "high": 964.0,
-          "low": 944.25,
-          "close": 951.45,
-          "volume": 1998003
-        },
         {
           "date": "2026-07-10",
           "open": 959.0,
@@ -7062,6 +7043,14 @@
           "low": 890.0,
           "close": 908.55,
           "volume": 3612688
+        },
+        {
+          "date": "2026-12-31",
+          "open": 904.0,
+          "high": 910.25,
+          "low": 890.35,
+          "close": 910.25,
+          "volume": 477682
         }
       ]
     },
@@ -7070,33 +7059,33 @@
       "name": "Jupiter Life Line Hospitals",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
       "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
       "sourceUrl": "https://tejhq.dev/docs",
       "observations": 380,
-      "lastClose": 307.55,
-      "lastVolume": 78478,
+      "lastClose": 314.5,
+      "lastVolume": 39772,
       "indicators": {
-        "sma20": 312.09,
-        "sma50": 294.24,
-        "sma200": 764.05,
-        "rsi14": 45.65,
-        "volumeRatio20": 0.37,
-        "cmf20": -0.203,
-        "obv20Scaled": -0.122,
-        "closeLocation": 0.364,
-        "averageTurnover20Inr": 58468596.68,
-        "return20dPct": -8.81,
-        "return60dPct": 18.36,
-        "return120dPct": -78.69,
-        "distance52wHighPct": -80.75,
-        "ma50SlopeSessionPct": 0.4129,
-        "prior20High": 340.0,
+        "sma20": 311.61,
+        "sma50": 295.65,
+        "sma200": 759.3,
+        "rsi14": 52.66,
+        "volumeRatio20": 0.21,
+        "cmf20": -0.147,
+        "obv20Scaled": -0.03,
+        "closeLocation": 0.849,
+        "averageTurnover20Inr": 53175967.24,
+        "return20dPct": -2.95,
+        "return60dPct": 23.87,
+        "return120dPct": -78.52,
+        "distance52wHighPct": -80.32,
+        "ma50SlopeSessionPct": 0.4799,
+        "prior20High": 337.0,
         "prior55High": 357.6,
         "prior55Low": 233.4,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": -11.026
+        "longAverageSlope20dPct": -11.101
       },
       "trend": "Mixed",
       "signals": [],
@@ -7109,14 +7098,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-09",
-          "open": 1440.0,
-          "high": 1478.9,
-          "low": 1432.3,
-          "close": 1464.1,
-          "volume": 32725
-        },
         {
           "date": "2026-07-10",
           "open": 1478.0,
@@ -8068,6 +8049,14 @@
           "low": 303.55,
           "close": 307.55,
           "volume": 78478
+        },
+        {
+          "date": "2026-12-31",
+          "open": 306.25,
+          "high": 316.0,
+          "low": 306.05,
+          "close": 314.5,
+          "volume": 39772
         }
       ]
     },
@@ -8076,69 +8065,45 @@
       "name": "Krishna Institute of Medical Sciences",
       "sector": "Hospitals",
       "primaryResearch": false,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
-      "source": "Yahoo Finance chart (unofficial market-data mirror)",
-      "sourceUrl": "https://finance.yahoo.com/quote/KIMS.NS/history/",
-      "observations": 371,
-      "lastClose": 752.95,
-      "lastVolume": 1771286,
+      "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
+      "sourceUrl": "https://tejhq.dev/docs",
+      "observations": 380,
+      "lastClose": 792.1,
+      "lastVolume": 489904,
       "indicators": {
-        "sma20": 761.83,
-        "sma50": 742.16,
-        "sma200": 746.02,
-        "rsi14": 43.28,
-        "volumeRatio20": 7.68,
-        "cmf20": -0.194,
-        "obv20Scaled": -0.144,
-        "closeLocation": 0.181,
-        "averageTurnover20Inr": 232214517.97,
-        "return20dPct": -3.41,
-        "return60dPct": -2.2,
-        "return120dPct": -8.65,
-        "distance52wHighPct": -12.24,
-        "ma50SlopeSessionPct": 0.162,
+        "sma20": 762.05,
+        "sma50": 747.04,
+        "sma200": 747.0,
+        "rsi14": 63.88,
+        "volumeRatio20": 1.53,
+        "cmf20": -0.12,
+        "obv20Scaled": 0.039,
+        "closeLocation": 0.783,
+        "averageTurnover20Inr": 259338398.38,
+        "return20dPct": 2.32,
+        "return60dPct": 12.28,
+        "return120dPct": -2.66,
+        "distance52wHighPct": -7.68,
+        "ma50SlopeSessionPct": 0.3051,
         "prior20High": 803.0,
         "prior55High": 807.85,
         "prior55Low": 655.05,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": 0.937
+        "longAverageSlope20dPct": 0.766
       },
-      "trend": "Above 50/200 DMA",
+      "trend": "Above 20/50/200 DMA",
       "signals": [],
       "signalCount": 0,
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 2,
+        "tradingSessionsSinceLastBar": 1,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-07",
-          "open": 824.25,
-          "high": 828.1,
-          "low": 801.25,
-          "close": 805.65,
-          "volume": 646136
-        },
-        {
-          "date": "2026-07-08",
-          "open": 800.0,
-          "high": 822.0,
-          "low": 790.0,
-          "close": 805.95,
-          "volume": 665620
-        },
-        {
-          "date": "2026-07-09",
-          "open": 805.0,
-          "high": 831.0,
-          "low": 801.75,
-          "close": 813.75,
-          "volume": 536192
-        },
         {
           "date": "2026-07-10",
           "open": 816.05,
@@ -8804,6 +8769,14 @@
           "volume": 674253
         },
         {
+          "date": "2026-11-08",
+          "open": 723.0,
+          "high": 739.0,
+          "low": 720.8,
+          "close": 734.7,
+          "volume": 39668
+        },
+        {
           "date": "2026-11-09",
           "open": 734.9,
           "high": 735.45,
@@ -9074,6 +9047,22 @@
           "low": 749.95,
           "close": 752.95,
           "volume": 1771286
+        },
+        {
+          "date": "2026-12-30",
+          "open": 754.0,
+          "high": 782.6,
+          "low": 750.0,
+          "close": 770.05,
+          "volume": 532880
+        },
+        {
+          "date": "2026-12-31",
+          "open": 770.85,
+          "high": 800.0,
+          "low": 763.55,
+          "close": 792.1,
+          "volume": 489904
         }
       ]
     },
@@ -9082,83 +9071,59 @@
       "name": "Balkrishna Industries",
       "sector": "Tyres",
       "primaryResearch": false,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-31",
       "dataStatus": "ready",
-      "source": "Yahoo Finance chart (unofficial market-data mirror)",
-      "sourceUrl": "https://finance.yahoo.com/quote/BALKRISIND.NS/history/",
-      "observations": 371,
-      "lastClose": 2262.0,
-      "lastVolume": 48262,
+      "source": "TejHQ public NSE bhavcopy-derived OHLCV (verify exchange; keyless third-party API)",
+      "sourceUrl": "https://tejhq.dev/docs",
+      "observations": 380,
+      "lastClose": 2224.0,
+      "lastVolume": 37646,
       "indicators": {
-        "sma20": 2344.73,
-        "sma50": 2276.94,
-        "sma200": 2224.68,
-        "rsi14": 40.38,
-        "volumeRatio20": 0.36,
-        "cmf20": -0.077,
-        "obv20Scaled": -0.238,
-        "closeLocation": 0.382,
-        "averageTurnover20Inr": 285767563.0,
-        "return20dPct": -6.69,
-        "return60dPct": 6.39,
-        "return120dPct": 2.32,
-        "distance52wHighPct": -18.49,
-        "ma50SlopeSessionPct": 0.2301,
-        "prior20High": 2458.4,
+        "sma20": 2330.09,
+        "sma50": 2290.13,
+        "sma200": 2225.19,
+        "rsi14": 39.78,
+        "volumeRatio20": 0.32,
+        "cmf20": -0.054,
+        "obv20Scaled": -0.192,
+        "closeLocation": 0.558,
+        "averageTurnover20Inr": 261826339.82,
+        "return20dPct": -4.46,
+        "return60dPct": 7.62,
+        "return120dPct": 1.01,
+        "distance52wHighPct": -19.86,
+        "ma50SlopeSessionPct": 0.1336,
+        "prior20High": 2453.0,
         "prior55High": 2458.4,
         "prior55Low": 1964.7,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": -0.841
+        "longAverageSlope20dPct": -0.61
       },
-      "trend": "Mixed",
+      "trend": "Below 50/200 DMA",
       "signals": [],
       "signalCount": 0,
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 2,
+        "tradingSessionsSinceLastBar": 1,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
         {
-          "date": "2026-07-07",
-          "open": 2204.0,
-          "high": 2276.0,
-          "low": 2204.0,
-          "close": 2255.0,
-          "volume": 126415
-        },
-        {
-          "date": "2026-07-08",
-          "open": 2235.0,
-          "high": 2275.0,
-          "low": 2157.1001,
-          "close": 2167.3,
-          "volume": 376475
-        },
-        {
-          "date": "2026-07-09",
-          "open": 2184.8999,
-          "high": 2218.3,
-          "low": 2152.3,
-          "close": 2201.8,
-          "volume": 246999
-        },
-        {
           "date": "2026-07-10",
           "open": 2220.0,
           "high": 2275.0,
           "low": 2220.0,
-          "close": 2252.8999,
+          "close": 2252.9,
           "volume": 205849
         },
         {
           "date": "2026-07-13",
-          "open": 2221.1001,
-          "high": 2256.8999,
+          "open": 2221.1,
+          "high": 2256.9,
           "low": 2191.0,
-          "close": 2216.1001,
+          "close": 2216.1,
           "volume": 159719
         },
         {
@@ -9174,12 +9139,12 @@
           "open": 2169.0,
           "high": 2189.8,
           "low": 2122.2,
-          "close": 2130.8999,
+          "close": 2130.9,
           "volume": 99364
         },
         {
           "date": "2026-07-16",
-          "open": 2144.8999,
+          "open": 2144.9,
           "high": 2166.0,
           "low": 2125.2,
           "close": 2145.0,
@@ -9187,8 +9152,8 @@
         },
         {
           "date": "2026-07-17",
-          "open": 2154.8999,
-          "high": 2154.8999,
+          "open": 2154.9,
+          "high": 2154.9,
           "low": 2058.0,
           "close": 2065.3,
           "volume": 314551
@@ -9196,7 +9161,7 @@
         {
           "date": "2026-07-20",
           "open": 2079.0,
-          "high": 2081.1001,
+          "high": 2081.1,
           "low": 2047.1,
           "close": 2055.2,
           "volume": 187139
@@ -9212,7 +9177,7 @@
         {
           "date": "2026-07-22",
           "open": 2040.0,
-          "high": 2054.1001,
+          "high": 2054.1,
           "low": 1992.0,
           "close": 2014.7,
           "volume": 260388
@@ -9252,17 +9217,17 @@
         {
           "date": "2026-07-29",
           "open": 2023.0,
-          "high": 2090.1001,
+          "high": 2090.1,
           "low": 2023.0,
           "close": 2081.7,
           "volume": 143039
         },
         {
           "date": "2026-07-30",
-          "open": 2220.8999,
+          "open": 2220.9,
           "high": 2336.0,
           "low": 2208.0,
-          "close": 2306.8999,
+          "close": 2306.9,
           "volume": 4223176
         },
         {
@@ -9276,8 +9241,8 @@
         {
           "date": "2026-08-03",
           "open": 2478.5,
-          "high": 2521.8999,
-          "low": 2442.1001,
+          "high": 2521.9,
+          "low": 2442.1,
           "close": 2492.2,
           "volume": 541456
         },
@@ -9285,8 +9250,8 @@
           "date": "2026-08-04",
           "open": 2479.7,
           "high": 2530.0,
-          "low": 2412.3999,
-          "close": 2491.8999,
+          "low": 2412.4,
+          "close": 2491.9,
           "volume": 275218
         },
         {
@@ -9294,7 +9259,7 @@
           "open": 2469.8,
           "high": 2558.0,
           "low": 2420.0,
-          "close": 2501.6001,
+          "close": 2501.6,
           "volume": 169031
         },
         {
@@ -9317,8 +9282,8 @@
           "date": "2026-08-10",
           "open": 2482.0,
           "high": 2547.0,
-          "low": 2475.1001,
-          "close": 2524.6001,
+          "low": 2475.1,
+          "close": 2524.6,
           "volume": 441369
         },
         {
@@ -9326,7 +9291,7 @@
           "open": 2535.8,
           "high": 2554.5,
           "low": 2475.0,
-          "close": 2498.8999,
+          "close": 2498.9,
           "volume": 82830
         },
         {
@@ -9334,7 +9299,7 @@
           "open": 2498.0,
           "high": 2525.0,
           "low": 2475.0,
-          "close": 2496.8999,
+          "close": 2496.9,
           "volume": 156973
         },
         {
@@ -9349,13 +9314,13 @@
           "date": "2026-08-14",
           "open": 2410.0,
           "high": 2423.2,
-          "low": 2350.1001,
-          "close": 2363.6001,
+          "low": 2350.1,
+          "close": 2363.6,
           "volume": 359889
         },
         {
           "date": "2026-08-17",
-          "open": 2389.8999,
+          "open": 2389.9,
           "high": 2421.2,
           "low": 2365.5,
           "close": 2407.2,
@@ -9374,21 +9339,21 @@
           "open": 2380.0,
           "high": 2389.5,
           "low": 2347.2,
-          "close": 2366.3999,
+          "close": 2366.4,
           "volume": 96953
         },
         {
           "date": "2026-08-20",
           "open": 2366.5,
-          "high": 2393.3999,
-          "low": 2345.8999,
+          "high": 2393.4,
+          "low": 2345.9,
           "close": 2378.0,
           "volume": 105038
         },
         {
           "date": "2026-08-21",
           "open": 2379.0,
-          "high": 2379.1001,
+          "high": 2379.1,
           "low": 2342.0,
           "close": 2350.8,
           "volume": 82873
@@ -9396,15 +9361,15 @@
         {
           "date": "2026-08-24",
           "open": 2352.5,
-          "high": 2394.6001,
-          "low": 2331.1001,
-          "close": 2358.3999,
+          "high": 2394.6,
+          "low": 2331.1,
+          "close": 2358.4,
           "volume": 124133
         },
         {
           "date": "2026-08-25",
-          "open": 2379.3999,
-          "high": 2379.3999,
+          "open": 2379.4,
+          "high": 2379.4,
           "low": 2311.0,
           "close": 2366.3,
           "volume": 237695
@@ -9414,36 +9379,36 @@
           "open": 2378.7,
           "high": 2394.2,
           "low": 2315.2,
-          "close": 2328.6001,
+          "close": 2328.6,
           "volume": 200421
         },
         {
           "date": "2026-08-27",
           "open": 2340.2,
           "high": 2393.0,
-          "low": 2330.1001,
-          "close": 2352.1001,
+          "low": 2330.1,
+          "close": 2352.1,
           "volume": 490664
         },
         {
           "date": "2026-08-28",
           "open": 2358.0,
-          "high": 2360.8999,
+          "high": 2360.9,
           "low": 2326.5,
-          "close": 2340.1001,
+          "close": 2340.1,
           "volume": 755064
         },
         {
           "date": "2026-08-31",
           "open": 2320.0,
           "high": 2371.0,
-          "low": 2241.1001,
+          "low": 2241.1,
           "close": 2279.2,
           "volume": 9682350
         },
         {
           "date": "2026-09-01",
-          "open": 2300.8999,
+          "open": 2300.9,
           "high": 2352.0,
           "low": 2295.0,
           "close": 2331.8,
@@ -9454,12 +9419,12 @@
           "open": 2310.2,
           "high": 2338.5,
           "low": 2273.0,
-          "close": 2329.1001,
+          "close": 2329.1,
           "volume": 343301
         },
         {
           "date": "2026-09-03",
-          "open": 2333.6001,
+          "open": 2333.6,
           "high": 2385.0,
           "low": 2305.2,
           "close": 2327.3,
@@ -9470,20 +9435,20 @@
           "open": 2330.0,
           "high": 2346.3,
           "low": 2264.0,
-          "close": 2284.6001,
+          "close": 2284.6,
           "volume": 324489
         },
         {
           "date": "2026-09-07",
           "open": 2273.0,
           "high": 2295.0,
-          "low": 2242.6001,
-          "close": 2287.1001,
+          "low": 2242.6,
+          "close": 2287.1,
           "volume": 364047
         },
         {
           "date": "2026-09-08",
-          "open": 2279.3999,
+          "open": 2279.4,
           "high": 2305.5,
           "low": 2237.2,
           "close": 2258.0,
@@ -9494,7 +9459,7 @@
           "open": 2220.0,
           "high": 2248.5,
           "low": 2191.3,
-          "close": 2208.6001,
+          "close": 2208.6,
           "volume": 491646
         },
         {
@@ -9508,16 +9473,16 @@
         {
           "date": "2026-09-11",
           "open": 2180.2,
-          "high": 2190.1001,
-          "low": 2156.3999,
-          "close": 2164.6001,
+          "high": 2190.1,
+          "low": 2156.4,
+          "close": 2164.6,
           "volume": 177906
         },
         {
           "date": "2026-09-15",
-          "open": 2164.6001,
+          "open": 2164.6,
           "high": 2176.3,
-          "low": 2117.1001,
+          "low": 2117.1,
           "close": 2129.0,
           "volume": 166038
         },
@@ -9525,13 +9490,13 @@
           "date": "2026-09-16",
           "open": 2124.5,
           "high": 2140.0,
-          "low": 2100.1001,
-          "close": 2124.8999,
+          "low": 2100.1,
+          "close": 2124.9,
           "volume": 151993
         },
         {
           "date": "2026-09-17",
-          "open": 2124.8999,
+          "open": 2124.9,
           "high": 2180.0,
           "low": 2120.0,
           "close": 2170.8,
@@ -9558,22 +9523,22 @@
           "open": 2224.0,
           "high": 2231.0,
           "low": 2202.3,
-          "close": 2216.8999,
+          "close": 2216.9,
           "volume": 103064
         },
         {
           "date": "2026-09-23",
           "open": 2205.0,
-          "high": 2225.8999,
+          "high": 2225.9,
           "low": 2190.0,
-          "close": 2199.6001,
+          "close": 2199.6,
           "volume": 93043
         },
         {
           "date": "2026-09-24",
           "open": 2185.0,
           "high": 2201.7,
-          "low": 2161.1001,
+          "low": 2161.1,
           "close": 2167.8,
           "volume": 49847
         },
@@ -9588,7 +9553,7 @@
         {
           "date": "2026-09-28",
           "open": 2177.0,
-          "high": 2178.6001,
+          "high": 2178.6,
           "low": 2148.0,
           "close": 2153.8,
           "volume": 74316
@@ -9603,7 +9568,7 @@
         },
         {
           "date": "2026-09-30",
-          "open": 2121.6001,
+          "open": 2121.6,
           "high": 2155.0,
           "low": 2105.7,
           "close": 2117.0,
@@ -9613,23 +9578,23 @@
           "date": "2026-10-01",
           "open": 2101.0,
           "high": 2108.0,
-          "low": 2048.8999,
+          "low": 2048.9,
           "close": 2083.5,
           "volume": 326468
         },
         {
           "date": "2026-10-05",
           "open": 2083.5,
-          "high": 2097.8999,
+          "high": 2097.9,
           "low": 2059.0,
           "close": 2066.5,
           "volume": 95715
         },
         {
           "date": "2026-10-06",
-          "open": 2069.8999,
-          "high": 2103.8999,
-          "low": 2050.6001,
+          "open": 2069.9,
+          "high": 2103.9,
+          "low": 2050.6,
           "close": 2082.7,
           "volume": 122686
         },
@@ -9692,7 +9657,7 @@
         {
           "date": "2026-10-16",
           "open": 2044.5,
-          "high": 2074.1001,
+          "high": 2074.1,
           "low": 2030.1,
           "close": 2052.8,
           "volume": 98502
@@ -9700,7 +9665,7 @@
         {
           "date": "2026-10-19",
           "open": 2067.5,
-          "high": 2080.1001,
+          "high": 2080.1,
           "low": 2033.0,
           "close": 2071.2,
           "volume": 187143
@@ -9716,7 +9681,7 @@
         {
           "date": "2026-10-22",
           "open": 2039.6,
-          "high": 2130.8999,
+          "high": 2130.9,
           "low": 2010.1,
           "close": 2110.2,
           "volume": 741971
@@ -9733,8 +9698,8 @@
           "date": "2026-10-26",
           "open": 2114.8,
           "high": 2129.0,
-          "low": 2082.3999,
-          "close": 2109.3999,
+          "low": 2082.4,
+          "close": 2109.4,
           "volume": 122109
         },
         {
@@ -9750,30 +9715,30 @@
           "open": 2130.0,
           "high": 2138.5,
           "low": 2093.0,
-          "close": 2101.6001,
+          "close": 2101.6,
           "volume": 121362
         },
         {
           "date": "2026-10-29",
           "open": 2110.0,
           "high": 2110.0,
-          "low": 2071.6001,
+          "low": 2071.6,
           "close": 2099.3,
           "volume": 89647
         },
         {
           "date": "2026-10-30",
-          "open": 2099.1001,
-          "high": 2099.1001,
+          "open": 2099.1,
+          "high": 2099.1,
           "low": 2065.5,
-          "close": 2072.6001,
+          "close": 2072.6,
           "volume": 71665
         },
         {
           "date": "2026-11-02",
           "open": 2074.0,
           "high": 2136.8,
-          "low": 2072.6001,
+          "low": 2072.6,
           "close": 2119.8,
           "volume": 81957
         },
@@ -9797,30 +9762,38 @@
           "date": "2026-11-05",
           "open": 2294.0,
           "high": 2424.0,
-          "low": 2266.3999,
-          "close": 2401.8999,
+          "low": 2266.4,
+          "close": 2401.9,
           "volume": 1082070
         },
         {
           "date": "2026-11-06",
           "open": 2400.0,
-          "high": 2416.6001,
+          "high": 2416.6,
           "low": 2342.7,
           "close": 2410.0,
           "volume": 174581
         },
         {
+          "date": "2026-11-08",
+          "open": 2422.0,
+          "high": 2435.5,
+          "low": 2365.0,
+          "close": 2386.6,
+          "volume": 19103
+        },
+        {
           "date": "2026-11-09",
-          "open": 2362.6001,
+          "open": 2362.6,
           "high": 2386.2,
-          "low": 2321.1001,
-          "close": 2343.6001,
+          "low": 2321.1,
+          "close": 2343.6,
           "volume": 190037
         },
         {
           "date": "2026-11-11",
           "open": 2348.7,
-          "high": 2368.8999,
+          "high": 2368.9,
           "low": 2291.5,
           "close": 2304.8,
           "volume": 239059
@@ -9838,13 +9811,13 @@
           "open": 2296.7,
           "high": 2302.3,
           "low": 2251.2,
-          "close": 2271.3999,
+          "close": 2271.4,
           "volume": 116058
         },
         {
           "date": "2026-11-16",
           "open": 2265.0,
-          "high": 2346.8999,
+          "high": 2346.9,
           "low": 2260.7,
           "close": 2288.2,
           "volume": 123447
@@ -9852,9 +9825,9 @@
         {
           "date": "2026-11-17",
           "open": 2300.0,
-          "high": 2350.1001,
+          "high": 2350.1,
           "low": 2290.0,
-          "close": 2326.3999,
+          "close": 2326.4,
           "volume": 125933
         },
         {
@@ -9862,7 +9835,7 @@
           "open": 2329.0,
           "high": 2329.0,
           "low": 2278.7,
-          "close": 2286.3999,
+          "close": 2286.4,
           "volume": 65263
         },
         {
@@ -9875,9 +9848,9 @@
         },
         {
           "date": "2026-11-20",
-          "open": 2298.1001,
+          "open": 2298.1,
           "high": 2369.0,
-          "low": 2296.1001,
+          "low": 2296.1,
           "close": 2363.8,
           "volume": 71743
         },
@@ -9892,7 +9865,7 @@
         {
           "date": "2026-11-25",
           "open": 2350.0,
-          "high": 2388.1001,
+          "high": 2388.1,
           "low": 2335.3,
           "close": 2357.0,
           "volume": 92676
@@ -9900,14 +9873,14 @@
         {
           "date": "2026-11-26",
           "open": 2360.0,
-          "high": 2372.8999,
+          "high": 2372.9,
           "low": 2317.0,
           "close": 2327.8,
           "volume": 131990
         },
         {
           "date": "2026-11-27",
-          "open": 2328.1001,
+          "open": 2328.1,
           "high": 2375.0,
           "low": 2327.8,
           "close": 2360.5,
@@ -9915,17 +9888,17 @@
         },
         {
           "date": "2026-11-30",
-          "open": 2368.8999,
+          "open": 2368.9,
           "high": 2438.2,
           "low": 2349.0,
-          "close": 2424.1001,
+          "close": 2424.1,
           "volume": 302790
         },
         {
           "date": "2026-12-01",
           "open": 2442.8,
-          "high": 2458.3999,
-          "low": 2380.3999,
+          "high": 2458.4,
+          "low": 2380.4,
           "close": 2414.5,
           "volume": 186481
         },
@@ -9933,13 +9906,13 @@
           "date": "2026-12-02",
           "open": 2402.5,
           "high": 2402.5,
-          "low": 2319.1001,
+          "low": 2319.1,
           "close": 2327.8,
           "volume": 125107
         },
         {
           "date": "2026-12-03",
-          "open": 2332.1001,
+          "open": 2332.1,
           "high": 2337.0,
           "low": 2285.5,
           "close": 2314.3,
@@ -9947,7 +9920,7 @@
         },
         {
           "date": "2026-12-04",
-          "open": 2314.6001,
+          "open": 2314.6,
           "high": 2371.3,
           "low": 2302.0,
           "close": 2356.7,
@@ -9957,8 +9930,8 @@
           "date": "2026-12-07",
           "open": 2345.5,
           "high": 2353.0,
-          "low": 2310.1001,
-          "close": 2321.6001,
+          "low": 2310.1,
+          "close": 2321.6,
           "volume": 101983
         },
         {
@@ -9966,7 +9939,7 @@
           "open": 2317.0,
           "high": 2359.0,
           "low": 2310.0,
-          "close": 2340.3999,
+          "close": 2340.4,
           "volume": 92389
         },
         {
@@ -9974,29 +9947,29 @@
           "open": 2354.0,
           "high": 2375.0,
           "low": 2323.2,
-          "close": 2334.6001,
+          "close": 2334.6,
           "volume": 161295
         },
         {
           "date": "2026-12-10",
           "open": 2330.0,
-          "high": 2342.8999,
-          "low": 2302.3999,
-          "close": 2308.6001,
+          "high": 2342.9,
+          "low": 2302.4,
+          "close": 2308.6,
           "volume": 65905
         },
         {
           "date": "2026-12-11",
           "open": 2300.0,
-          "high": 2364.6001,
-          "low": 2292.1001,
+          "high": 2364.6,
+          "low": 2292.1,
           "close": 2357.0,
           "volume": 120416
         },
         {
           "date": "2026-12-14",
           "open": 2380.0,
-          "high": 2428.6001,
+          "high": 2428.6,
           "low": 2360.2,
           "close": 2393.0,
           "volume": 163971
@@ -10005,29 +9978,29 @@
           "date": "2026-12-15",
           "open": 2450.0,
           "high": 2451.0,
-          "low": 2362.1001,
+          "low": 2362.1,
           "close": 2402.3,
           "volume": 154537
         },
         {
           "date": "2026-12-16",
           "open": 2402.3,
-          "high": 2423.1001,
+          "high": 2423.1,
           "low": 2382.0,
-          "close": 2396.6001,
+          "close": 2396.6,
           "volume": 121106
         },
         {
           "date": "2026-12-17",
-          "open": 2396.6001,
+          "open": 2396.6,
           "high": 2401.8,
           "low": 2341.3,
-          "close": 2369.3999,
+          "close": 2369.4,
           "volume": 127698
         },
         {
           "date": "2026-12-18",
-          "open": 2369.3999,
+          "open": 2369.4,
           "high": 2442.0,
           "low": 2360.0,
           "close": 2435.0,
@@ -10045,22 +10018,22 @@
           "date": "2026-12-22",
           "open": 2375.0,
           "high": 2375.0,
-          "low": 2300.3999,
-          "close": 2335.3999,
+          "low": 2300.4,
+          "close": 2335.4,
           "volume": 93263
         },
         {
           "date": "2026-12-23",
           "open": 2322.0,
-          "high": 2334.8999,
-          "low": 2304.8999,
-          "close": 2319.3999,
+          "high": 2334.9,
+          "low": 2304.9,
+          "close": 2319.4,
           "volume": 82873
         },
         {
           "date": "2026-12-24",
-          "open": 2319.3999,
-          "high": 2333.3999,
+          "open": 2319.4,
+          "high": 2333.4,
           "low": 2262.0,
           "close": 2267.3,
           "volume": 69381
@@ -10068,18 +10041,34 @@
         {
           "date": "2026-12-28",
           "open": 2274.3,
-          "high": 2283.3999,
+          "high": 2283.4,
           "low": 2225.0,
           "close": 2256.7,
           "volume": 76822
         },
         {
           "date": "2026-12-29",
-          "open": 2255.8999,
-          "high": 2293.6001,
+          "open": 2255.9,
+          "high": 2293.6,
           "low": 2242.5,
           "close": 2262.0,
           "volume": 48262
+        },
+        {
+          "date": "2026-12-30",
+          "open": 2270.0,
+          "high": 2302.7,
+          "low": 2215.2,
+          "close": 2225.4,
+          "volume": 80405
+        },
+        {
+          "date": "2026-12-31",
+          "open": 2229.8,
+          "high": 2254.5,
+          "low": 2185.5,
+          "close": 2224.0,
+          "volume": 37646
         }
       ]
     },
@@ -10122,7 +10111,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -11128,7 +11117,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -12100,33 +12089,33 @@
       "name": "CEAT",
       "sector": "Tyres",
       "primaryResearch": false,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "dataStatus": "ready",
       "source": "Yahoo Finance chart (unofficial market-data mirror)",
       "sourceUrl": "https://finance.yahoo.com/quote/CEATLTD.NS/history/",
-      "observations": 371,
-      "lastClose": 3430.3,
-      "lastVolume": 23935,
+      "observations": 372,
+      "lastClose": 3407.0,
+      "lastVolume": 32981,
       "indicators": {
-        "sma20": 3548.34,
-        "sma50": 3446.15,
-        "sma200": 3450.7,
-        "rsi14": 42.39,
-        "volumeRatio20": 0.35,
-        "cmf20": 0.085,
-        "obv20Scaled": 0.032,
-        "closeLocation": 0.184,
-        "averageTurnover20Inr": 236632750.26,
-        "return20dPct": -3.17,
-        "return60dPct": 5.87,
-        "return120dPct": -9.82,
-        "distance52wHighPct": -16.91,
-        "ma50SlopeSessionPct": 0.042,
+        "sma20": 3539.49,
+        "sma50": 3449.85,
+        "sma200": 3450.44,
+        "rsi14": 42.67,
+        "volumeRatio20": 0.5,
+        "cmf20": 0.051,
+        "obv20Scaled": -0.037,
+        "closeLocation": 0.143,
+        "averageTurnover20Inr": 231477918.01,
+        "return20dPct": -4.94,
+        "return60dPct": 4.37,
+        "return120dPct": -12.98,
+        "distance52wHighPct": -17.47,
+        "ma50SlopeSessionPct": 0.1073,
         "prior20High": 3765.0,
         "prior55High": 3765.0,
         "prior55Low": 3012.6,
         "breakoutCountLast15": 1,
-        "longAverageSlope20dPct": -0.68
+        "longAverageSlope20dPct": -0.645
       },
       "trend": "Below 50/200 DMA",
       "signals": [],
@@ -12139,14 +12128,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-07",
-          "open": 3810.0,
-          "high": 3968.2,
-          "low": 3805.1001,
-          "close": 3915.0,
-          "volume": 515408
-        },
         {
           "date": "2026-07-08",
           "open": 3875.0,
@@ -13098,6 +13079,14 @@
           "low": 3420.0,
           "close": 3430.3,
           "volume": 23935
+        },
+        {
+          "date": "2026-12-30",
+          "open": 3440.7,
+          "high": 3509.7,
+          "low": 3389.8,
+          "close": 3407.0,
+          "volume": 32981
         }
       ]
     },
@@ -13106,33 +13095,33 @@
       "name": "JK Tyre",
       "sector": "Tyres",
       "primaryResearch": false,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "dataStatus": "ready",
       "source": "Yahoo Finance chart (unofficial market-data mirror)",
       "sourceUrl": "https://finance.yahoo.com/quote/JKTYRE.NS/history/",
-      "observations": 371,
-      "lastClose": 333.75,
-      "lastVolume": 129878,
+      "observations": 372,
+      "lastClose": 332.5,
+      "lastVolume": 273968,
       "indicators": {
-        "sma20": 364.0,
-        "sma50": 351.28,
-        "sma200": 379.39,
-        "rsi14": 22.03,
-        "volumeRatio20": 0.28,
-        "cmf20": -0.0,
-        "obv20Scaled": 0.049,
-        "closeLocation": 0.136,
-        "averageTurnover20Inr": 159554478.91,
-        "return20dPct": -9.97,
-        "return60dPct": -0.31,
-        "return120dPct": -18.49,
-        "distance52wHighPct": -45.46,
-        "ma50SlopeSessionPct": -0.0148,
+        "sma20": 361.93,
+        "sma50": 351.18,
+        "sma200": 378.79,
+        "rsi14": 15.31,
+        "volumeRatio20": 0.63,
+        "cmf20": -0.049,
+        "obv20Scaled": -0.02,
+        "closeLocation": 0.175,
+        "averageTurnover20Inr": 157443345.09,
+        "return20dPct": -11.07,
+        "return60dPct": -4.18,
+        "return120dPct": -19.67,
+        "distance52wHighPct": -45.66,
+        "ma50SlopeSessionPct": -0.0302,
         "prior20High": 390.65,
         "prior55High": 390.65,
         "prior55Low": 296.75,
         "breakoutCountLast15": 1,
-        "longAverageSlope20dPct": -4.423
+        "longAverageSlope20dPct": -4.379
       },
       "trend": "Below 50/200 DMA",
       "signals": [],
@@ -13145,14 +13134,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-07",
-          "open": 411.5,
-          "high": 424.6,
-          "low": 411.0,
-          "close": 413.9,
-          "volume": 2105354
-        },
         {
           "date": "2026-07-08",
           "open": 407.75,
@@ -14104,6 +14085,14 @@
           "low": 333.0,
           "close": 333.75,
           "volume": 129878
+        },
+        {
+          "date": "2026-12-30",
+          "open": 334.15,
+          "high": 341.25,
+          "low": 330.65,
+          "close": 332.5,
+          "volume": 273968
         }
       ]
     },
@@ -14112,33 +14101,33 @@
       "name": "TVS Srichakra",
       "sector": "Tyres",
       "primaryResearch": false,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "dataStatus": "ready",
       "source": "Yahoo Finance chart (unofficial market-data mirror)",
       "sourceUrl": "https://finance.yahoo.com/quote/TVSSRICHAK.NS/history/",
-      "observations": 370,
-      "lastClose": 4185.1,
-      "lastVolume": 1253,
+      "observations": 371,
+      "lastClose": 4053.8,
+      "lastVolume": 5581,
       "indicators": {
-        "sma20": 4382.09,
-        "sma50": 4350.96,
-        "sma200": 4187.79,
-        "rsi14": 35.26,
-        "volumeRatio20": 0.26,
-        "cmf20": -0.145,
-        "obv20Scaled": -0.134,
-        "closeLocation": 0.135,
-        "averageTurnover20Inr": 19344427.46,
-        "return20dPct": -9.52,
-        "return60dPct": -5.63,
-        "return120dPct": -1.07,
-        "distance52wHighPct": -27.34,
-        "ma50SlopeSessionPct": -0.0707,
+        "sma20": 4353.8,
+        "sma50": 4346.84,
+        "sma200": 4189.55,
+        "rsi14": 30.65,
+        "volumeRatio20": 1.27,
+        "cmf20": -0.157,
+        "obv20Scaled": -0.152,
+        "closeLocation": 0.148,
+        "averageTurnover20Inr": 19290276.65,
+        "return20dPct": -12.25,
+        "return60dPct": -8.65,
+        "return120dPct": -3.69,
+        "distance52wHighPct": -29.62,
+        "ma50SlopeSessionPct": -0.0946,
         "prior20High": 4750.0,
         "prior55High": 4928.6,
         "prior55Low": 3980.0,
         "breakoutCountLast15": 0,
-        "longAverageSlope20dPct": 0.595
+        "longAverageSlope20dPct": 0.582
       },
       "trend": "Below 50/200 DMA",
       "signals": [],
@@ -14151,14 +14140,6 @@
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
       "recentBars": [
-        {
-          "date": "2026-07-07",
-          "open": 4261.0,
-          "high": 4261.0,
-          "low": 4166.0,
-          "close": 4209.1001,
-          "volume": 2974
-        },
         {
           "date": "2026-07-08",
           "open": 4212.7002,
@@ -15110,6 +15091,14 @@
           "low": 4173.0,
           "close": 4185.1001,
           "volume": 1253
+        },
+        {
+          "date": "2026-12-30",
+          "open": 4218.1001,
+          "high": 4219.0,
+          "low": 4025.0,
+          "close": 4053.8,
+          "volume": 5581
         }
       ]
     },
@@ -15152,7 +15141,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -16158,7 +16147,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -17164,7 +17153,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -18170,7 +18159,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -19176,7 +19165,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -20182,7 +20171,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
@@ -21188,7 +21177,7 @@
       "dataQuality": {
         "majorSplitInRecent60Sessions": false,
         "unusuallyLargePriceGapRecent30Sessions": false,
-        "tradingSessionsSinceLastBar": 1,
+        "tradingSessionsSinceLastBar": 2,
         "signalsWithheld": false,
         "warning": "Split-adjustment and exchange-verified delivery data not independently audited. Price-volume patterns are not investment instructions."
       },
