@@ -28,7 +28,8 @@ def period_articles(articles,end,days=14):
     return [a for a in articles if (t:=dtparse(a.get("published"))) and start<=t<=end]
 def calc(items):
     if not items:return {"items":0,"publishers":0,"positive":0,"negative":0,"neutral":0,
-                         "languageIndex":None,"label":"Insufficient observations","sourceConcentration":None}
+                         "languageIndex":None,"label":"Insufficient observations","sourceConcentration":None,
+                         "coverageSufficient":False}
     pub=collections.defaultdict(list);p=n=z=0
     for a in items:
         t=a.get("headlineTone","neutral")
