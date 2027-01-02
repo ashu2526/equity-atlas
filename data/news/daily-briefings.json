@@ -3,6 +3,270 @@
   "about": "Dated AI-reviewed market morning briefings. Every paragraph must be attributable to sources or identified as an interpretation; no fictional smart-money flow.",
   "briefs": [
     {
+      "id": "2027-01-02-am",
+      "asOf": "2027-01-02",
+      "createdAt": "2027-01-02T01:59:22Z",
+      "author": "ChatGPT scheduled research",
+      "reviewType": "daily_ai_morning_review",
+      "publicationStatus": "Published — partial verification; insufficient evidence",
+      "marketSession": "AM — Saturday; prior completed 1 Jan Indian session; 07:00 refresh unconfirmed",
+      "coverageWindow": {
+        "start": "2026-12-19",
+        "end": "2027-01-02"
+      },
+      "sourceArchiveAsOf": "2026-12-09T13:18:10.979237Z",
+      "headline": "China threatens auto-trade retaliation; IT loses relative edge as holiday liquidity limits confirmation",
+      "executiveSummary": "New China retaliation threat adds trade risk. Gross 1 Jan cash transactions corroborated by multiple secondary sources; weekly foreign net buying remains positive. Fresh 1 Jan sector bars show 18 of 19 sectors cooling, IT relative return turns negative; Fed contract unchanged. No fresh US holiday close. https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638 https://www.tradingview.com/news/cnbctv%3A6b924872f094b%3A0/ https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "regime": {
+        "label": "Insufficient evidence for structural regime; defensive relative leadership",
+        "change": "IT loses relative edge; one small/mid IT telecom sector turns positive acceleration; China trade risk added",
+        "confidence": "Moderate on reported cash and repository price observations; low on structural regime",
+        "marketConfirmation": "Nifty 25275.50, -0.14%; weekly smallcaps -2.1%",
+        "contradictions": "Weekly foreign net buying +6468.85 crore despite Friday selling; auto momentum improves",
+        "missingSignals": "Primary NSE current record, fresh country flows, credit spreads, issuer CDS, earnings and AI capex confirmation"
+      },
+      "keyNumbers": [
+        {
+          "name": "FII buy/sell/net",
+          "value": "1312.25 / 1995.90 / -683.65 INR crore",
+          "period": "1 Jan",
+          "dataClass": "Secondary corroborated provisional combined cash",
+          "source": "https://www.tradingview.com/news/cnbctv%3A6b924872f094b%3A0/"
+        },
+        {
+          "name": "DII buy/sell/net",
+          "value": "9280.52 / 10496.13 / -1215.61 INR crore",
+          "period": "1 Jan",
+          "dataClass": "Secondary corroborated provisional combined cash",
+          "source": "https://www.tradingview.com/news/cnbctv%3A6b924872f094b%3A0/"
+        },
+        {
+          "name": "FII weekly net",
+          "value": "+6468.85 INR crore",
+          "period": "week ending 1 Jan",
+          "dataClass": "Secondary reported cash",
+          "source": "https://www.financialexpress.com/market/fiis-diis-turn-net-sellers-on-first-trading-day-of-2027-offload-nearly-rs-1900-crore-4423959/"
+        },
+        {
+          "name": "NSDL all-sector net equity",
+          "value": "+22001 INR crore vs +72198 prior fortnight",
+          "period": "1–15 Dec",
+          "dataClass": "Secondary transcription of NSDL; primary table located, rows not extracted",
+          "source": "https://dalalos.in/fii-dii/fpi-sector-investment"
+        },
+        {
+          "name": "AMFI debt / silver ETF / gold ETF",
+          "value": "-28667 / +9278 / +9077 INR crore",
+          "period": "November",
+          "dataClass": "Primary fund subscriptions",
+          "source": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf"
+        },
+        {
+          "name": "CFTC palm oil net",
+          "value": "-1789 contracts (1220 long, 3009 short)",
+          "period": "28 Dec",
+          "dataClass": "Primary noncommercial futures positioning, unchanged from previous review",
+          "source": "https://www.cftc.gov/dea/futures/deacmesf.htm"
+        }
+      ],
+      "stories": [
+        {
+          "id": "2027-01-02-am-1",
+          "rank": 1,
+          "importance": "high",
+          "theme": "Trade",
+          "geography": "US/China",
+          "title": "China vows retaliation over US vehicle ban",
+          "whatHappened": "1 Jan China commerce ministry threatened countermeasures after US law signed 30 Dec; Reuters reports ban through at least 2042.",
+          "whyItMatters": [
+            "Export diversion could intensify competition in third markets.",
+            "Retaliation could disrupt component sourcing and US automaker margins."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Autos, components",
+          "proxies": "Tyres, batteries, logistics",
+          "whatCouldChange": "Official implementation and retaliation details",
+          "caution": "No enacted Chinese retaliation verified.",
+          "sources": [
+            "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+            "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+          ],
+          "evidenceType": "Public reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2027-01-02-am-2",
+          "rank": 2,
+          "importance": "high",
+          "theme": "Liquidity",
+          "geography": "India",
+          "title": "Gross cash transactions corroborated",
+          "whatHappened": "1 Jan FII buy/sell 1312.25/1995.90 and DII 9280.52/10496.13 crore, net -683.65/-1215.61.",
+          "whyItMatters": [
+            "Both groups supplied net selling pressure.",
+            "Weekly foreign buying contradicts sustained exit narrative."
+          ],
+          "smartMoney": "Secondary corroborated cash transactions; no sector attribution",
+          "direct": "Banks, brokers",
+          "proxies": "Exchanges, NBFCs",
+          "whatCouldChange": "Primary NSE reconciliation and next sessions",
+          "caution": "Secondary corroboration only; holiday turnover.",
+          "sources": [
+            "https://www.tradingview.com/news/cnbctv%3A6b924872f094b%3A0/",
+            "https://www.financialexpress.com/market/fiis-diis-turn-net-sellers-on-first-trading-day-of-2027-offload-nearly-rs-1900-crore-4423959/"
+          ],
+          "evidenceType": "Public reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2027-01-02-am-3",
+          "rank": 3,
+          "importance": "high",
+          "theme": "Energy",
+          "geography": "Iran/India",
+          "title": "Oil risk persists into weekend",
+          "whatHappened": "1 Jan reports Brent around $90.20–90.33 after prior surge; no fresh holiday settlement.",
+          "whyItMatters": [
+            "Imported inflation could rise.",
+            "Fuel and feedstock costs could compress margins."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Airlines, OMCs",
+          "proxies": "Paints, tyres, chemicals",
+          "whatCouldChange": "Monday settlement, physical shipments, INR",
+          "caution": "No new physical disruption verified.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+            "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+          ],
+          "evidenceType": "Public reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2027-01-02-am-4",
+          "rank": 4,
+          "importance": "medium-high",
+          "theme": "Equity breadth",
+          "geography": "India",
+          "title": "Weekly small-cap weakness",
+          "whatHappened": "1 Jan Reuters reports 11 of 16 sectors down for week, smallcaps -2.1%, midcaps -0.1%.",
+          "whyItMatters": [
+            "Risk appetite is weaker outside benchmarks.",
+            "Smaller issuers may face less favorable equity financing."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Smallcaps",
+          "proxies": "Brokers, capital goods",
+          "whatCouldChange": "Post-holiday breadth and turnover",
+          "caution": "Weekly price changes not institutional flows.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+          ],
+          "evidenceType": "Public reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2027-01-02-am-5",
+          "rank": 5,
+          "importance": "medium-high",
+          "theme": "Autos",
+          "geography": "India",
+          "title": "Eicher volume strength persists",
+          "whatHappened": "1 Jan reported December motorcycle sales +46% YoY; shares +4.3% on day.",
+          "whyItMatters": [
+            "Volume may improve utilization.",
+            "Input costs and discounts determine operating leverage."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "Motorcycles",
+          "proxies": "Tyres, dealers",
+          "whatCouldChange": "Retail registrations and margins",
+          "caution": "Repeated prior story, not new earnings; wholesale not retail.",
+          "sources": [
+            "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+          ],
+          "evidenceType": "Public reporting or repository observation; conditional transmission"
+        },
+        {
+          "id": "2027-01-02-am-6",
+          "rank": 6,
+          "importance": "medium-high",
+          "theme": "Rates",
+          "geography": "US/India",
+          "title": "Fed tightening bet unchanged as markets close",
+          "whatHappened": "2 Jan 02:28 IST stored snapshot January 25bp hike YES 91.5c unchanged.",
+          "whyItMatters": [
+            "Funding-sensitive businesses remain exposed.",
+            "Higher discount rates could constrain long-duration valuations."
+          ],
+          "smartMoney": "Not measured",
+          "direct": "NBFCs, realty, IT",
+          "proxies": "Housing materials, infrastructure",
+          "whatCouldChange": "Actual Fed decision, yields and credit spreads",
+          "caution": "Betting quote not objective probability; no new CDS event verified.",
+          "sources": [
+            "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+            "https://apnews.com/article/336451e25b4884a601ec0e85366b7543"
+          ],
+          "evidenceType": "Public reporting or repository observation; conditional transmission"
+        }
+      ],
+      "watchNow": [
+        "Sector leadership and priced event-risk: 1 Jan bars generated 20:58:06.116257 UTC; 18/19 negative acceleration. Pharma rank 1 relative +5.90pp, week -0.84%, month +5.40%, acceleration -3.85pp; healthcare rank 2 +5.46pp, week -0.33%, month +5.63%, acceleration -3.65pp. Both cooling; verify margins and occupancy.",
+        "Private banks rank 3 +4.79pp, week +0.37%, month -0.45%, acceleration -17.11pp; deposit costs and NSDL confirmation.",
+        "PSU banks rank 7 from 6, +1.11pp, week -2.08%, month -5.70%, acceleration -20.50pp; credit costs.",
+        "IT rank 8 relative -0.07pp from +0.52pp, week +0.97%, month -2.03%, acceleration -2.35pp; bookings and AI spending.",
+        "MidSmall IT & Telecom rank 13 relative -8.03pp, week +0.51%, month -0.63%, acceleration +0.84pp; improvement from broad cooling not established leadership; order conversion.",
+        "Auto rank 9 relative -1.35pp, week +1.26%, month +0.26%, acceleration -9.21pp; trade and supply risks.",
+        "Oil & gas rank 14 relative -8.52pp, week -0.34%, month -3.04%, acceleration -6.17pp; OMC vs upstream margins.",
+        "Metals rank 19 relative -22.79pp, week -1.78%, month -5.79%, acceleration -3.60pp; physical demand.",
+        "Polymarket exact question Will the Fed increase interest rates by 25 bps after the January 2027 meeting? YES 91.5c unchanged vs 1 Jan 08:43:23.368820 UTC; latest 1 Jan 20:58:06.176321 UTC; volume $379173.57, liquidity $1662984.57. Betting not institutional flow.",
+        "22 stock universe; only MRF flag unchanged, bar still 31 Dec, no new signal asserted. https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/stock-price-volume.json"
+      ],
+      "cooling": [
+        "18 of 19 sector acceleration negative; IT relative edge disappears",
+        "Pharma and healthcare remain leaders but cooling"
+      ],
+      "risks": [
+        "China retaliation",
+        "Iran oil disruption",
+        "INR/imported inflation",
+        "Fed and credit spreads",
+        "Holiday reopening gaps",
+        "Auto supply and margin pressure"
+      ],
+      "whatChanged": [
+        "China retaliation threat newly sourced",
+        "Exact gross cash amounts corroborated; primary NSE unavailable",
+        "1 Jan bars now available; IT relative turns negative; one sector positive acceleration",
+        "Fed quote unchanged; MRF stale unchanged"
+      ],
+      "tomorrowChecklist": [
+        "4 Jan verify primary NSE and NSDL latest rows",
+        "Check official China and US trade text",
+        "Check crude, INR, yields and credit spreads",
+        "Verify auto restart and filings",
+        "Check earnings and AI capex releases",
+        "Repair stale RSS and verify pipeline"
+      ],
+      "sources": [
+        "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+        "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
+        "https://www.tradingview.com/news/cnbctv%3A6b924872f094b%3A0/",
+        "https://www.financialexpress.com/market/fiis-diis-turn-net-sellers-on-first-trading-day-of-2027-offload-nearly-rs-1900-crore-4423959/",
+        "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+        "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+        "https://pilot.fpi.nsdl.co.in/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+        "https://dalalos.in/fii-dii/fpi-sector-investment",
+        "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+        "https://home.treasury.gov/news/press-releases/sb0712",
+        "https://www.cftc.gov/dea/futures/deacmesf.htm",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/sector-rotation.json",
+        "https://github.com/ashu2526/equity-atlas/blob/main/data/market-signals/polymarket-history.json"
+      ],
+      "limitations": [
+        "13 repository datasets retrieved; news archive/ranked/pulse stale 9 Dec 13:18:10.979237 UTC; scans timestamp not extracted; flows/editorial 11 Nov; watch universe 12 Nov. Next audit 6 Jan.",
+        "Latest signal snapshots 1 Jan 20:58 UTC (2 Jan 02:28 IST); scheduled morning refresh not confirmed. Dashboard fetch failed.",
+        "Primary NSE blocked regionally; NSDL latest 31 Dec unavailable, 15 Dec table located but sector rows not extracted; AMFI equity total not extracted; TIC October release accessed but country rows not extracted. No verified new stake settlement, election, CDS or AI capex event. No flow file changes."
+      ]
+    },
+    {
       "id": "2027-01-01-pm",
       "asOf": "2027-01-01",
       "createdAt": "2027-01-01T13:50:53Z",
